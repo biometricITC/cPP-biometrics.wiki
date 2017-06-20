@@ -1,1 +1,3 @@
 Welcome to the cPP-biometrics wiki!
+
+Currently, the first meeting minutes are online. For future, also other relevant information may be maintained here....
