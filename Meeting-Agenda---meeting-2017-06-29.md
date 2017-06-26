@@ -1,3 +1,6 @@
+
+Biometrics Security iTC meeting
+
 # Meeting Information: 
 
 To participate in the meeting
@@ -20,49 +23,42 @@ Dates and Times:
 Thursday June 29th, 2017 from 13:30 UTC to 15:30 UTC.
 
 # Notes:
-1. Background document references in brackets [nnnn].
-2. Not yet available documents indicated in red.
-3. Main topics to be discussed in yellow
+- Background document references in brackets [nnnn].
+- Not yet available documents indicated in red.
+- Main topics to be discussed in yellow
 
 # Draft Agenda
 
-## Relevant documents
-## Roll call of attendees
+- Relevant documents
+- Roll call of attendees
 
-## Review of last telco minutes & actions
-https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5342166
+- Review of last telco minutes & actions (https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5342166
+)
 
 ## Security Objectives
 - Progress report from editors
-- Latest version (SPD_Plus_Objectives_v1.5.docx)
-- Open comments on github
-- Discussion items in reply to the JB comments (cPP Development/JB_comment_answersfrommeeting.docx)
-- New comments from Asahiko (cPP Development/SPD_Plus_Objectives_v1.5_commentsFromY.docx)
+- Latest version (SPD_Plus_Objectives_v1.5.docx) (https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5327710
+)
+- Open comments on github (https://github.com/nils-tekampe/cPP-biometrics/issues
+)
+- Discussion items in reply to the JB comments (cPP Development/JB_comment_answersfrommeeting.docx) (https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5326902
+)
+- New comments from Asahiko (cPP Development/SPD_Plus_Objectives_v1.5_commentsFromY.docx) (https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5338987)
 
 
 
-https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5327710
-
-https://github.com/nils-tekampe/cPP-biometrics/issues
-
-https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5326902
-
-https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5338987
 # Use Case 
-## Combined Mobile device use case proposal from Brian and Naruki (Mobile Device Biometric Use Case 20170623.docx)
-
-https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5349422
+- Combined Mobile device use case proposal from Brian and Naruki (Mobile Device Biometric Use Case 20170623.docx) (https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5349422
+)
 
 # Mobile cPP development (how to develop cPP for general biometric system and mobile device in harmonized way)
-- Proposal from Brian and Naruki (“SPD/Security Objectives Considerations” in Mobile Device Biometric Use Case 20170623.docx)
+- Proposal from Brian and Naruki (“SPD/Security Objectives Considerations” in Mobile Device Biometric Use Case 20170623.docx) (https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5349422
+)
 
 
-https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5349422
 
 # Github
-- Feedbacks on github option
-
-https://github.com/nils-tekampe/cPP-biometrics
+- Feedbacks on github option (https://github.com/nils-tekampe/cPP-biometrics)
 
 # Next meeting date
 - Default option: 13:30 UTC, July, 13th 
