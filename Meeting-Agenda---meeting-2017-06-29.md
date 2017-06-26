@@ -41,9 +41,9 @@ Thursday June 29th, 2017 from 13:30 UTC to 15:30 UTC.
 )
 - Open comments on github (https://github.com/nils-tekampe/cPP-biometrics/issues
 ) This includes in particular Brian's comments discussed during previous meeting, and 
-*  Discussion items in reply to the JB comments (cPP Development/JB_comment_answersfrommeeting.docx) (https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5326902
+**  Discussion items in reply to the JB comments (cPP Development/JB_comment_answersfrommeeting.docx) (https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5326902
 )
-* New comments from Asahiko (cPP Development/SPD_Plus_Objectives_v1.5_commentsFromY.docx) (https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5338987)
+** New comments from Asahiko (cPP Development/SPD_Plus_Objectives_v1.5_commentsFromY.docx) (https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5338987)
 
 
 
