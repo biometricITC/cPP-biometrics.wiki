@@ -24,41 +24,29 @@ Thursday July 27th, 2017 from 13:30 UTC to 15:30 UTC.
 
 # Draft Agenda
 
-Relevant documents
-1.	Roll call of attendees
-2.	Review of last telco minutes & actions
+## Relevant documents
+## Roll call of attendees
+## Review of last telco minutes & actions
 (https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5370681)
-3.	Technical issues for discussion
-3.1	Issues for discussion
-3.2	The biometric cPP
-3.3	The PAD cPP
-3.4	The integrated cPP
-https://github.com/nils-tekampe/cPP-biometrics/issues
-http://cpp.konfidas.de/output/biometricCPP_BIO.html
-http://cpp.konfidas.de/output/biometricCPP_PAD.html
-http://cpp.konfidas.de/output/biometricCPP_INT.html
+##	Technical issues for discussion
+- Issues for discussion (https://github.com/nils-tekampe/cPP-biometrics/issues)
+- The biometric cPP (http://cpp.konfidas.de/output/biometricCPP_BIO.html)
+- The PAD cPP (http://cpp.konfidas.de/output/biometricCPP_PAD.html)
+- The integrated cPP (http://cpp.konfidas.de/output/biometricCPP_INT.html)
 
-4.	Mobile cPP development 
-4.1	Draft SPD for use case 2 (clean)
-4.2	Draft SPD for use case 2 (with change proposal)
-4.3	Combined Mobile device use case proposal from Brian and Naruki (Mobile Device Biometric Use Case 20170623.docx)
+## Mobile cPP development 
+- Draft SPD for use case 2 (clean) (https://github.com/nils-tekampe/cPP-biometrics/blob/master/input/Mobile%20Bio%20cPP%20for%20use%20case%202%20V3-clean.md)
+- Draft SPD for use case 2 (with change proposal) (https://github.com/nils-tekampe/cPP-biometrics/blob/master/input/Mobile%20Bio%20cPP%20for%20use%20case%202%20V3-with%20change%20proposal.md)
+-  Combined Mobile device use case proposal from Brian and Naruki (Mobile Device Biometric Use Case 20170623.docx) (https://github.com/nils-tekampe/cPP-biometrics/blob/master/input/MobileUseCase.md)
 
-https://github.com/nils-tekampe/cPP-biometrics/blob/master/input/Mobile%20Bio%20cPP%20for%20use%20case%202%20V3-clean.md
+##	Github
+- Feedbacks on github option (https://github.com/nils-tekampe/cPP-biometrics)
 
-https://github.com/nils-tekampe/cPP-biometrics/blob/master/input/Mobile%20Bio%20cPP%20for%20use%20case%202%20V3-with%20change%20proposal.md
-
-https://github.com/nils-tekampe/cPP-biometrics/blob/master/input/MobileUseCase.md
-
-5.	Github
-5.1	Feedbacks on github option
-
-https://github.com/nils-tekampe/cPP-biometrics
-
-6.	Next meeting date
-6.1	Default option: 13:30 UTC, August, 10th 
+##	Next meeting date
+- Default option: 13:30 UTC, August, 10th 
 
 
-Latest versions of the following documents are available on CCUF portal
+# Latest versions of the following documents are available on CCUF portal
 - ToR	 https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5048468 
 - ESR 	 https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5086058&action=view 
 - Key Persons	 https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5202445
