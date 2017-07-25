@@ -24,7 +24,6 @@ Thursday July 27th, 2017 from 13:30 UTC to 15:30 UTC.
 
 # Draft Agenda
 
-## Relevant documents
 ## Roll call of attendees
 ## Review of last telco minutes & actions
 (https://ccusersforum.onlyoffice.com/products/files/doceditor.aspx?fileid=5370681)
