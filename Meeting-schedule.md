@@ -3,7 +3,7 @@ The following table contains the meeting schedule for the itC.
 
 | Number | Date       | Time      | Meeting ID/PIN |
 |--------|------------|-----------|---------------------|
-| 1      | 2017-09-07 | 13:30 UTC |                     |
+| 1      | 2017-09-07 | 13:30 UTC |  9892 30 7360                   |
 | 2      | 2017-09-21 | 13:30 UTC |                     |
 | 3      | 2017-10-05 | 13:30 UTC |                     |
 | 4      | 2017-10-19 | 13:30 UTC |                     |
