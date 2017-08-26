@@ -1,3 +1,4 @@
+# Meeting schedule 
 The following table contains the meeting schedule for the itC. 
 
 | Number | Date       | Time      | Meeting ID/PIN |
