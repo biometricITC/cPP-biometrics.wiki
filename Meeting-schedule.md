@@ -9,8 +9,8 @@ The following table contains the meeting schedule for the itC.
 | 4      | 2017-10-19 | 13:30 UTC |     5489 22 4374                |
 | 5      | 2017-11-02 | 13:30 UTC |         2802 49 5534            |
 | 6      | 2017-11-16 | 13:30 UTC |        1678 08 9665         |
-| 7      | 2017-11-30 | 13:30 UTC |                     |
-| 8      | 2017-12-13 | 13:30 UTC |                     |
+| 7      | 2017-11-30 | 13:30 UTC |           9529 99 3591          |
+| 8      | 2017-12-14 | 13:30 UTC |         9629 34 3629             |
 
 # General meeting information on 
 1. Click to join the meeting:
