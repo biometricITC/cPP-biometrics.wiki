@@ -6,6 +6,7 @@ The following table contains the meeting schedule for the itC.
 | 1      | 2017-09-07 | 13:30 UTC | 9892 30 7360   | https://chime.aws/9892307360 |
 | 2      | 2017-09-21 | 13:30 UTC | 9734 88 3968   | https://chime.aws/9734883968 |
 | 3      | 2017-10-05 | 13:30 UTC | 7230 63 0345   | https://chime.aws/7230630345 |
+| 3 b    | 2017-10-12 | 13:30 UTC | 5729 20 0096   | https://chime.aws/5729200096 |
 | 4      | 2017-10-19 | 13:30 UTC | 5489 22 4374   | https://chime.aws/5489224374 |
 | 5      | 2017-11-02 | 13:30 UTC | 2802 49 5534   | https://chime.aws/2802495534 |
 | 6      | 2017-11-16 | 13:30 UTC | 1678 08 9665   | https://chime.aws/1678089665 |
