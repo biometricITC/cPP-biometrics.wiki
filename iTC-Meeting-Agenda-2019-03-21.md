@@ -6,5 +6,6 @@
 * Toolbox updates
   * 3D Face - Stephanie can present an overview
     * recommendation to merge 2D and 3D face into a single "Face" biometric
+* Discussion of CCUF Meeting (any specific topics to cover)
 * AVA_VAN, ATE_IND, ATE_FUN discussion
   * Ongoing
