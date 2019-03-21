@@ -2,8 +2,8 @@ Our next meetings will be
 
 | Date  |CET|UTC|PDT|JST|
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| March, 21st  | 4 p.m. |3 p.m. |8 a.m.   |0 a.m.   |
-| April, 4th  | 4 p.m. |3 p.m. |8 a.m.   |0 a.m.   |
+| March, 21st  | 4 p.m. |4 p.m. |8 a.m.   |0 a.m.   |
+| April, 4th  | 4 p.m. |4 p.m. |8 a.m.   |0 a.m.   |
 
 **The meeting is always planned in CET time (that is what the software does). If any of your time zone changes, please take care of this.**
 
