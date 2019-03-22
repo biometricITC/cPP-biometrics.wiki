@@ -1,11 +1,18 @@
 Our next meetings will be 
 
-| Date  |CET|UTC|PDT|JST|
-| ------------- | ------------- | ------------- | ------------- |------------- |
-| March, 21st  | 4 p.m. |4 p.m. |8 a.m.   |0 a.m.   |
-| April, 4th  | 4 p.m. |4 p.m. |8 a.m.   |0 a.m.   |
+| Date  |CET|
+| ------------- | ------------- | 
+| March, 21st  | 4 p.m. |
+| April, 4th  | 4 p.m. |
 
 **The meeting is always planned in CET time (that is what the software does). If any of your time zone changes, please take care of this.**
+
+**I'm also adding the meetings to a dedicated google calendar. This allows you to show the meetings in your own time zone**
+
+You can find the google calendar [here](https://calendar.google.com/calendar/embed?src=biometricitc%40gmail.com&ctz=Europe%2FAmsterdam)
+
+If you would like to integrate the calendar into your own google account, please use [this link](https://calendar.google.com/calendar/b/2?cid=YmlvbWV0cmljaXRjQGdtYWlsLmNvbQ)
+
 
 
 # Meeting Information 
