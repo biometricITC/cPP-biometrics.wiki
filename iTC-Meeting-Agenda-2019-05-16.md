@@ -5,15 +5,17 @@
   * TB issue [#3](https://github.com/biometricITC/cPP-toolboxes/issues/3) - Combine Eye/Face into "Camera" or "Head" toolbox
   * TB issue [#4](https://github.com/biometricITC/cPP-toolboxes/issues/4) - Number of species to be created for one test
   * TB issue [#7](https://github.com/biometricITC/cPP-toolboxes/issues/7) - scanning a printed photo as useful PAI?
-  * TB issue [#9](https://github.com/biometricITC/cPP-toolboxes/issues/9) - Match vs Transaction for pass
+  * TB issue [#9](https://github.com/biometricITC/cPP-toolboxes/issues/9) - Match vs Transaction for pass (this could be closed unless someone thinks we actually have an update to be made)
 * Review (and Merge) of Open Pull Requests
-  * TB PRs [#5](https://github.com/biometricITC/cPP-toolboxes/pull/5), [#6](https://github.com/biometricITC/cPP-toolboxes/pull/6), [#8](https://github.com/biometricITC/cPP-toolboxes/pull/8), [#10](https://github.com/biometricITC/cPP-toolboxes/pull/10), [#11](https://github.com/biometricITC/cPP-toolboxes/pull/11)
+  * TB PRs [#6](https://github.com/biometricITC/cPP-toolboxes/pull/6)
 * Public Review of the current draft documents (this could include an update based on cPP issue [#143](https://github.com/biometricITC/cPP-biometrics/issues/143))
   * Overview of purpose, and expectations
   * Approval and Merge of open Pull Requests in preparation
     * cPP PR [#161](https://github.com/biometricITC/cPP-biometrics/pull/161) - PP-Module edits
     * cPP PR [#162](https://github.com/biometricITC/cPP-biometrics/pull/162) - PP-Config edits
     * cPP PR [#163](https://github.com/biometricITC/cPP-biometrics/pull/163) - SD edits
+    * cPP PR [#165](https://github.com/biometricITC/cPP-biometrics/pull/165) - SD edits
+    * cPP PR [#167](https://github.com/biometricITC/cPP-biometrics/pull/167) - SD edits
     * cPP PR [#164](https://github.com/biometricITC/cPP-biometrics/pull/164) - Public Review Announcement
   * Call for vote on publishing the documents (PP-Module, PP-Configuration, Supporting Document and Public Review Announcement) for a public review period of comments.
 
