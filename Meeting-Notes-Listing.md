@@ -1,6 +1,5 @@
 ##  This is the repository of links to the meeting notes
 
-- [May 30, 2019](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2019-05-30)
 - [May 16, 2019](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Notes-2019-05-16)
 - [April 18, 2019](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2019-04-18)
 - [March 21, 2019](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Notes-2019-03-21)
