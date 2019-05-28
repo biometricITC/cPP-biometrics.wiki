@@ -1,5 +1,6 @@
 * iTC Task List review
 * Status update on Scheme direction for AVA_VAN
+* Discussion of whether to present status update at ICCC 2019 (and who should present)
 * Review (and Close) of Open Issues
   * cPP issue [#143](https://github.com/biometricITC/cPP-biometrics/issues/143) - Attacker Motivation description
   * TB issue [#4](https://github.com/biometricITC/cPP-toolboxes/issues/4) - Number of species to be created for one test
