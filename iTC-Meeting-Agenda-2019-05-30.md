@@ -1,5 +1,6 @@
 * iTC Task List review
 * Status update on Scheme direction for AVA_VAN
+* Discussion about abbreviation for the iTC. Currently we are the BS-iTC, and the preference would be to change this to the BIO-iTC or bioiTC or something similar. We should agree to this before public review and edit the docs appropriately.
 * Discussion of whether to present status update at ICCC 2019 (and who should present)
 * Review (and Close) of Open Issues
   * cPP issue [#143](https://github.com/biometricITC/cPP-biometrics/issues/143) - Attacker Motivation description
