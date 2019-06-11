@@ -1,4 +1,4 @@
-This is a rough list of the tasks needed to publish the cPP Module
+This is a rough list of the tasks needed to publish the PP-Module
 
 - [ ] Public Review
   - [X] Complete Balloting
