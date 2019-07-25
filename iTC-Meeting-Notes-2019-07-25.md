@@ -16,41 +16,27 @@ Call started at 10am EDT
 
 **Action Items**
 * Brian Wood will request an hour meeting time at the CCUF in Singapore for the iTC to meet
+* Brian Wood will talk to NIAP about how to support getting a decision about the AVA_VAN question at the CCDB mmeting in Singapore
+* Brian Wood will reach out to NIAP again to see if there is any status update on the fingerprint toolbox work
 
 **Minutes**
 
 The call started with a quick review of the task list.
 
-The next topic was a quick review of the ballot and a description of the results. It was noted that one ballot had been submitted with several comments that generated PRs and Issues to make updates to the PP-Module.
+The next topic was a quick discussion of the feedback/comments that have been received so far for the Public Review period. To date the only feedback has been from NIAP regarding inconsistencies between ATE_IND and AVA_VAN descriptions in the toolbox and Supporting Document.
 
-Naruki provided a quick update on the scheme discussions which are still ongoing and that at the moment we are waiting on responses to additional questions that were posed.
+Naruki provided a quick update on the scheme discussions regarding the AVA_VAN question. At this point it has been proposed as a topic for the CCDB in Singapore. It is not clear this will lead to a decision at that time, and Naruki and Brian will continue trying to work with the schemes to work towards that goal.
 
 Open issues were then discussed.
 
-The first issue discussed was [TB PR #12](https://github.com/biometricITC/cPP-toolboxes/issues/12). This was agreed to and merged into the Toolbox Overview for release with Public Review Draft 1.
+The first issue discussed was [TB PR #13](https://github.com/biometricITC/cPP-toolboxes/issues/13). This was shown as a proposed change to the toolbox overview to resolve the inconsistencies pointed out by NIAP. Naruki will also work on a more complete response from this (and in the SD).
 
-The next topics discussed were issues [#169](https://github.com/biometricITC/cPP-biometrics/issues/169) and [#173](https://github.com/biometricITC/cPP-biometrics/issues/173). These were Issues generated from comments on the ballot. These will be closed once the corresponding PRs are closed.
+The next topics discussed was issue [#181](https://github.com/biometricITC/cPP-biometrics/issues/181). This is about further thoughts regarding the AVA_VAN question. The general consensus at the moment is to work on the inconsistencies, but otherwise wait for the schemes to provide guidance on handling this. It was mentioned that we could again look at the idea of a "shell" cPP that is empty and without AVA_VAN that could be used to answer the question between BSI and NIAP.
 
 PR [#170](https://github.com/biometricITC/cPP-biometrics/issues/170) was closed as being superseded by PR [#175](https://github.com/biometricITC/cPP-biometrics/issues/175) changes. 
 
-PR [#176](https://github.com/biometricITC/cPP-biometrics/issues/176) was discussed and the specific references were added to the document. It was noted that they shouldn't be listed as ISO19795-1 but as ISO/IEC19795-1. Brian said he would work on making the references work correctly according to comments so they are properly listed and then merge the changes into the PP.
+The lasat topic discussed was regarding plans for the toolboxes to complete them. The initial agreement is to focus on the face toolboxes and to work towards completing them fully to be used as a template for further modalities. The next call will start reviewing the toolbox, with updates coming during August.
 
-PR [#161](https://github.com/biometricITC/cPP-biometrics/issues/161) was merged based on agreement to override the changes requested given the ballot approval to move forward with the current document version.
-
-Issue PR [#175](https://github.com/biometricITC/cPP-biometrics/issues/171) was discussed. Fiona said she would provide a response and close the issue. Brian said he would create two new issues for tracking purposes related to automatic numbering in the application notes and for removing the application notes from the extended component definitions. These would be handled after the first review period.
-
-Public Review Discussion
-
-Brian showed the site to publish the documents once they have been created https://biometricitc.github.io/. He also showed the repository where this can be maintained. It was agreed that this was a good place to have the files.
-
-The group reviewed the proposed filenames for the documents to be published and agreed they were acceptable.
-
-There was a discussion about where to host the files, at the CC Portal, CCUF OnlyOffice or on the GitHub page. The group decided the primary location would be the GitHub portal with copies and notifications placed in OnlyOffice. It was thought this would be better than also placing copies on the CC Portal to minimize how many places had master copies.
-
-When all the changes have been merged in, Brian will create a release package and publish that as part of the repository as well as the final documents in the above locations.
-
-PR [#174](https://github.com/biometricITC/cPP-biometrics/pull/174) will be updated with the final locations and merged for publication.
-
-The next two calls (June 27 and July 11) will both be cancelled and the next calls will be held on a new conference number (which has been sent to the mailing list).
+The next call will be in 2 weeks at the normal time.
 
 The call ended at 10:32am EDT.
