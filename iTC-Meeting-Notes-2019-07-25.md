@@ -12,16 +12,10 @@ Call started at 10am EDT
 * Albert Martorell
 
 **Record of Decisions**
-* TB Issue [#9](https://github.com/biometricITC/cPP-toolboxes/issues/9) was reviewed and closed
-* TB PR [#6](https://github.com/biometricITC/cPP-toolboxes/pull/6) was reviewed and closed after minor edits based on the call.
+* None on this call
 
 **Action Items**
-* Brian Wood will submit an abstract to present the current status of the Biometrics Security iTC at the ICCC 2019
-* Brian will send out a reminder about the public review ballot today (voting closes on Monday, June 3)
-* Brian will propose updated text for issue [#143](https://github.com/biometricITC/cPP-biometrics/issues/143) to remove the reference to security sensitive services
-* Brian will propose updates to the Toolbox Overview for issue [TB #4](https://github.com/biometricITC/cPP-toolboxes/issues/4) and update the public review document to include this as part of the review
-
-
+* Brian Wood will request an hour meeting time at the CCUF in Singapore for the iTC to meet
 
 **Minutes**
 
