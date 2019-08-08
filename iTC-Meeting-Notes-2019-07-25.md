@@ -35,7 +35,7 @@ The next topics discussed was issue [#181](https://github.com/biometricITC/cPP-b
 
 PR [#170](https://github.com/biometricITC/cPP-biometrics/issues/170) was closed as being superseded by PR [#175](https://github.com/biometricITC/cPP-biometrics/issues/175) changes. 
 
-The lasat topic discussed was regarding plans for the toolboxes to complete them. The initial agreement is to focus on the face toolboxes and to work towards completing them fully to be used as a template for further modalities. The next call will start reviewing the toolbox, with updates coming during August.
+The last topic discussed was regarding plans for the toolboxes to complete them. The initial agreement is to focus on the face toolboxes and to work towards completing them fully to be used as a template for further modalities. The next call will start reviewing the toolbox, with updates coming during August.
 
 The next call will be in 2 weeks at the normal time.
 
