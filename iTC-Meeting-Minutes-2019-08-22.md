@@ -8,7 +8,7 @@ Call started at 10am EDT
 
 * Brian Wood
 * Naruki Kai
-* Fiona Patterson
+* Fiona Pattinson
 * Stephen Mueller
 
 **Record of Decisions**
