@@ -38,6 +38,8 @@ The call then moved on to [TB Issue #18](https://github.com/biometricITC/cPP-too
 
 Brian proposed to work on a template structure that would be more clearly defined for the modalities so it would be easier to work (and later use) the attack scripts. He will have this created before the CCUF meeting.
 
+Lastly the group worked on the agenda for the face-to-face meeting which has been posted [here](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2019-09-25-(Singapore-CCUF-Face-to-Face)).
+
 The next call will be in 4 weeks at the normal time as the iTC will meet face-to-face on September 25 in Singapore.
 
 The call ended at 10:35am EDT.
