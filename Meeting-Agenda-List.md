@@ -1,5 +1,6 @@
 ## This is the repository of links to the meeting agendas
 
+* [December 5, 2019](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2019-12-05)
 * [November 21, 2019](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2019-11-21)
 * [October 24, 2019](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2019-10-24)
 * [September 25, 2019 (CCUF)](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2019-09-25-(Singapore-CCUF-Face-to-Face))
