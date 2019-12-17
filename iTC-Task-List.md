@@ -2,7 +2,7 @@ This is a rough list of the tasks needed to publish the PP-Module
 
 - [ ] Public Review
   - [X] Complete Balloting
-  - [ ] Incorporate feedback/update PP-Module
+  - [X] Incorporate feedback/update PP-Module
   - [ ] Publish documents to NIAP, OnlyOffice and biometricITC.github.io
 - [X] Convert cPP to AsciiDoc
 - [X] Convert SD to AsciiDoc
