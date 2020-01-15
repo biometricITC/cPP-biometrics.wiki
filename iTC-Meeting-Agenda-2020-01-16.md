@@ -7,3 +7,4 @@
   * Eye - no current updates
   * Fingerprint - NIAP has stated they now have someone who will be able to help deliver this (don't have a timeline yet)
   * Face, Vein, other?
+* Should we have a meeting at the CCUF in March
