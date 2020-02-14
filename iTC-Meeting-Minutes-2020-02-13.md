@@ -25,7 +25,7 @@ The call started with a quick review of the task list.
 
 After noting that the comment period had closed on February 7, the call moved into a review of the open Pull Requests and Issues.
 
-Pull Requests [#213](https://github.com/biometricITC/cPP-biometrics/pull/213) and [#245]https://github.com/biometricITC/cPP-biometrics/pull/245) were merged during the call. Pull request [#258](https://github.com/biometricITC/cPP-biometrics/pull/258) had been merged before the call.
+Pull Requests [#213](https://github.com/biometricITC/cPP-biometrics/pull/213) and [#245](https://github.com/biometricITC/cPP-biometrics/pull/245) were merged during the call. Pull request [#258](https://github.com/biometricITC/cPP-biometrics/pull/258) had been merged before the call.
 
 Pull request [#230](https://github.com/biometricITC/cPP-biometrics/pull/230) was agreed to be merged, but there was a question about the "assessment criteria" and having some sort of link. Brian said he would look at how to make a reference to the vendor document easier to understand and follow and post an update for this.
 
