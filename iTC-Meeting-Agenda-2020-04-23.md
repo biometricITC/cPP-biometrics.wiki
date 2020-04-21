@@ -8,7 +8,7 @@
 * Discussion of open Issues
   * [#272](https://github.com/biometricITC/cPP-biometrics/issues/272) Attack potential table
 * Discussion of Interpretation Team planning
-  * Review of documents in new repository https://github.com/biometricITC/Administration
+  * Review of documents in new repository https://github.com/biometricITC/Administration/tree/Working
   * New Issues templates: https://github.com/biometricITC/cPP-biometrics/issues/new/choose
   * New Projects: https://github.com/biometricITC/cPP-biometrics/projects
   * https://itc-wgtools.github.io/admin-guide/Maint-Project-Flow.html
