@@ -6,7 +6,7 @@
   * [PR #274](https://github.com/biometricITC/cPP-biometrics/pull/274) Update for attack potential
     * Quick review of Eye and Face toolbox updates that come from this change
 * Discussion of open Issues
-  * [#272](https://github.com/biometricITC/cPP-biometrics/issues/272)
+  * [#272](https://github.com/biometricITC/cPP-biometrics/issues/272) Attack potential table
 * Discussion of Interpretation Team planning
   * Review of documents in new repository https://github.com/biometricITC/Administration
   * New Issues templates: https://github.com/biometricITC/cPP-biometrics/issues/new/choose
