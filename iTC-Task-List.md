@@ -8,8 +8,8 @@ This is a rough list of the tasks needed to publish the PP-Module
 - [X] Convert SD to AsciiDoc
 - [X] Convert Toolboxes to AsciiDoc
 - [X] Determine AVA_VAN and how to approach this with recognition (waiting on scheme direction)
-- [ ] Complete Eye (iris) toolbox
-- [ ] Complete Face toolbox
+- [X] Complete Eye (iris) toolbox
+- [X] Complete Face toolbox
 - [ ] Complete Fingerprint toolbox
 - [ ] Complete Vein toolbox
 - [ ] Consider Interpretation Team process
