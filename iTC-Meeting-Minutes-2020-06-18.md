@@ -22,6 +22,7 @@ Call started at 10:00 am EDT
 * Brian will initiate an IT test using the PR created by Naruki for the toolbox overview
 
 **Minutes**
+
 The call started with a quick review of the Task List. Brian also relayed information from NIAP about the CC Portal page updates (delayed due to staffing issues at the moment). A News post was made on the site though announcing the documents.
 
 The first topic was a review of the volunteers for the BIT in [Admin PR #3](https://github.com/biometricITC/Administration/pull/3). The list was accepted. The full set of documents was then approved for publication as v1.0. Brian will generate the release and post it.
