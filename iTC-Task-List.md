@@ -12,5 +12,5 @@ This is a rough list of the tasks needed to publish the PP-Module
 - [X] Complete Face toolbox
 - [ ] Complete Fingerprint toolbox
 - [X] Complete Vein toolbox
-- [ ] Consider Interpretation Team process
-  - [ ] BIT volunteers
+- [X] Consider Interpretation Team process
+  - [X] BIT volunteers
