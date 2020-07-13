@@ -1,0 +1,13 @@
+* iTC Task List review
+* Discussion of current status
+** No updates from NIAP about updating the CC Portal pages or on the fingerprint toolbox
+* Technical Decision/Recommendation status
+** Brian sent out the ballot for approval of BIO0001 for https://github.com/biometricITC/cPP-toolboxes/pull/41/files[TD PR #41]
+** Google ballot link https://forms.gle/ddBEJYgoGQY6hzg46. Ballot closes on June 27 midnight EDT
+* Toolbox Review
+** Any new comments on any toolbox (none received when agenda sent out)
+* Toolbox Next Steps
+** Should the toolboxes go for public review or be published directly as v1.0?
+** Have been moving for v1.0, but maybe there should be a final public review period for the 3 toolboxes?
+* Proposal for Continuous Multifactor Authentication
+** Discussion/review of current document (sent to the iTC with agenda notice)
