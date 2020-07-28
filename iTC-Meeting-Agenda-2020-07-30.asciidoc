@@ -1,0 +1,10 @@
+* iTC Task List review
+* Discussion of current status
+** No updates from NIAP about updating the CC Portal pages or on the fingerprint toolbox
+** Toolbox review posted to CC Portal News
+* Technical Decision/Recommendation status
+** BIO0001 was approved 4-0 (vote response attached with email addresses removed) https://github.com/biometricITC/cPP-toolboxes/pull/41
+* Toolbox Public Review
+** No comments received at this point
+* Proposal for Continuous Multifactor Authentication
+** Discussion/review of current document (sent to the iTC with previous agenda notice)
