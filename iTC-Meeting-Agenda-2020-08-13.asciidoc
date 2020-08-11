@@ -3,7 +3,7 @@
 ** No updates from NIAP about updating the CC Portal pages or on the fingerprint toolbox
 * Technical Decision/Recommendation status
 ** Working on finishing the publication of the TD
-** Review of the document that explains how TDs are implemented
+** Review of the document that explains how TDs are implemented https://github.com/biometricITC/Administration/pull/8[Admin PR #8]
 * Proposal for Continuous Multifactor Authentication
 ** Continuation of discussion of the proposal, with a focus on the actual scope ESR changes
 * Toolbox Public Review
