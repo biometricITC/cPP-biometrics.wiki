@@ -1,0 +1,10 @@
+* iTC Task List review
+* Discussion of current status
+** No updates from NIAP about updating the CC Portal pages or on the fingerprint toolbox
+* Technical Decision/Recommendation status
+** Working on finishing the publication of the TD
+** Review of the document that explains how TDs are implemented
+* Proposal for Continuous Multifactor Authentication
+** Continuation of discussion of the proposal, with a focus on the actual scope ESR changes
+* Toolbox Public Review
+** Review of open issues/pull requests time permitting
