@@ -1,0 +1,9 @@
+* iTC Task List review
+* Discussion of current status
+** Updates as to comments on the Toolboxes (First period ends on August 31)
+* Toolbox Public Review
+** https://github.com/biometricITC/Eye-Toolbox/issues/4[Eye TB #4]
+** https://github.com/biometricITC/Eye-Toolbox/issues/6[Eye TB #6]
+** https://github.com/biometricITC/Eye-Toolbox/issues/9[Eye TB #9]
+* Proposal for Continuous Multifactor Authentication
+** Questions, further discussion as needed
