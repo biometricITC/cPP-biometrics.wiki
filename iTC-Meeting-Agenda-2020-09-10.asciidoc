@@ -1,0 +1,12 @@
+* iTC Task List review
+* Discussion of current status
+** Comment period closed on August 31, now in internal review period
+** Some updates have been made on the MDF 3.2 draft, but it appears it will not include changes for the BIO PPM (still no idea when it will be published)
+* Toolbox Public Review
+** https://github.com/biometricITC/Eye-Toolbox/pull/16[Eye TB PR #16]
+** https://github.com/biometricITC/Face-Toolbox/issues/5[Face TB #6] and any associated PR
+** Vein Toolbox updates to match Eye/Face (not yet updated at the time of the agenda)
+* Plans for starting the Proposed Draft period
+** Current period can be up to 60 days, or as short as needed
+* Proposal for Continuous Multifactor Authentication
+** Questions, further discussion as needed
