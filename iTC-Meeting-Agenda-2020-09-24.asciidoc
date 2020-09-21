@@ -1,0 +1,9 @@
+* iTC Task List review
+* Discussion of current status
+** Last open Issues and Pull Requests have been approved and merged
+** NIAP work on fingerprint toolbox is coming soon
+* Plans for starting the Proposed Draft period
+** Current review is complete
+** With approval, Proposed Draft will be published on September 25, ending on October 26
+* Proposal for Continuous Multifactor Authentication
+** Questions, further discussion as needed
