@@ -7,15 +7,15 @@ This is a rough list of the tasks needed to publish the PP-Module
 - [ ] Public Review Toolboxes
   - [ ] Eye toolbox
     - [X] Review feedback
-    - [ ] Publish update for review
+    - [X] Publish update for review
     - [ ] Publish final documents
   - [ ] Face toolbox
     - [X] Review feedback
-    - [ ] Publish update for review
+    - [X] Publish update for review
     - [ ] Publish final documents
   - [ ] Vein toolbox
     - [X] Review feedback
-    - [ ] Publish update for review
+    - [X] Publish update for review
     - [ ] Publish final documents
 - [X] Convert cPP to AsciiDoc
 - [X] Convert SD to AsciiDoc
