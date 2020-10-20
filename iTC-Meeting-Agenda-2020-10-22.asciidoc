@@ -1,0 +1,9 @@
+* iTC Task List review
+* Discussion of current status
+** No current comments - Comment period closes on October 26
+** Update related to fingerprint - the package to be submitted is currently undergoing NIAP review to be delivered
+* Closing out open issues/pull requests
+** https://github.com/biometricITC/cPP-toolboxes/issues/33[TB #33] Low sample quality
+* Continuous Multifactor Authentication Discussion
+** https://github.com/biometricITC/Administration/issues/12[CMFA Use Case - External Authentication]
+** https://github.com/biometricITC/Administration/issues/13[CMFA Use Case - Device Authentication]
