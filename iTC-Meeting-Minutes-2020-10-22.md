@@ -44,6 +44,6 @@ Brian said he would start working on updating the ESR with the discussion points
 
 The next call will focus on the fingerprint toolbox that was uploaded today for internal review and agreement to publish the completed toolboxes along with a review of the presentation materials for the CCUF/ICCC meetings.
 
-The next call will be on November 5.
+The next call will be on November 5. **EDIT: the next call will be on November 9.**
 
 The call ended at 11:01am EDT.
