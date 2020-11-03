@@ -1,0 +1,11 @@
+* iTC Task List review
+* Discussion of current status
+** Comment period closed on October 26 - only update was to change "playdoh" to "modeling compound" in the vein attacks (language taken from fingerprint)
+* Discussion to publish Eye, Face & Vein toolboxes
+** This would entail setting the repositories up for approvals, etc and publishing the current version officially
+* Review of CCUF/CCDB summary presentation and ICCC presentation
+* Fingerprint Toolbox updates
+** Summary of edits to date https://github.com/biometricITC/Fingerprint-Toolbox/pulls?q=is%3Apr+is%3Aclosed[closed pull requests]
+** Review of open https://github.com/biometricITC/Fingerprint-Toolbox/issues[issues]
+* Continuous Multifactor Authentication Discussion (if there is time)
+** https://github.com/biometricITC/Administration/blob/0bdc95fa04c0652ca358246866caf9e29e7d6790/BIO_ESR.adoc[Proposed ESR Changes]
