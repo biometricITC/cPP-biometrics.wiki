@@ -17,13 +17,16 @@ This is a rough list of the tasks needed to publish the PP-Module
     - [X] Review feedback
     - [X] Publish update for review
     - [ ] Publish final documents
+  - [ ] Fingerprint toolbox
+    - [ ] Review feedback
+    - [ ] Publish update for review
+    - [ ] Publish final documents
 - [X] Convert cPP to AsciiDoc
 - [X] Convert SD to AsciiDoc
 - [X] Convert Toolboxes to AsciiDoc
 - [X] Determine AVA_VAN and how to approach this with recognition (waiting on scheme direction)
 - [X] Complete Eye (iris) toolbox
 - [X] Complete Face toolbox
-- [ ] Complete Fingerprint toolbox
 - [X] Complete Vein toolbox
 - [X] Consider Interpretation Team process
   - [X] BIT volunteers
