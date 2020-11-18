@@ -4,6 +4,6 @@
 * Discussion of possible interest in use case 2
 * Fingerprint Toolbox updates
 ** Review of open https://github.com/biometricITC/Fingerprint-Toolbox/issues[issues] starting with issues #12 and higher
-** Review of any pull requests that have been submitted by the time of the call
+** Review of any https://github.com/biometricITC/Fingerprint-Toolbox/pulls[pull requests] that have been submitted by the time of the call
 * Continuous Multifactor Authentication Discussion (if there is time)
 ** https://github.com/biometricITC/Administration/blob/0bdc95fa04c0652ca358246866caf9e29e7d6790/BIO_ESR.adoc[Proposed ESR Changes]
