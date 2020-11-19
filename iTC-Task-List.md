@@ -5,18 +5,18 @@ This is a rough list of the tasks needed to publish the PP-Module
   - [X] Incorporate feedback/update PP-Module
   - [X] Publish documents to NIAP, OnlyOffice and biometricITC.github.io
 - [ ] Public Review Toolboxes
-  - [ ] Eye toolbox
+  - [X] Eye toolbox
     - [X] Review feedback
     - [X] Publish update for review
-    - [ ] Publish final documents
-  - [ ] Face toolbox
+    - [X] Publish final documents
+  - [X] Face toolbox
     - [X] Review feedback
     - [X] Publish update for review
-    - [ ] Publish final documents
-  - [ ] Vein toolbox
+    - [X] Publish final documents
+  - [X] Vein toolbox
     - [X] Review feedback
     - [X] Publish update for review
-    - [ ] Publish final documents
+    - [X] Publish final documents
   - [ ] Fingerprint toolbox
     - [ ] Review feedback
     - [ ] Publish update for review
