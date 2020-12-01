@@ -11,7 +11,6 @@ Call started at 10:00 am EST
 * Naruki Kai
 * Clare Olin
 * Fiona Pattinson
-* Jonathan Rolf
 * Greg Ott
 
 ## Record of Decisions
