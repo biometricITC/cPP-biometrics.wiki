@@ -1,0 +1,14 @@
+* iTC Task List review
+* Discussion of current status
+** Note about Michelle Brown taking over as NIAP Director next week
+** Brian has not yet created the Toolbox Maintenance proposal for how to update/add to the toolboxes
+* Fingerprint Toolbox updates
+** Review of open https://github.com/biometricITC/Fingerprint-Toolbox/issues[issues] (specific priority issues to be reviewed are listed here, but all will be covered)
+*** https://github.com/biometricITC/Fingerprint-Toolbox/issues/5[Issue #5]
+*** https://github.com/biometricITC/Fingerprint-Toolbox/issues/16[Issue #16]
+*** New Issues (https://github.com/biometricITC/Fingerprint-Toolbox/issues/29[Issue #29] and higher)
+** Review of any https://github.com/biometricITC/Fingerprint-Toolbox/pulls[pull requests] that have been submitted by the time of the call
+*** https://github.com/biometricITC/Fingerprint-Toolbox/pull/35[Pull Request #35]
+*** https://github.com/biometricITC/Fingerprint-Toolbox/pull/36[Pull Request #36]
+* Continuous Multifactor Authentication Discussion (if there is time)
+** https://github.com/biometricITC/Administration/blob/0bdc95fa04c0652ca358246866caf9e29e7d6790/BIO_ESR.adoc[Proposed ESR Changes]
