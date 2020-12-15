@@ -1,0 +1,14 @@
+* iTC Task List review
+* Discussion of current status
+** Nothing outside the Fingerprint toolbox review at this time
+* Fingerprint Toolbox updates
+** Review of https://github.com/biometricITC/Fingerprint-Toolbox/pulls?q=is%3Apr+is%3Aclosed+sort%3Aupdated-desc[closed pull requests] since the last call
+** Review of any https://github.com/biometricITC/Fingerprint-Toolbox/pulls[open pull requests] that have been submitted by the time of the call
+*** https://github.com/biometricITC/Fingerprint-Toolbox/pull/48[Pull Request #48] for the attack potential table update (and https://github.com/biometricITC/Fingerprint-Toolbox/pull/45[Pull Request #45] as well)
+** Review of open https://github.com/biometricITC/Fingerprint-Toolbox/issues[issues]
+*** https://github.com/biometricITC/Fingerprint-Toolbox/issues/5[Issue #8] should be closed after the first public review (fixing the links)
+* Discussion of publishing the Fingerprint Toolbox for the first public review once the AP table update is propagated to all the attacks
+** Brian would create the necessary review documents and update the website
+* Review of https://github.com/biometricITC/Administration/pull/16[Toolbox Update Process] document
+* Continuous Multifactor Authentication Discussion (if there is time)
+** https://github.com/biometricITC/Administration/blob/0bdc95fa04c0652ca358246866caf9e29e7d6790/BIO_ESR.adoc[Proposed ESR Changes]
