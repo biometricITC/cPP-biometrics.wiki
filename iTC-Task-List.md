@@ -18,6 +18,7 @@ This is a rough list of the tasks needed to publish the PP-Module
     - [X] Publish update for review
     - [X] Publish final documents
   - [ ] Fingerprint toolbox
+    - [ ] Publish initial toolbox
     - [ ] Review feedback
     - [ ] Publish update for review
     - [ ] Publish final documents
