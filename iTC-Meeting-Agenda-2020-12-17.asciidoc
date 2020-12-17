@@ -6,7 +6,7 @@
 ** Review of any https://github.com/biometricITC/Fingerprint-Toolbox/pulls[open pull requests] that have been submitted by the time of the call
 *** https://github.com/biometricITC/Fingerprint-Toolbox/pull/48[Pull Request #48] for the attack potential table update (and https://github.com/biometricITC/Fingerprint-Toolbox/pull/45[Pull Request #45] as well)
 ** Review of open https://github.com/biometricITC/Fingerprint-Toolbox/issues[issues]
-*** https://github.com/biometricITC/Fingerprint-Toolbox/issues/5[Issue #8] should be closed after the first public review (fixing the links)
+*** https://github.com/biometricITC/Fingerprint-Toolbox/issues/8[Issue #8] should be closed after the first public review (fixing the links)
 * Discussion of publishing the Fingerprint Toolbox for the first public review once the AP table update is propagated to all the attacks
 ** Brian would create the necessary review documents and update the website
 * Review of https://github.com/biometricITC/Administration/pull/16[Toolbox Update Process] document
