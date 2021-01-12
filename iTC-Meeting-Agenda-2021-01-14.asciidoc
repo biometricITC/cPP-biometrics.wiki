@@ -1,0 +1,6 @@
+* iTC Task List review
+* Discussion of current status
+** No updates to the public review at this point
+* Review of https://github.com/biometricITC/Administration/pull/16[Toolbox Update Process] document
+* Continuous Multifactor Authentication Discussion
+** https://github.com/biometricITC/Administration/blob/0bdc95fa04c0652ca358246866caf9e29e7d6790/BIO_ESR.adoc[Proposed ESR Changes]
