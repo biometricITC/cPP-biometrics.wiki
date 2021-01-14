@@ -18,7 +18,7 @@ This is a rough list of the tasks needed to publish the PP-Module
     - [X] Publish update for review
     - [X] Publish final documents
   - [ ] Fingerprint toolbox
-    - [ ] Publish initial toolbox
+    - [X] Publish initial toolbox
     - [ ] Review feedback
     - [ ] Publish update for review
     - [ ] Publish final documents
@@ -31,3 +31,11 @@ This is a rough list of the tasks needed to publish the PP-Module
 - [X] Complete Vein toolbox
 - [X] Consider Interpretation Team process
   - [X] BIT volunteers
+- [ ] Publish process for editing/adding modalities
+- [ ] CMFA
+  - [ ] CMFA ESR
+    - [ ] Publish initial ESR for review
+    - [ ] Review feedback
+    - [ ] Publish update for review
+    - [ ] Publish final ESR
+  - [ ] CMFA PP-Module
