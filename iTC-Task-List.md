@@ -34,6 +34,7 @@ This is a rough list of the tasks needed to publish the PP-Module
 - [ ] Publish process for editing/adding modalities
 - [ ] CMFA
   - [ ] CMFA ESR
+    - [ ] Agree to publish ESR
     - [ ] Publish initial ESR for review
     - [ ] Review feedback
     - [ ] Publish update for review
