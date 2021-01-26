@@ -1,0 +1,13 @@
+* iTC Task List review
+* Discussion of current status
+** No updates to the public review at this point
+** First public review period will end on February 5
+* Continuous Multifactor Authentication Discussion
+** https://github.com/biometricITC/Administration/pull/18[Definition of Continuous]
+** https://github.com/biometricITC/Administration/pull/20[CMFA definition edit]
+** https://github.com/biometricITC/Administration/pull/21[Use case edit]
+** Other PRs added before the call
+** https://github.com/biometricITC/Administration/issues/22[CMFA Signal Verification/PAD]
+** https://github.com/biometricITC/Administration/issues/23[CMFA FAR/FRR]
+** Other open issues
+
