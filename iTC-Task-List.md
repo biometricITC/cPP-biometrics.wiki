@@ -31,7 +31,7 @@ This is a rough list of the tasks needed to publish the PP-Module
 - [X] Complete Vein toolbox
 - [X] Consider Interpretation Team process
   - [X] BIT volunteers
-- [ ] Publish process for editing/adding modalities
+- [X] Publish process for editing/adding modalities
 - [ ] CMFA
   - [ ] CMFA ESR
     - [ ] Agree to publish ESR
