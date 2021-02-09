@@ -1,0 +1,12 @@
+* iTC Task List review
+* Discussion of current status
+** Comments were received towards the end of the comment period
+** Cybersecurity Malaysia comment matrix has been uploaded to https://ccusersforum.onlyoffice.com/Products/Files/#2525535[CCUF OnlyOffice] (including GitHub links)
+* Fingerprint Toolbox review
+** Pull Requests for editorial changes have been https://github.com/biometricITC/Fingerprint-Toolbox/pulls?q=is%3Apr+is%3Aclosed+merged%3A%3E2021-02-01[merged]
+** Review of Pull Requests & Issues for https://github.com/biometricITC/Fingerprint-Toolbox/issues?q=is%3Aopen+CSM+in%3Atitle+[Cybersecurity Malaysia]
+** Review of https://github.com/biometricITC/Fingerprint-Toolbox/pull/67[Inventory update #67]
+** Review of proposed https://github.com/biometricITC/Fingerprint-Toolbox/pulls?q=is%3Apr+is%3Aopen+combined+in%3Atitle[combined attacks]
+** Review of https://github.com/biometricITC/Fingerprint-Toolbox/issues/51[mold release needed] Issue
+* Continuous Multifactor Authentication Discussion
+** If there is time
