@@ -44,3 +44,5 @@ The last topic of the call was about timelines. Given that the update period aft
 A Doodle link will be sent out to determine if there is a better time for the call. Depending on the response from the survey, the call time may change for the next call.
 
 The call ended at 11:00am EST.
+
+**EDIT: The next call will be on February 23, 2021 at 10am EST. This will be the new call schedule (every 2 weeks from this date).**
