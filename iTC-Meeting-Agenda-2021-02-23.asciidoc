@@ -1,0 +1,14 @@
+* iTC Task List review
+* Discussion of current status
+** Cybersecurity Malaysia provided the information to use https://github.com/biometricITC/Fingerprint-Toolbox/pull/73[moldable plastic as a mold material]
+** NIAP has stated that they expect the MDFPP v3.2 to be published in March, with work on v3.3 starting after that which will be updated to work with the BIO-PPM
+* Fingerprint Toolbox review
+** Review of https://github.com/biometricITC/Fingerprint-Toolbox/pull/69[Combined attack proposal #69]
+** Review of https://github.com/biometricITC/Fingerprint-Toolbox/pull/73[Moldable plastics proposal #73]
+** Discussion on how to move to the next phase of review:
+*** Put the entire update through full Public Review #2
+*** Put the first three molds to Proposed Draft and Moldable plastics to Public Review #1 (so the moldable plastics would be added after the toolbox is released)
+*** Put the entire toolbox to Proposed Draft
+* Continuous Multifactor Authentication Discussion
+** Review of any open https://github.com/biometricITC/Administration/pulls[pull requests]
+** Review of https://github.com/biometricITC/Administration/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+project%3AbiometricITC%2FAdministration%2F1[CMFA Issues]
