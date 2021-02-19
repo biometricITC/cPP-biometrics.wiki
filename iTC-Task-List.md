@@ -19,7 +19,7 @@ This is a rough list of the tasks needed to publish the PP-Module
     - [X] Publish final documents
   - [ ] Fingerprint toolbox
     - [X] Publish initial toolbox
-    - [ ] Review feedback
+    - [X] Review feedback
     - [ ] Publish update for review
     - [ ] Publish final documents
 - [X] Convert cPP to AsciiDoc
