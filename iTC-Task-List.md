@@ -1,5 +1,17 @@
 This is a rough list of the tasks needed to publish the PP-Module
 
+- [ ] NIAP MDF Preparation
+  - [ ] PP-Module Edits
+  - [ ] Public Review
+  - [ ] Publish Updates
+- [ ] CMFA
+  - [ ] CMFA ESR
+    - [ ] Agree to publish ESR
+    - [ ] Publish initial ESR for review
+    - [ ] Review feedback
+    - [ ] Publish update for review
+    - [ ] Publish final ESR
+  - [ ] CMFA PP-Module
 - [X] Public Review
   - [X] Complete Balloting
   - [X] Incorporate feedback/update PP-Module
@@ -32,11 +44,3 @@ This is a rough list of the tasks needed to publish the PP-Module
 - [X] Consider Interpretation Team process
   - [X] BIT volunteers
 - [X] Publish process for editing/adding modalities
-- [ ] CMFA
-  - [ ] CMFA ESR
-    - [ ] Agree to publish ESR
-    - [ ] Publish initial ESR for review
-    - [ ] Review feedback
-    - [ ] Publish update for review
-    - [ ] Publish final ESR
-  - [ ] CMFA PP-Module
