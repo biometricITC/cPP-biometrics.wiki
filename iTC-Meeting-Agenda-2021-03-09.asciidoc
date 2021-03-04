@@ -1,0 +1,11 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** Notice was sent out for moldable plastics review (explicitly to Cybersecurity Malaysia as well as in general to the iTC)
+** NIAP informed me they expect to be able to publish MDF v3.3 in 2021 (though no explicit timeline yet)
+** NIAP provided a number of comments on the PP-Module in preparation for use with the MDF
+* Review of NIAP comments
+** Discuss whether this should be handled as an Interpretation update or as a new release (a new release would mean no TDs needed for integration, which does make use simpler)
+** Discussion of open https://github.com/biometricITC/cPP-biometrics/issues?q=is%3Aissue+is%3Aopen+%5BNIAP%5D[NIAP Issues]
+* Continuous Multifactor Authentication Discussion (if there is time)
+** Review of any open https://github.com/biometricITC/Administration/pulls[pull requests]
+** Review of https://github.com/biometricITC/Administration/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+project%3AbiometricITC%2FAdministration%2F1[CMFA Issues]
