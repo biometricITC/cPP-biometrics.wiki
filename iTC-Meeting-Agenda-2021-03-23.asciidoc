@@ -1,0 +1,8 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** The comment period for the moldable plastics will close on March 26. The documents can be published for the Proposed Draft phase once any review is completed (no open pull requests or issues at this time)
+* Review/Discussion of open Pull Requests and Issues for PP-Module/SD/PP-Config
+** https://github.com/biometricITC/cPP-biometrics/projects/4[PP-Module v1.1 Project]
+* Continuous Multifactor Authentication Discussion
+** Review of any open https://github.com/biometricITC/Administration/pulls[pull requests]
+** Review of https://github.com/biometricITC/Administration/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+project%3AbiometricITC%2FAdministration%2F1[CMFA Issues]
