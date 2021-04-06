@@ -1,7 +1,7 @@
 This is a rough list of the tasks needed to publish the PP-Module
 
 - [ ] NIAP MDF Preparation
-  - [ ] NIAP Comment Review
+  - [X] NIAP Comment Review
   - [ ] PP-Module Edits
   - [ ] Public Review
   - [ ] Publish Updates
