@@ -7,10 +7,7 @@ This is a rough list of the tasks needed to publish the PP-Module
   - [ ] Publish Updates
 - [ ] CMFA
   - [ ] CMFA ESR
-    - [ ] Agree to publish ESR
-    - [ ] Publish initial ESR for review
-    - [ ] Review feedback
-    - [ ] Publish update for review
+    - [X] Publish update for review
     - [ ] Publish final ESR
   - [ ] CMFA PP-Module
 - [X] Public Review
