@@ -1,0 +1,15 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No comments have been received on the fingerprint toolbox review so far
+* Continuous Multifactor Authentication Discussion
+** Discussion of ballot and next steps
+* Review/Discussion of open Pull Requests and Issues for PP-Module/SD/PP-Config
+** (This could change based on new input before the call)
+** https://github.com/biometricITC/cPP-biometrics/projects/4[PP-Module v1.1 Project]
+** Issue/Pull Request review order:
+*** https://github.com/biometricITC/cPP-biometrics/issues/324[Issue #324]
+*** https://github.com/biometricITC/cPP-biometrics/pull/318[Pull Request #318]
+*** https://github.com/biometricITC/cPP-biometrics/pull/320[Pull Request #320]
+*** https://github.com/biometricITC/cPP-biometrics/pull/317[Pull Request #317]
+** Discussion of https://github.com/biometricITC/cPP-biometrics/issues/310[Strict guidance]
+
