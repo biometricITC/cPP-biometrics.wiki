@@ -1,0 +1,12 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates at this time
+* Review/Discussion of open Pull Requests and Issues for PP-Module/SD/PP-Config
+** (This could change based on new input before the call)
+** https://github.com/biometricITC/cPP-biometrics/projects/4[PP-Module v1.1 Project]
+** Issue/Pull Request review order:
+*** https://github.com/biometricITC/cPP-biometrics/pull/320[Pull Request #320]
+*** https://github.com/biometricITC/cPP-biometrics/pull/327[Pull Request #327]
+*** https://github.com/biometricITC/cPP-biometrics/pull/330[Pull Request #330] & https://github.com/biometricITC/cPP-biometrics/pull/329[Pull Request #329]
+*** Other open pull requests
+** Discussion of https://github.com/biometricITC/cPP-biometrics/issues/331[FAR minimum value]
