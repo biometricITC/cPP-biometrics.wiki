@@ -1,0 +1,13 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** All needed pull requests have been posted
+* Review/Discussion of open Pull Requests and Issues for PP-Module/SD/PP-Config
+** https://github.com/biometricITC/cPP-biometrics/projects/4[PP-Module v1.1 Project]
+** Order of review
+*** https://github.com/biometricITC/cPP-biometrics/pull/350[New artefact test modification]
+*** https://github.com/biometricITC/cPP-biometrics/pull/345[New types of tests]
+*** https://github.com/biometricITC/cPP-biometrics/pull/348[Use APCER/BPCER]
+*** https://github.com/biometricITC/cPP-biometrics/pull/347[IAPAR update]
+*** https://github.com/biometricITC/cPP-biometrics/pull/346[FPT_BDP_EXT.1 EA update]
+*** https://github.com/biometricITC/cPP-biometrics/pull/349[Strict Guidance update]
+* Steps for public review
