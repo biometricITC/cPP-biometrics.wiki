@@ -10,7 +10,7 @@ Call started at 10:00 am EDT
 * Naruki Kai
 * Fiona Pattinson
 * Greg Fiumara
-* Clare Pattan
+* Clare Parran
 * Jon Rolf
 
 ## Record of Decisions
