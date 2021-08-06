@@ -1,0 +1,9 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No comments have been made to this point
+* Review/Discussion of open Pull Requests and Issues for PP-Module/SD/PP-Config
+** https://github.com/biometricITC/Administration/pull/41[New artefact text update for admin policy]
+* Discuss plans for CMFA
+** Requests have been made to US, Spain, Sweden and Australia for position statements (some initial responses back that they will review)
+** How to proceed
+*** Start from clean template, or from current PPM?
