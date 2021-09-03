@@ -1,0 +1,34 @@
+Archived tasks related to the BIO-iTC.
+
+- [X] Public Review
+  - [X] Complete Balloting
+  - [X] Incorporate feedback/update PP-Module
+  - [X] Publish documents to NIAP, OnlyOffice and biometricITC.github.io
+- [X] Public Review Toolboxes
+  - [X] Eye toolbox
+    - [X] Review feedback
+    - [X] Publish update for review
+    - [X] Publish final documents
+  - [X] Face toolbox
+    - [X] Review feedback
+    - [X] Publish update for review
+    - [X] Publish final documents
+  - [X] Vein toolbox
+    - [X] Review feedback
+    - [X] Publish update for review
+    - [X] Publish final documents
+  - [X] Fingerprint toolbox
+    - [X] Publish initial toolbox
+    - [X] Review feedback
+    - [X] Publish update for review
+    - [X] Publish final documents
+- [X] Convert cPP to AsciiDoc
+- [X] Convert SD to AsciiDoc
+- [X] Convert Toolboxes to AsciiDoc
+- [X] Determine AVA_VAN and how to approach this with recognition (waiting on scheme direction)
+- [X] Complete Eye (iris) toolbox
+- [X] Complete Face toolbox
+- [X] Complete Vein toolbox
+- [X] Consider Interpretation Team process
+  - [X] BIT volunteers
+- [X] Publish process for editing/adding modalities
