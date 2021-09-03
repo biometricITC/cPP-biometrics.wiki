@@ -1,4 +1,4 @@
-This is a rough list of the tasks needed to publish the PP-Module
+This is a rough list of the tasks needed to publish the PP-Modules
 
 - [ ] NIAP MDF Preparation
   - [X] NIAP Comment Review
