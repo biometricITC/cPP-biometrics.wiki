@@ -1,0 +1,11 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+** Archive created at https://github.com/biometricITC/cPP-biometrics/wiki/Task-List-Archive
+* Discussion of current status
+** NIAP provided a review that stated their issues have been addressed at this point
+* Review/Discussion of open Pull Requests and Issues for PP-Module/SD/PP-Config
+** Discuss any new items made before the call
+** Discuss whether to issue a second full comment round or move to proposed release
+* https://github.com/biometricITC/Administration/pull/41[Admin PR #41] review
+* Discuss plans for CMFA
+** Requests have been made to US, Spain, Sweden and Australia for position statements (some initial responses back that they will review)
+*** Brian will reach out again after the next call
