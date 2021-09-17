@@ -1,0 +1,12 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** Discussion of BIO-iTC update for ICCC
+** Brian reached out to the schemes but has not heard back at this time
+* Review/Discussion of open Pull Requests and Issues for PP-Module/SD/PP-Config
+** https://github.com/biometricITC/cPP-biometrics/pull/353[Editorial fixes #353] & https://github.com/biometricITC/cPP-biometrics/pull/359[Continuing fixes #359]
+** https://github.com/biometricITC/cPP-biometrics/pull/354[Sample quality testing #354]
+** https://github.com/biometricITC/cPP-biometrics/pull/355[Performance testing #355]
+** https://github.com/biometricITC/cPP-biometrics/pull/356[FPT_BDP_EXT.1 updates #356]
+** https://github.com/biometricITC/cPP-biometrics/pull/357[PAD update #357]
+* If time, discuss updates to the modality update process
+** https://github.com/biometricITC/Administration/pull/41[Admin PR #41] review
