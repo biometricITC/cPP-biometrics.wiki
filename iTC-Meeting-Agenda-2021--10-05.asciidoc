@@ -1,0 +1,20 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates at this point
+* Discussion of ICCC presentation
+* Review/Discussion of open Pull Requests and Issues for PP-Module/SD/PP-Config
+** https://github.com/biometricITC/cPP-biometrics/pull/360[Sample quality testing updates to 354 #360]
+** https://github.com/biometricITC/cPP-biometrics/pull/354[Sample quality testing #354]
+** https://github.com/biometricITC/cPP-biometrics/pull/361[App Note update for FIA_MBV_EXT.3.1 #361]
+* Review/Discussion of open Pull Requests and Issues for Toolboxes
+** https://github.com/biometricITC/cPP-toolboxes/pull/47[Edits to match v1.1 changes #47]
+** The following for each individual toolbox to fix an inconsistency introduced with the v1.1 changes:
+*** https://github.com/biometricITC/Eye-Toolbox/pull/19[Eye TB #19]
+*** https://github.com/biometricITC/Face-Toolbox/pull/14[Face #14]
+*** https://github.com/biometricITC/Fingerprint-Toolbox/pull/74[Fingerprint #74]
+*** https://github.com/biometricITC/Vein-Toolbox/pull/12[Vein #12]
+* Updates to the modality update process
+** https://github.com/biometricITC/Administration/pull/41[Admin PR #41] review
+** https://github.com/biometricITC/cPP-toolboxes/pull/46/files[Issue template for new modality #46]
+*** This pull request will need some updating to match with the adjusted timelines from the https://github.com/biometricITC/Administration/pull/41[Admin PR #41] changes, but should be approved so new issues can be created for new modalities
+* CMFA Status discussion
