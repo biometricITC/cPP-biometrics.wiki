@@ -1,0 +1,49 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2021-10-05
+
+Call started at 10:02 am EDT
+
+== Attendees
+
+* Brian Wood
+* Naruki Kai
+* Clare Parran
+* Jon Rolf
+* Greg Ott
+
+== Record of Decisions
+* The current set of documents will be published for to the Proposed Draft stage.
+
+== Action Items
+* Brian will publish the documentation for the next stage of public review.
+* Brian will create a pull request for the Toolbox update for adding a new modality to be merged to the main branch.
+
+== Minutes
+There were no changes to the current status of the tasks.
+
+Brian then previewed his current draft presentation for the ICCC to see if there were any comments before providing it to the ICCC for preparation. There were no comments so it will be sent in.
+
+The call then turned to the open pull requests. All the pull requests were merged after little discussion (as they had all been approved before the call).
+
+* Review/Discussion of open Pull Requests and Issues for PP-Module/SD/PP-Config
+** https://github.com/biometricITC/cPP-biometrics/pull/360[Sample quality testing updates to 354 #360]
+** https://github.com/biometricITC/cPP-biometrics/pull/354[Sample quality testing #354]
+** https://github.com/biometricITC/cPP-biometrics/pull/361[App Note update for FIA_MBV_EXT.3.1 #361]
+* Review/Discussion of open Pull Requests and Issues for Toolboxes
+** https://github.com/biometricITC/cPP-toolboxes/pull/47[Edits to match v1.1 changes #47]
+** The following for each individual toolbox to fix an inconsistency introduced with the v1.1 changes:
+*** https://github.com/biometricITC/Eye-Toolbox/pull/19[Eye TB #19]
+*** https://github.com/biometricITC/Face-Toolbox/pull/14[Face #14]
+*** https://github.com/biometricITC/Fingerprint-Toolbox/pull/74[Fingerprint #74]
+*** https://github.com/biometricITC/Vein-Toolbox/pull/12[Vein #12]
+* Updates to the modality update process
+** https://github.com/biometricITC/Administration/pull/41[Admin PR #41] review
+
+The pull request https://github.com/biometricITC/cPP-toolboxes/pull/46/files[Issue template for new modality #46] was briefly discussed and agreed to be added to the Toolbox as a new issue template. Brian said he would add a link to the new public review process document and then publish it to the main branch.
+
+The group agreed to publish the current documents for the Proposed Draft public review stage.
+
+The next call will be cancelled as it conflicts with the ICCC 2021 (and the FIDO Authenticate conference), so the next call will be on November 2.
+
+The call ended at 10:31am EST.
