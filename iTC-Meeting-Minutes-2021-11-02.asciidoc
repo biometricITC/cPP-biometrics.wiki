@@ -1,0 +1,37 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2021-11-02
+
+Call started at 10:02 am EDT
+
+== Attendees
+
+* Brian Wood
+* Naruki Kai
+* Clare Parran
+* Jon Rolf
+* Greg Ott
+* Greg Fiumara
+
+== Record of Decisions
+* None
+
+== Action Items
+* Brian will update the dates/versions on all the docs assuming no further comments arrive by the deadline for v1.1PRE publication
+
+== Minutes
+Brian checked off the public review for the v1.1 updates. He will add a task for the NIAP update once PP_MDF_V3.3 is coming out.
+
+Brian pointed out that the dates and versions still need matching up, and that he will take care of that once the comment period closes. 
+
+Naruki asked if there were any questions on the presentation at ICCC. Brian stated the ones he remembered were about interest in CMFA and in working with the OS group. He said he would reach out to that group.
+
+There were no current open pull requests or issues related to the current comment period.
+
+The call then turned to discussing CMFA and how to proceed with working on this. One of the main concerns is that no schemes have provided signing statements for the ESR, so there is unclear support for proceeding with the work. Brian pointed out that there was interest, but there also seemed to be a little bit of a problem in that until there was more of a structure to the work no one was willing to provide support, but it was hard to proceed with the work until there was support. To move forward Brian suggested breaking the project into components instead of trying to actually begin full work on on the PPM.
+
+Brian suggested looking at three pieces: what are the inputs, how are they weighted/scored, and how is the final score calculated from the scored/weighted inputs. The group decided that focusing initially in the inputs, thinking about the types and how they would be trusted, would be the first phase. One point that was made is what happens if someone has a new type of sensor/input that hasn't been specified. Brian pointed out that this should be handled similar to the addition of tests to the PAD, so that any component would be reviewed and approved before use. While not ideal (in terms of timing), it would provide a way to ensure consistency in the evaluations.
+
+The next call will start discussions related to the various types of inputs and how to categorize them. It was felt that at this point, to keep things simple, that it would be up to the vendor to specify the trust associated with any specific input/component, and that if such an input was not trusted by the admin that it should be removed (as opposed to having the trust values modified by the admin). This may be changed later, but for now was thought to be the simplest path forward.
+
+The call ended at 10:52am EDT.
