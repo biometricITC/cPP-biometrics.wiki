@@ -1,0 +1,6 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** Publication of v1.1PRE
+* CMFA discussion
+** Input categories
+** Possible Trust claims
