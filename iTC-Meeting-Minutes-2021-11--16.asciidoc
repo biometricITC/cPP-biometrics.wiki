@@ -1,0 +1,29 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2021-11-16
+
+Call started at 10:02 am EST
+
+== Attendees
+
+* Brian Wood
+* Naruki Kai
+* Clare Parran
+* Jon Rolf
+* Greg Ott
+* Greg Fiumara
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a review of the task list. Brian added a few more items and checked off all the ones for the v3.3 update. 
+
+Brian stated that he had uploaded all the published docs and got all the IT branches updated. On the call a few not updated versions were found on the website which he said he would update after the call.
+
+The call then moved on to discussing possible input categories for the CMFA system. These were tracked as https://github.com/biometricITC/cPP-CMFA/issues?q=is%3Aissue+is%3Aopen+label%3A%22Input+Category%22[Issues] for future discussion. Within each issue, the types of inputs that were thought to be useful/possible were listed. One discussion point was about items that may require tracking over time, as opposed to point-in-time information. For example, knowing you left home and went to work at the normal time, which would require knowledge of home/work as well as checking the route was not disjointed. It was thought that this tracking was best done as a feature of the CMFA so the data would be kept secure and not made available outside as opposed to expecting an external service to provide the data (and potentially not be done in a secure manner).
+
+The call ended at 10:55am EST.
