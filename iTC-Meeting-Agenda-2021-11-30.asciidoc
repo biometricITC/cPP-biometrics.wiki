@@ -1,0 +1,5 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+* CMFA discussion
+** Input categories
+*** Classifications of trust for input categories (for example trust on EAP-TLS vs public network for Wi-Fi)
