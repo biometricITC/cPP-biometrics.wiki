@@ -1,0 +1,26 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2021-11-30
+
+Call started at 10:02 am EST
+
+== Attendees
+
+* Brian Wood
+* Clare Parran
+* Jon Rolf
+* Greg Ott
+* Greg Fiumara
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a review of the task list. There were no updates. 
+
+The call then moved on to discussing the types of parameters that should be used when determining trust of an input. The trust parameters were added in a new issue. Individual parameter thoughts for different inputs was added into the issues for the categories. These were tracked in the comment in these https://github.com/biometricITC/cPP-CMFA/issues?q=is%3Aissue+is%3Aopen+label%3A%22Input+Category%22[Issues]. Future edits will be tracked through the comments in these issues.
+
+The call ended at 11:00am EST.
