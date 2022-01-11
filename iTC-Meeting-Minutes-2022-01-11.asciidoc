@@ -1,0 +1,32 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2022-01-11
+
+Call started at 10:03 am EST
+
+== Attendees
+
+* Brian Wood
+* Clare Parran
+* Naruki Kai
+* Jon Rolf
+* Greg Fiumara
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a review of the task list. There were no updates.
+
+Brian announced that NIAP is starting the work on the PP_MDF_V3.3 which will include the BIO PPM updates this month. He will be participating and will relay progress to this group and coordinate any updates (especially as the release date for the new PP approaches). 
+
+The first topic was a quick review of the previous work, reviewing the https://github.com/biometricITC/cPP-CMFA/issues?q=is%3Aissue+is%3Aopen+label%3A%22Input+Category%22[Issues] that had been created of the inputs, trust, scoring and management. A few additional comments were added to the https://github.com/biometricITC/cPP-CMFA/issues/11[combined input] issue based on the review. This was focused on the privacy issues around the data that would be collected and that it not be allowed outside the boundary of the execution environment for the CMFA client system.
+
+After the review, the call focused on reviewing the https://github.com/biometricITC/Administration/blob/master/CMFA_ESR.adoc#essential-security-requirements[ESRs] as currently defined for CMFA. Each of these was discussed compared to the issues that had been created and whether there were any gaps (at this point) in what was recorded vs the expectation for the ESR. One additional point was made to https://github.com/biometricITC/cPP-CMFA/issues/14[management controls] specifying that the vendor must set a minimum CMFA set to be used to ensure that sufficient inputs are checked. While the customer may add inputs, the minimum set would be specified by default.
+
+The final discussion point was about next steps. Brian proposed starting to look at what the SFRs should look like, yet there was concern that without any position statements from schemes, this is not going to be accepted. Brian then proposed that the iTC work on an overview document (sort of an outline of the PP intro) and draft SFRs that could be used to explain what is being targeted by the PP-Module. The hope is that this would provide the information needed by the schemes to actually provide position statements (or to make suggestions to get them). This was agreed, so the next call will start on the contents of that overview.
+
+The call ended at 10:57am EST.
