@@ -12,5 +12,7 @@ This is a rough list of the tasks needed to publish the PP-Modules
     - [X] Publish final ESR
   - [ ] CMFA PP-Module
     - [X] Input Categories
-    - [ ] Input scoring/weighting
-    - [ ] Score calculation
+    - [X] Input scoring/weighting
+    - [X] Score calculation
+    - [ ] Draft overview
+    - [ ] Draft SFRs
