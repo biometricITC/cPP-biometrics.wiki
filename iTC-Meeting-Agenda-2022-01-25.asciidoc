@@ -1,0 +1,6 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** NIAP has announced starting work for PP_MDF_V3.3 which will include the Biometrics PP-Module, but the first meeting hasn't been scheduled yet
+* CMFA discussion
+** Outline for Overview document
+** SFR categories
