@@ -1,0 +1,5 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** NIAP has announced the first meeting is at 12pm on February 8 (an hour after this meeting)
+* CMFA discussion
+** Review of https://github.com/biometricITC/cPP-CMFA/blob/working/MOD/MOD-CMFA.adoc[CMFA description] template to work on outline
