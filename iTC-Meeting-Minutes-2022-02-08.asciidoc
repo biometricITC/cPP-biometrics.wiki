@@ -1,0 +1,41 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2022-02-08
+
+Call started at 10:04 am EST
+
+== Attendees
+
+* Brian Wood
+* Clare Parran
+* Naruki Kai
+* Jon Rolf
+* Greg Ott
+* Greg Fiumara
+
+== Record of Decisions
+* None
+
+== Action Items
+* Brian, Clare and Greg O will work on editing/creating some new content for the CMFA overview (as marked in the draft document) before the next call
+
+== Minutes
+The call started with a review of the task list. Brian reviewed the added timeline for the completion of the CMFA overview. Naruki stated that the CCDB is proposing to meet in May, so there may be a little extra time to complete the document in preparation for the meeting (as the current target completion is April 15).
+
+Brian noted that the Mobility TC was scheduled to meet an hour after this call (on the call it was stated that the goal is to publish the MDF v3.3 in 6 months or less).
+
+The main topic of the call was then to review the https://github.com/biometricITC/cPP-CMFA/blob/working/MOD/MOD-CMFA.adoc[CMFA overview] document and start working on an outline of items to edit from the Biometrics document or to add. Items to be added were listed in bullets in each section of the document, and volunteers to write/edit one of the sections are added in bold to that section.
+
+Brian provided a quick outline of the document, noting the sections he had added to the biometrics. He also quickly pointed out the SFR sections and the possible categories that should be reviewed along with some of the topics as to why. 
+
+The call focused on the overview section, going through each individual section to add bullets to be used for the editing of that section. 
+
+When the group got to the diagram for the TOE, the question was what the diagram should look like. The consensus was to take the flow portion of the Biometrics diagram and add it to this diagram (likely changing the overall look), to make it clear how the CMFA would work, not just the inputs. Brian stated he would work on this later.
+
+It was decided to tweak the description of USE CASE 1 to better match CMFA, but USE CASE 2 was left alone. A USE CASE 3 was added to handle using CMFA to unlock an external service (such as a door) in some manner. 
+
+After the review, several people volunteered to edit portions of the document before the next call. 
+
+Brian stated he would post the document to the Working branch and changes can be made there.
+
+The call ended at 10:54am EST.
