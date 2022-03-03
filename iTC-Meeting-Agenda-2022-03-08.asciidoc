@@ -1,0 +1,9 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** NIAP has provided feedback for the next MDF update
+* Biometrics PP-Module v1.1 discussion for PP_MDF_V3.3 update
+** NIAP is proposing to add the https://github.com/biometricITC/cPP-biometrics/issues/188[FIA_HYB_EXT.1] back to the PP-Module. This had been removed originally based on thinking that it should be part of the PP_MDF. Now the thinking is to have this as part of the PP-Module instead.
+** The https://commoncriteria.github.io/pp/mobile-device/mobile-device-release.html#FIA_UAU.5[FIA_UAU.5] update proposed here shows how NIAP would edit the PP_MDF_V3.3, which would then require that any hybrid use a biometric that has been reviewed as part of the PP-Module components.
+** The branch for this change in the PP_MDF_V3.3 is https://github.com/commoncriteria/mobile-device/tree/biometrics-cPP[here]
+* CMFA discussion
+** Review of the https://github.com/biometricITC/cPP-CMFA/pulls[Pull Requests] submitted for the CMFA overview document
