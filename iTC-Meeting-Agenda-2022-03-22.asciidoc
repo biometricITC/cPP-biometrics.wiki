@@ -4,3 +4,4 @@
 ** Naruki - if there is feedback from ESR review
 * CMFA discussion
 ** Review of the https://github.com/biometricITC/cPP-CMFA/pulls[Pull Requests] submitted for the CMFA overview document
+** Discuss SFRs to be included
