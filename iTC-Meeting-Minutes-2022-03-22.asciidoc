@@ -1,0 +1,39 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2022-03-22
+
+Call started at 10:02 am EDT
+
+== Attendees
+
+* Brian Wood
+* Naruki Kai
+* Jon Rolf
+* Greg Ott
+* Greg Fiumara
+
+== Record of Decisions
+* None
+
+== Action Items
+* Brian will make some updates to pull requests and notify for review
+* Brian will work on updating the CMFA diagram
+
+== Minutes
+The call started with a review of the task list. Brian stated he updated the dates on the task list and checked off the hybrid conversation. He also noted that the MDF v3.3 should be published relatively soon (probably by June).
+
+The first topic was a review of https://github.com/biometricITC/cPP-CMFA/pull/15[PR #15]. The discussion focused on clarity around what is the domain of the CMFA vs the domain of the computer. It was agreed that this should be moved to the intro, as to an explanation of the boundary between the CMFA and computer at this point, and how the CMFA isn't making decisions, but providing information for the computer to use in making decisions.
+
+It was also discussed that we should look at adding some examples of how the scores could be used, such as having different reporting/scoring thresholds that could be used for different security levels (an example was to use different scores to lock MDF SDP data vs whole device lock).
+
+The last topic on this was to add into the explanation about how prompting for new authentication credentials is handled, from the system and not the CMFA, based on how the system uses the CMFA data. This was prompted by the statement that CMFA should not require use input, and so it was thought that some clarity about how this is handled should be added.
+
+Brian will update the PR with these changes for review by the group before the next call.
+
+The next issue discussed was https://github.com/biometricITC/cPP-CMFA/pull/16[PR #16]. The main comment on this change was that the use of template was confusing, since it seems like it is a biometric template, of which the user data may be a part. The agreement was to change the term from template to profile and that this should provide clarity.
+
+The last topic of review was https://github.com/biometricITC/cPP-CMFA/pull/17[PR #17]. This pull request was ok, but there were concerns about the diagram and how the management functions are shown in the diagram vs how they are explained in the text. Brian agreed a new diagram is needed and would work on updating it (though it may be slow for a few weeks to get to it). This PR will be on hold until a new diagram is provided to make sure it is clear how the system would work. Brian stated that he felt the "Admin" block in the diagram is really just the interface between the EMM and the Engine, communicating with the EMM and them publishing the policy internally for the CMFA Engine, but not actually doing any active "work" in terms of CMFA decisions. This will be clarified in the updated diagram (and given some other type of label).
+
+Also during this discussion the topic of user privacy was raised as the data collected here could be considered PII. Brian stated that he expected this to be handled by how the security parameters for the CMFA are stored, such that they are isolated from the main OS and not able to be exported except under debug conditions (which would be out of scope of normal operations). He suggested some FDP_ACC/FDC_ACF SFRs as a good way to ensure that the data cannot be accessed otherwise given the totality of what is being collected. He said that it may be possible to use privacy SFRs to ensure the protection of the user data, but felt that going with a strict approach of overall data security the privacy component would be handled automatically while the privacy would leave out configuration data and other non-PII info. To ensure this topic would be reviewed again later, he created https://github.com/biometricITC/cPP-CMFA/issues/18[Issue #18]. Naruki and Brian are assigned for later review (Naruki has experience with the privacy requirements).
+
+The call ended at 11:01am EDT.
