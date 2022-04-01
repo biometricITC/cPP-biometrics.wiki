@@ -1,0 +1,8 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** Naruki - if there is feedback from ESR review
+* CMFA discussion
+** Review of the https://github.com/biometricITC/cPP-CMFA/pulls[Pull Requests] submitted for the CMFA overview document
+*** Merge https://github.com/biometricITC/cPP-CMFA/pull/15[P% #15] and https://github.com/biometricITC/cPP-CMFA/pull/16[PR #16]
+*** https://github.com/biometricITC/cPP-CMFA/pull/17[PR #17] is not ready (Brian has not created the new diagram)
+** Discuss SFRs to be included
