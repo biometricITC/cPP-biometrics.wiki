@@ -21,8 +21,8 @@ This is a rough list of the tasks needed to publish the PP-Modules
   - [ ] CMFA Overview Project - Target Completion Date: 2022-04-15
     - [ ] ESR Review
       - [X] Start : 2022-02-01
-      - [ ] Complete : 2202-02-28
-      - [ ] ESR Edits Needed (if needed, new project added)
+      - [X] Complete : 2202-02-28
+      - [X] ESR Edits Needed (if needed, new project added)
     - [ ] PP-MOD Overview
       - [X] Overview Headings : 2022-02-08
       - [X] Overview Outline : 2022-02-22
