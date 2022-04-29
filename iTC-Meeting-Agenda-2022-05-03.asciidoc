@@ -1,0 +1,7 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** MDF v3.3 should be put out for final review soon
+* CMFA discussion
+** Review of the https://github.com/biometricITC/cPP-CMFA/pulls[Pull Requests] submitted for the CMFA overview document
+*** Merge https://github.com/biometricITC/cPP-CMFA/pull/17[PR #17] if any edits can be made during the call (or if there are none to be made)
+** Continue discussion of SFRs to be included https://github.com/biometricITC/cPP-CMFA/issues/19[Issue #19]
