@@ -1,0 +1,45 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2022-05-03
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Clare Parran
+* Greg Fiumara
+* Naruki Kai
+* Jon Rolf
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a review of the task list. The work is progressing, and it looks like we will be ready after the CCUF (but not too far out).
+
+Brian then noted that NIAP had published the latest PP_MDF_V3.3 draft for comment at the end of last week. This points to a likely June release timeframe as expected.
+
+The first topic was a discussion of https://github.com/biometricITC/cPP-CMFA/pull/17[PR #17]. It was agreed to merge this change on the call at this time with little discussion (most people on the call had reviewed it since the last call).
+
+The main topic of the call was https://github.com/biometricITC/cPP-CMFA/issues/19[Issue #19] discussing the SFRs that should be looked at for inclusion in the summary. Further comments were added in the Issue related to each of the categories and what it was decided that should be reviewed. 
+
+It was agreed at this time that crypto requirements would not be included in the PP as the platform should provide them. Clare asked if this was always the case, and Brian pointed out that if CMFA were to be considered an application (one that ran in a protected space), that something along the lines of the App PP could be used to bring in the crypto requirements so they still wouldn't have to be part of this PP.
+
+The next category of Data Protection left the FDP_RIP requirement as optional. It wasn't clear if this should be the responsibility of the TOE or the platform, so leaving as optional for now would provide some flexibility while still noting the importance of the function. Clare then pointed out that the Information Flow Control for input may be better handled by Trusted Path SFRs, and this was generally agreed to, so they would be considered for inclusion instead of FDP_IFC. Everyone still agreed on the FDP_ACC/ACF requirements though for protection of the CMFA data once the input has been collected.
+
+For I&A, beyond enrollment and verification, the main topics were profile and input quality requirements. It isn't clear how those requirements would need to be written, but they would be needed.
+
+The discussion of PAD caused a number of questions. One was whether PAD should be per input or per profile. It was agreed that per input was likely to actually be something that could be resolved (tested), while per profile would likely be too complicated (due to the potential variable inputs to check). It was also discussed about whether PAD should be required or not. The general thinking is that PAD overall is mandatory (and maybe should be called Signal Verification instead of PAD as in the diagram), but that what it means for any particular input would be defined individually such that some inputs may not have any specific PAD done (it is just accepted), while others may have a check, such that the totality of inputs may include things that are "checked" and things that are "unchecked" and fed into the system with appropriate Trust Scores (or weights).
+
+The next topic was management. Here it was agreed that a listing of the management functions and possibly some sort of default settings was needed. There was a question about trusted management. Brian stated that trusted management should be handled by MDM Agent or something similar instead of directly from the CMFA system as that would likely add a lot of complexity.
+
+Management though led to a question of what the user can do vs the admin. For example can the user turn CMFA off (like on vacation), or can they choose to enroll (or not enroll) some components (like biometrics) and how would that impact the score. This may need to be handled via some sort of flexibility in the management functions (i.e. the settings that can be available). There was also a question about the boundaries of what a user may be able to set. For example if the admin sets the work time to 8am-5pm and the person works from 7am-4pm, can they make that adjustment?
+
+The last topic was about FPT, and whether things like trusted update should be included. Brian stated that like with the crypto, this could be handled by an App PP as the base, instead of directly here. 
+
+The call ended with Brian asking everyone to look at the comments and provide some text around them that can be included in the draft.
+
+The call ended at 11:00am EDT.
