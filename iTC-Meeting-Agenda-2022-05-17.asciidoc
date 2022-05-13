@@ -1,0 +1,10 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** MDF v3.3 review period has closed (by the time of the call)
+* CMFA discussion
+** Going to pause CMFA as several new Biometrics issues have been reported
+* Biometrics Issues
+** As MDF v3.3 will be published soon, one lab has started looking at the new requirements and generated a number of Issues for review
+** https://github.com/biometricITC/cPP-biometrics/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+label%3ASD[Supporting Doc Issues]
+** https://github.com/biometricITC/cPP-biometrics/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+label%3APP-Config+[PP-Configuration Issues]
+** https://github.com/biometricITC/cPP-toolboxes/issues[Toolbox Issues]
