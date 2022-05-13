@@ -18,8 +18,8 @@ This is a rough list of the tasks needed to publish the PP-Modules
     - [X] Score calculation
     - [ ] Draft overview
     - [ ] Draft SFRs
-  - [ ] CMFA Overview Project - Target Completion Date: 2022-04-15
-    - [ ] ESR Review
+  - [ ] CMFA Overview Project - Target Completion Date: 2022-??-??
+    - [X] ESR Review
       - [X] Start : 2022-02-01
       - [X] Complete : 2202-02-28
       - [X] ESR Edits Needed (if needed, new project added)
