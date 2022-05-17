@@ -7,6 +7,7 @@ This is a rough list of the tasks needed to publish the PP-Modules
   - [X] Publish Updates
 - [ ] NIAP MDF v3.3 Update
   - [X] FIA_HYB_EXT.1 discussion
+  - [ ] Open Issues related to MDF v3.3 release
   - [ ] NIAP version info provided
 - [ ] CMFA
   - [X] CMFA ESR
