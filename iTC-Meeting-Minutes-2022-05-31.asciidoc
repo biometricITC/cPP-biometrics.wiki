@@ -1,0 +1,40 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2022-05-31
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Clare Parran
+* Greg Fiumara
+* Naruki Kai
+* Ahmad Dahari Jarno
+* Jim Arnold
+
+== Record of Decisions
+* None
+
+== Action Items
+* Brian will create pull requests for several issues
+
+== Minutes
+The call started with a review of the task list. Brian will add a new item for the MDF issues.
+
+The call then moved on to the https://github.com/biometricITC/cPP-biometrics/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+label%3ASD[Supporting Doc Issues] and started at https://github.com/biometricITC/cPP-biometrics/issues/372[Issue #372] and worked through all the issues that had not yet been reviewed on a call. 
+
+The first issue discussed was https://github.com/biometricITC/cPP-biometrics/issues/372[Issue #372]. The https://github.com/biometricITC/cPP-biometrics/pull/381[PR #381] was slightly edited and merged, which then also closed this issue.
+
+The next https://github.com/biometricITC/cPP-biometrics/issues/373[Issue #373] was discussed and specific changes were proposed. Brian will create a pull request to be reviewed on the next call.
+
+https://github.com/biometricITC/cPP-biometrics/issues/374[Issue #374] was discussed and it was proposed to add a condition to the testing requirement up front so it will be clear it is optional. Brian will create a pull request to be reviewed on the next call.
+
+The https://github.com/biometricITC/cPP-biometrics/issues/375[Issue #375] was discussed and agreed that this is largely resolved by the changes proposed in https://github.com/biometricITC/cPP-biometrics/issues/373[Issue #373] and https://github.com/biometricITC/cPP-biometrics/issues/374[Issue #374]. An additional statement will be added by Brian in a pull request for the next call.
+
+The https://github.com/biometricITC/cPP-biometrics/issues/376[Issue #376] was closed based on the response provided by Naruki about the origins of this requirement. It was agreed that this could be handled during an evaluation as knowledge of actual testing is gained.
+
+The https://github.com/biometricITC/cPP-biometrics/issues/377[Issue #377] will be resolved by changing shall to should, and then adding some additional text that this is targeted to a single device and that the evaluator will need to provide justification about the level of effort being roughly a week for the testing. Brian will create a pull request to be reviewed on the next call.
+
+The last topic to be discussed was https://github.com/biometricITC/cPP-biometrics/issues/370[Issue #370]. In the end the question was whether the evaluation activity should remain a memory dump or if it should be changed to be a documentation review with a more detailed architectural design provided in the BMD since it is highly unlikely that any normal products to be evaluated would be able to provide the dump capability, and as such would require specialized builds that may not provide assurance that matches with the level of effort needed to create them.
+
+The call ended at 11:01am EDT.
