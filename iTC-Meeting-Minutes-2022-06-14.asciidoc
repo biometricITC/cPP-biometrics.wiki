@@ -1,0 +1,36 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2022-06-14
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Ott
+* Clare Parran
+* Greg Fiumara
+* Naruki Kai
+* Jim Arnold
+
+== Record of Decisions
+* None
+
+== Action Items
+* Brian will update and create pull requests
+
+== Minutes
+The call started with a review of the task list. There were no updates
+
+The call then moved on to the https://github.com/biometricITC/cPP-biometrics/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement+label%3ASD[Supporting Doc Issues] and looked at the open pull requests. 
+
+https://github.com/biometricITC/cPP-biometrics/pull/379[PR #379] was first reviewed and merged with no comments. This was followed by https://github.com/biometricITC/cPP-biometrics/pull/382[PR #382], https://github.com/biometricITC/cPP-biometrics/pull/383[PR #383], https://github.com/biometricITC/cPP-biometrics/pull/384[PR #384] and https://github.com/biometricITC/cPP-biometrics/pull/385[PR #385]. Some minor edits were made to some of the pull requests for typos before the merges.
+
+The next topic was https://github.com/biometricITC/cPP-biometrics/pull/386[PR #386]. It was determined on review that Brian had made part of the updates in the wrong section (the updates in 2.3.3 were supposed to be in 2.3.2). Brian will fix that and post the updated change for review.
+
+Next https://github.com/biometricITC/cPP-biometrics/pull/380[PR #380] was discussed, which also led to a discussion of https://github.com/biometricITC/cPP-biometrics/pull/387[PR #387]. The initial discussion was how to perform testing on whether the samples or templates are available in memory. As the system is not supposed to be exposed to the main OS, it is thought that this could be handled by more design information as opposed to direct testing. The TSFI testing though should still be done if any interfaces are possibly available on the device (likely via the SDK for the system).
+
+Brian will propose an update to the two pull requests that will expand the testing expectations for https://github.com/biometricITC/cPP-biometrics/pull/387[PR #387] and more design information for https://github.com/biometricITC/cPP-biometrics/pull/380[PR #380].
+
+The last topic of the call was https://github.com/biometricITC/cPP-biometrics/issues/378[Issue #378]. The discussion focused on how to provide linkage to the proper modality toolboxes to the evaluator. The PP-Configuration will be updated to explicitly note the Toolbox Overview and also some information about the toolbox modality. The Toolbox Overview will also be updated to explain how to find the correct modality toolboxes and how to properly list them for an evaluation. Brian will work on creating pull requests for these updates before the next call.
+
+The call ended at 10:59am EDT.
