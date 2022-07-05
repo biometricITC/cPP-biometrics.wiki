@@ -1,0 +1,9 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates
+* CMFA discussion
+** Going to pause CMFA as several new Biometrics issues have been reported
+* Biometrics Issues
+** https://github.com/biometricITC/cPP-toolboxes/pulls[Toolbox Pull Requests]
+** https://github.com/biometricITC/Fingerprint-Toolbox/pulls[Fingerprint Toolbox Pull Requests]
+** https://github.com/biometricITC/Face-Toolbox/pulls[Face Toolbox Pull Requests]
