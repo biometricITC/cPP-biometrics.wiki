@@ -1,0 +1,10 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates
+* CMFA discussion
+** Going to pause CMFA as several new Biometrics issues have been reported
+* Biometrics Issues
+** https://github.com/biometricITC/cPP-toolboxes/pull/58[Artefact lifespan]
+** https://github.com/biometricITC/Face-Toolbox/pull/18[Face Type 2 changes]
+* Discussion about approval (prior to getting version info from NIAP)
+** Brian will update all the dates once we have an agreement about the approval process for review (the dates will be kept the same at that point with the only following change being the PP_MDF dates being fixed before final publication)
