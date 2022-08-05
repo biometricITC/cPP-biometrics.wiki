@@ -1,0 +1,13 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** Draft documents were posted for review on Tuesday (I forgot to add dates to the website for the end of the comment period)
+* CMFA discussion
+** Going to pause CMFA as several new Biometrics issues have been reported
+* ICCC Discussion
+** Who is planning to attend, and is it worth trying to schedule as working session during the CCUF?
+* Biometrics Toolbox Issues (adding the percentages tables)
+** https://github.com/biometricITC/Eye-Toolbox/pull/22[Eye updates]
+** https://github.com/biometricITC/Face-Toolbox/pull/19[Face updates]
+** https://github.com/biometricITC/Fingerprint-Toolbox/pull/79[Fingerprint updates]
+** https://github.com/biometricITC/Vein-Toolbox/pull/15[Vein updates]
+** NIAP still has not released their last round of review, so it isn't clear how long it will take to get to the final publication
