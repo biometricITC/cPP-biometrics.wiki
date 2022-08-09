@@ -1,0 +1,36 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2022-08-09
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Greg Ott
+* Naruki Kai
+* Clare Parron
+* Jim Arnold
+
+== Record of Decisions
+* None
+
+== Action Items
+* Brian will create pull requests for the toolboxes to be published
+
+== Minutes
+The call started with a review of the task list. There were no updates at this time.
+
+Brian asked who would be attending the ICCC/CCUF meetings in Spain to see whether there was enough interest to possibly have a face-to-face meeting. There is enough potential interest to ask for space for a meeting so Brian will make the request to the CCUF about a time and space.
+
+The call then turned to a review of the open toolbox pull requests. The first pull request reviewed was https://github.com/biometricITC/Vein-Toolbox/pull/15[Vein updates] as this had already been approved prior to the call. This was merged.
+
+The next item was https://github.com/biometricITC/Eye-Toolbox/pull/22[Eye updates]. This was actively edited to change the time period for images to match the proposed images retention policies for the Face toolbox. The edits also included adding rows for using eye mimicry photos and contact lenses. Once these changes were made, the pull request was merged.
+
+Next was a review of the https://github.com/biometricITC/Face-Toolbox/pull/19[Face updates]. These were approved and merged quickly.
+
+The last topic reviewed was the https://github.com/biometricITC/Fingerprint-Toolbox/pull/79[Fingerprint updates] pull request. The new mold rows were reviewed and edited to have longer times (up to 1 year). As no one was certain about the moldable plastics, these were left with a shorter timeframe (and as they are easier to create). Similarly all the ratios were raised to 80% for the molds. The silicon artefacts were also given a 26 week lifespan as that material is well known to provide long-lasting artefacts.
+
+After these changes were merged, all the updates based on the original set reported by the lab have been closed. Brian will create pull requests for the latest toolboxes in preparation for publication.
+
+The call ended at 10:45am EDT.
