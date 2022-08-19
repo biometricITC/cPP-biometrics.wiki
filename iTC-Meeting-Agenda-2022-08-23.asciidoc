@@ -1,0 +1,16 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** NIAP updates on release
+* Toolbox updates
+** All toolboxes published at v3
+* Biometrics Updates (in preparation for final publication)
+** https://github.com/biometricITC/cPP-biometrics/pull/392[Allowed List changes]
+** https://biometricitc.github.io/PP-allowed.html[Allowed List]
+** https://github.com/biometricITC/cPP-toolboxes/pull/61[Toolbox date change]
+* Publication of final docs
+** Need to update the main branch and generate files
+** Will send PDFs to NIAP in addition to posting them on BIO-iTC site (will be uploaded to NIAP and CC Portal)
+** Final publication will be set for September 12 (I will post the website update that day for all the new versions)
+* CMFA discussion
+** Go back to previous work and target ICCC as time to release proposed draft?
+** I have requested 2 hours for an open meeting at the CCUF. This could be to do work or to present this to anyone interested. A second time could be requested to split this out?
