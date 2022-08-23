@@ -1,0 +1,34 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2022-08-23
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Greg Ott
+* Naruki Kai
+* Clare Parron
+* Jim Arnold
+* Ahmad Dahari Jarno
+
+== Record of Decisions
+* None
+
+== Action Items
+* Brian will resolve the conflicts between the new draft and the current v1.0 before merging the changes
+
+== Minutes
+The call started with a review of the task list. Brian had marked off everything under the MDF integration except the main bullet which he would do at publication.
+
+A quick review of the changes in https://github.com/biometricITC/cPP-biometrics/pull/392[Allowed List changes] and https://github.com/biometricITC/cPP-toolboxes/pull/61[Toolbox date change] was made and then they were merged. Brian then created the pull requests to the main branch for final publication. Both pull requests have changes to resolve before final merge. Brian also showed the https://biometricitc.github.io/PP-allowed.html[Allowed List] where other PP-Modules will be listed (this also needed an edit).
+
+Once the final merges are accomplished he will send the files to NIAP for their publication as well as getting them ready to post on the iTC page. He will set this to be done on September 12 (barring any notice from NIAP about a needed delay).
+
+Brian asked if there was any issue with resuming discussions around CMFA starting with the next call and there were none. By agreement the next call will be cancelled so the next call will be in 4 weeks.
+
+At this time it was agreed to leave the CCUF request as open for discussions that are based on whatever seems important closer to the meetings.
+
+The call ended at 10:18am EDT.
