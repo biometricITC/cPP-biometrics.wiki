@@ -5,7 +5,7 @@ This is a rough list of the tasks needed to publish the PP-Modules
   - [X] PP-Module Edits
   - [X] Public Review
   - [X] Publish Updates
-- [ ] NIAP MDF v3.3 Update
+- [X] NIAP MDF v3.3 Update
   - [X] FIA_HYB_EXT.1 discussion
   - [X] Open Issues related to MDF v3.3 release
   - [X] NIAP version info provided
