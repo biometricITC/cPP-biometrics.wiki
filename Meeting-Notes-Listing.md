@@ -1,5 +1,6 @@
 ##  This is the repository of links to the meeting notes
 
+- [September 20, 2022](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Minutes-2022-09-20)
 - [August 23, 2022](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Minutes-2022-08-23)
 - [August 9, 2022](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Minutes-2022-08-09)
 - [July 26, 2022](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Minutes-2022-07-26)
