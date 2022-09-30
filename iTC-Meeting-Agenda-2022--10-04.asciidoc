@@ -1,0 +1,8 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates
+* Interpretation Issues
+** Two https://github.com/biometricITC/cPP-biometrics/issues?q=is%3Aissue+is%3Aopen+label%3AInterpretation[Issues] were created last week about possible scope clarifications for the wording of the SFRs. The solution may be as simple as adding a single word to the SFRs, but this needs review before any proposal.
+** Given the timing (and that this is coming from NIAP), I may see if they are OK, if we all agree on a simple update, to just republish the docs with this change and no date/version update, instead of a TD.
+* CMFA discussion
+** Review of section 2 draft updates
