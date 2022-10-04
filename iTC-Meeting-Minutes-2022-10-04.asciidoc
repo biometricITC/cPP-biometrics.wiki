@@ -1,0 +1,31 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2022-10-04
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Ott
+* Clare Parron
+* Jim Arnold
+
+== Record of Decisions
+* None
+
+== Action Items
+* Everyone will review section 3 of the current draft of the https://github.com/biometricITC/cPP-CMFA/blob/working/MOD/MOD-CMFA.adoc[CMFA overview] and provide suggestions or pull requests for the SFRs for the next call
+
+== Minutes
+The call started with a review of the task list. Brian had updated the dates for the CMFA draft.
+
+The first topic was a quick review of https://github.com/biometricITC/cPP-biometrics/issues?q=is%3Aissue+is%3Aopen+label%3AInterpretation[two issues] posted by a validator about clarifications for v1.1. These are clarifications about the scope of a template to ensure that when combined with the base-PP that it will not scope-creep to unintended areas. It was agreed to do this and to re-issue the v1.1 with these minor changes since they haven't been used yet. Brian will check with NIAP about making the quick edits and re-publishing.
+
+The call then moved to the CMFA draft. The first review was https://github.com/biometricITC/cPP-CMFA/pull/21[PR #21] of suggestions from Greg O. These changes were accepted after being reviewed. The second review was https://github.com/biometricITC/cPP-CMFA/pull/30[PR #30] of suggestions from Brian. A review of these changes led to a few minor edits being added directly during the call. Once the edits were made, the changes were merged into PR #21 which was then merged into the current draft.
+
+Greg O. had also posted several Issues and these were quickly reviewed as having been resolved in Brian's update.
+
+The next task for everyone was to review the SFR categories and jot down the types of requirements that should be covered in the eval. While a straight SFR would be fine, the expectation is to state these as sentences/phrases that can provide an understanding of what would be expected, and any translation into actual SFRs can happen later. These will be reviewed on the next call.
+
+The call ended at 10:43am EDT.
