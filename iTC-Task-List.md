@@ -17,17 +17,17 @@ This is a rough list of the tasks needed to publish the PP-Modules
     - [X] Input Categories
     - [X] Input scoring/weighting
     - [X] Score calculation
-    - [ ] Draft overview
+    - [X] Draft overview
     - [ ] Draft SFRs
   - [ ] CMFA Overview Project - Target Completion Date: 2022-??-??
     - [X] ESR Review
       - [X] Start : 2022-02-01
       - [X] Complete : 2202-02-28
       - [X] ESR Edits Needed (if needed, new project added)
-    - [ ] PP-MOD Overview
+    - [X] PP-MOD Overview
       - [X] Overview Headings : 2022-02-08
       - [X] Overview Outline : 2022-02-22
-      - [ ] Overview Draft : 2022-10-04
+      - [X] Overview Draft : 2022-10-04
     - [ ] PP-MOD SFR Overview
       - [X] SFR Categories : 2022-02-08
       - [ ] SFR Choices : 2022-10-18
