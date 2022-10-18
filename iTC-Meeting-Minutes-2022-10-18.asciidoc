@@ -1,0 +1,54 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2022-10-18
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Clare Parron
+* Jim Arnold
+* Naruki Kai
+
+== Record of Decisions
+* None
+
+== Action Items
+* Everyone will review the updates of the current draft of the https://github.com/biometricITC/cPP-CMFA/pull/32/files[CMFA overview] and approvals
+
+== Minutes
+The call started with a review of the task list. Brian had checked off the overview section items.
+
+The call then moved to https://github.com/biometricITC/cPP-CMFA/pull/32[CMFA PR #32] to review the proposed changes. The group then walked through the categories and discussed each:
+
+_Cryptography_: It was agreed that at this time there does not seem to be a specific need for cryptography inside the module as it would rely on the environment (the SEE or the device) to handle communications that may need protection and to then provide that information directly to the CMFA.
+
+User Data Protection: access control was agreed for the protection of the stored data. This would be paired with privacy requirements to protect the user's information.
+
+There was a discussion about FDP_RIP. It was agreed that this is useful, but as the CMFA operates in the SEE it is likely to be very difficult to test. It would be considered optional at this time.
+
+_Identification and Authentication_: Here the enrolment and verification requirements were taken from the biometrics ones. The main issue here was that there is no known way to measure the equivalent of FAR/FRR of the system as a whole, and given the variety of possible configurations, direct comparison is probably not feasible. Brian proposed that something be added above the SFRs that talk about this since a FAR/FRR claim would seem to be desired, so that not having one is not seen as missing from the requirements.
+
+The proposed template SFRs were thought to be good at this time.
+
+_Security Management_: This was discussed but there were not further suggestions to these requirements.
+
+_Privacy_: It was agreed that this was needed. The specific SFR statement was sufficient.
+
+_Protection of the TSF_: Some text was added here that the SEE should also provide DAR protection (this was mentioned in the access control section but added here since this section stated the SEE requirement).
+
+FPT_FLS.1 was thought to be useful to ensure that if the CMFA stops working that the non-CMFA authentication will take over. The point was to ensure that the device did not fail into a state left to be unlocked by the score.
+
+An initial SFR here for FPT_TST.1 was removed after discussions as this is normally a cryptographic test (or physical test, as appropriate), and there would not be a simple way to verify this anyway. The FPT_FLS.1 was more about the end result (that the system fail properly) than how it is tested.
+
+_Trusted Path/Channels_: This seemed fine to everyone
+
+After the review, the comments in the pull request were reviewed. Brian had posted responses to Greg Ott's comment, most of which were discussed during the review of the pull request.
+
+Clare had posted a question about whether audit should be included in the document. All agreed that having audit included was probably not good, but adding some guidance about what should be audited as part of the base-PP would be a good idea. Brian said he would add this in.
+
+Brian stated he would add the audit information and the FAR/FRR point and send out a notice to review the changes.
+
+The call ended at 10:58am EDT.
