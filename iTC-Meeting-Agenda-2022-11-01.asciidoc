@@ -1,0 +1,7 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates
+* CCUF Meeting planning
+* CMFA discussion
+** Review of section 3 draft updates
+** https://github.com/biometricITC/cPP-CMFA/pull/32[SFR Proposal Update] approval and publication
