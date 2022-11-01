@@ -1,0 +1,33 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2022-11-01
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Clare Parron
+* Jim Arnold
+* Naruki Kai
+* Greg Ott
+
+== Record of Decisions
+* None
+
+== Action Items
+* Brian will start the TD process for https://github.com/biometricITC/cPP-biometrics/issues/399[Issue #399]
+
+== Minutes
+The call started with a review of the task list.
+
+Brian reviewed the current overall status and pointed out that a mis-reference was found in the BIOSD. He will create a TD request to explicitly update the document.
+
+The call then moved to https://github.com/biometricITC/cPP-CMFA/pull/32[CMFA PR #32] to review the proposed changes. The group reviewed the changes that were proposed after the last call to address the questions raised then. The PR was then merged and submitted for approval to the main branch for publication. Brian stated he would get this version posted to the website and point to it in the ICCC presentation.
+
+The last topic was a review of who would be attending the CCUF. The final list is 2 people, so Brian will let the MG know that they can allocate time for other groups as needed.
+
+The next 2 calls have been canceled. The first due to the ICCC and the second being the one right after that (plus following US Thanksgiving holiday).
+
+The call ended at 10:18am EDT.
