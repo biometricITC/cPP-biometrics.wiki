@@ -2,6 +2,7 @@
 * Discussion of current status
 ** No updates
 * CCUF Updates
+* Cancel December 27 call
 * Plans for 2023
 ** CMFA discussion
 ** Interpretation Team
@@ -10,3 +11,4 @@
 *** Maintained in private repo
 *** Targeting Enhanced-Basic (or Medium)
 ** Review of BSI PPs?
+** Call cadence?
