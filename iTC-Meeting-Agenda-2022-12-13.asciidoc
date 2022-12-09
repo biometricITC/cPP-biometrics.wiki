@@ -1,0 +1,12 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates
+* CCUF Updates
+* Plans for 2023
+** CMFA discussion
+** Interpretation Team
+*** More evaluations as MDF v3.2 is sunset March 22, 2023
+** PAD v2
+*** Maintained in private repo
+*** Targeting Enhanced-Basic (or Medium)
+** Review of BSI PPs?
