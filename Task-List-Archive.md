@@ -1,5 +1,6 @@
 Archived tasks related to the BIO-iTC.
 
+2021 (and earlier) tasks
 - [X] Public Review
   - [X] Complete Balloting
   - [X] Incorporate feedback/update PP-Module
@@ -32,3 +33,38 @@ Archived tasks related to the BIO-iTC.
 - [X] Consider Interpretation Team process
   - [X] BIT volunteers
 - [X] Publish process for editing/adding modalities
+
+2022 Tasks
+- [X] NIAP MDF Preparation
+  - [X] NIAP Comment Review
+  - [X] PP-Module Edits
+  - [X] Public Review
+  - [X] Publish Updates
+- [X] NIAP MDF v3.3 Update
+  - [X] FIA_HYB_EXT.1 discussion
+  - [X] Open Issues related to MDF v3.3 release
+  - [X] NIAP version info provided
+- [X] CMFA
+  - [X] CMFA ESR
+    - [X] Publish update for review
+    - [X] Publish final ESR
+  - [X] CMFA PP-Module
+    - [X] Input Categories
+    - [X] Input scoring/weighting
+    - [X] Score calculation
+    - [X] Draft overview
+    - [X] Draft SFRs
+  - [X] CMFA Overview Project - Target Completion Date: 2022-??-??
+    - [X] ESR Review
+      - [X] Start : 2022-02-01
+      - [X] Complete : 2202-02-28
+      - [X] ESR Edits Needed (if needed, new project added)
+    - [X] PP-MOD Overview
+      - [X] Overview Headings : 2022-02-08
+      - [X] Overview Outline : 2022-02-22
+      - [X] Overview Draft : 2022-10-04
+    - [X] PP-MOD SFR Overview
+      - [X] SFR Categories : 2022-02-08
+      - [X] SFR Choices : 2022-10-18
+      - [X] SFR Draft (natural language unless straight copy) : 2022-10-18
+    - [X] Overview Draft : 2022-11-01
