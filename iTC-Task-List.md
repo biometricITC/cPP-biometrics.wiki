@@ -1,35 +1,10 @@
 This is a rough list of the tasks needed to publish the PP-Modules
 
-- [X] NIAP MDF Preparation
-  - [X] NIAP Comment Review
-  - [X] PP-Module Edits
-  - [X] Public Review
-  - [X] Publish Updates
-- [X] NIAP MDF v3.3 Update
-  - [X] FIA_HYB_EXT.1 discussion
-  - [X] Open Issues related to MDF v3.3 release
-  - [X] NIAP version info provided
-- [X] CMFA
-  - [X] CMFA ESR
-    - [X] Publish update for review
-    - [X] Publish final ESR
-  - [X] CMFA PP-Module
-    - [X] Input Categories
-    - [X] Input scoring/weighting
-    - [X] Score calculation
-    - [X] Draft overview
-    - [X] Draft SFRs
-  - [X] CMFA Overview Project - Target Completion Date: 2022-??-??
-    - [X] ESR Review
-      - [X] Start : 2022-02-01
-      - [X] Complete : 2202-02-28
-      - [X] ESR Edits Needed (if needed, new project added)
-    - [X] PP-MOD Overview
-      - [X] Overview Headings : 2022-02-08
-      - [X] Overview Outline : 2022-02-22
-      - [X] Overview Draft : 2022-10-04
-    - [X] PP-MOD SFR Overview
-      - [X] SFR Categories : 2022-02-08
-      - [X] SFR Choices : 2022-10-18
-      - [X] SFR Draft (natural language unless straight copy) : 2022-10-18
-    - [X] Overview Draft : 2022-11-01
+- [ ] CMFA
+- [ ] ETSI CMD PP as Base PP
+- [ ] PAD v2
+- [ ] Review of other docs/standards
+  - [ ] FIDO
+  - [ ] BSI PPs
+  - [ ] NIST electronics IDs
+  - [ ] ISO
