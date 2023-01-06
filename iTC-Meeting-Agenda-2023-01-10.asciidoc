@@ -1,0 +1,9 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates
+* Issue Cleanup (what should be closed/kept)
+** Review Issues assigned to https://github.com/biometricITC/cPP-biometrics/milestone/4[Non-mobile Use Case]
+** Review Issues assigned to https://github.com/biometricITC/cPP-biometrics/milestone/2[Mobile Use Case 2]
+* Plan for work order
+** Determine the order to start working on the Task List
+** Projects can be in parallel, but prioritize new work efforts (that are not CMFA)
