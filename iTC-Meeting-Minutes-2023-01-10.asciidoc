@@ -1,0 +1,47 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-01-10
+
+Call started at 10:03am EST
+
+== Attendees
+
+* Brian Wood
+* Jim Arnold
+* Quang Huy Nguyen
+* Clare Parron
+* Naruki Kai
+* Justyna Dobrzanska
+* Greg Fiumara
+* Greg Ott
+
+== Record of Decisions
+* None
+
+== Action Items
+* Brian will update the Task List based on the priority from the call
+
+== Minutes
+The call started with a review of the task list. Brian had updated the list based on the last call and will update it in a priority order after the call based on agreement for what things should be worked on.
+
+Greg F. noted that the NIST ID docs had been posted for https://www.nist.gov/news-events/news/2022/12/nist-drafts-revised-guidelines-digital-identification-federal-systems[review] and that we should review them to submit comments (due in March). Brian said this would be the first topic on the next call.
+
+The call then moved to a review of the open issues to work on cleaning up what is listed based on whether the old issues are considered relevant/current.
+
+The first list of items reviewed were marked for the https://github.com/biometricITC/cPP-biometrics/issues?q=is%3Aissue+is%3Aclosed+sort%3Aupdated-desc+label%3A%22classical+use+case+%28not+mobile%29%22[classical use case] (note that only the 5 most recent issues were reviewed). https://github.com/biometricITC/cPP-biometrics/issues/33[Issue #33] was closed as the test case was not considered relevant at this time (only artificial species are covered and also covered https://github.com/biometricITC/cPP-biometrics/issues/3[Issue #3]). https://github.com/biometricITC/cPP-biometrics/issues/4[Issue #4] was closed as this text is no longer in the document and so no longer relevant. https://github.com/biometricITC/cPP-biometrics/issues/12[Issue #12] and https://github.com/biometricITC/cPP-biometrics/issues/29[Issue #29] were closed as the current documents address these concerns and if used as the basis for this use case later would already be resolved.
+
+The next topic was a review of the issues still open for https://github.com/biometricITC/cPP-biometrics/milestone/2?closed=1[Use Case 2] (only the 6 most recent issues were reviewed). https://github.com/biometricITC/cPP-biometrics/issues/26[Issue #26] was closed as roles are no longer part of the PP-Module. https://github.com/biometricITC/cPP-biometrics/issues/30[Issue #30] was closed as it is related to updating the use case document itself. This may be reviewed as part of the updates this year, but the specific issues raised in the document are not considered relevant at this time. https://github.com/biometricITC/cPP-biometrics/issues/9[Issue #9] and https://github.com/biometricITC/cPP-biometrics/issues/43[Issue #43] were closed as audit is not included in the current documents, but were listed in https://github.com/biometricITC/cPP-biometrics/issues/70[Issue #70] for consideration with the updates for this year. Similarly https://github.com/biometricITC/cPP-biometrics/issues/35[Issue #35] was closed and marked for later consideration.
+
+The call then turned to a discussion of prioritization of the tasks listed in the task list from the last 2022 call. Brian proposed that the iTC start on a framework for PAD v2 (or possibly Use Case 2, figure out how those actually fit together, if they do), to establish some high-level outlines for what that would look like. He said to do this because PAD v2 would take a lot of time, but getting an idea of where to go to start would help frame other work on it that is likely to occur later. 
+
+This led to a discussion of what is meant here by PAD v2 and use case 2. Brian reviewed that use case 2 was intended to meet requirements for "sensitive" systems like banking. Huy asked if there had been any requests for this, and Brian stated none he knew of recently, but Naruki would probably need some time to determine if there is still a request from inside Japan. Brian pointed out that he thought that likely increasing the PAD requirements would resolve most issues around use case 2 (probably), and was something to review. The question then was how was PAD v2 defined. Brian stated that this would be by Attack Potential, increasing the protection from Basic attacks to either Enhanced-Basic or possibly Medium (though he was inclined to leave it as a "low Medium, maybe up to 15 points from the 13 of Enhanced-Basic). This is part of what would be discussed. It was pointed out that these new tests would be more along the lines of ones that today would not be easily or readily publicly available (as opposed to the v1 tests which can be easily found today online), and so would be in a private repository that would be limited to the iTC, schemes and labs performing the evals. 
+
+Brian then said the next focus after the high level PAD v2 should be a review of the various docs that are available from other schemes. Greg F. again reminded that the NIST docs are up for comments, and so we should start with those. Brian agreed, with this since we would have a chance to impact the documents. Huy then pointed out that we should prioritize reviews of docs that are currently in use, and Brian stated that he thought that the FIDO docs should be second after the NIST review. When the group gets close to that point Brian said he would reach out to the Biometrics WG chair and ask if they would give a presentation to the iTC. The next review would then be the BSI documents, and Naruki could provide status update on anything we should be aware of for ISO (without providing details that are confidential) when he was available to do so.
+
+The information gleaned from the review would be used to focus the PAD v2/use case 2 discussions.
+
+Brian said the ETSI CMD PP integration should wait until there is a more stable PP (as it is currently in the process of going through a review with ANSSI and could mean there are needed changes). He thought this would come up in the spring or early summer, but would leave it to be taken up when ready. Similarly CMFA will be on hold until support for the PP-Module is provided by some schemes.
+
+The group agreed that this ordering made sense. The next call will start with a discussion around the NIST 800-63-4 draft and then talk about the PAD v2.
+
+The call ended at 11:01am EST.
