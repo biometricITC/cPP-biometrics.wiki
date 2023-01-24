@@ -1,0 +1,53 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-01-24
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* Jim Arnold
+* Quang Huy Nguyen
+* Clare Parron
+* Naruki Kai
+* Justyna Dobrzanska
+* Greg Fiumara
+* Greg Ott
+
+== Record of Decisions
+* None
+
+== Action Items
+* Brian will create individual issues for all the comments and place them into a new project to track them to completion (due to NIST by March 24, 2023)
+
+== Minutes
+The call started with a review of the task list. Greg O. asked if for the FIDO Alliance one we wanted to review the v3 draft. This may not yet be public, but Brian stated that when he reaches out to FIDO he will ask if we can see it as it would be preferable to use the latest for review.
+
+The call then turned to a review of the https://csrc.nist.gov/publications/detail/sp/800-63b/4/draft[NIST SP 800-63B-4 draft]. The review focused on section 5.2.3 (page 32 in the doc, starting at line 1251).
+
+Brian created the issue https://github.com/biometricITC/cPP-biometrics/issues/401[NIST 800-63B Draft 4 comments] to track comments to be made during the call. Each issue would be posted here.
+
+Greg F. pointed out that during the presentation about the draft that one of the questions NIST had was whether there were PAD certification programs/requirements that can be used to start settings around that. He stated that we should respond to that as one set of open requirements that could be used. Brian added this to the https://github.com/biometricITC/cPP-biometrics/issues/401#issuecomment-1402114402[tracking issue].
+
+The review then covered the "overview" for biometrics, which ended with the statement that biometrics are only to be used as part of a multi-factor authentication solution along with a physical authenticator. This isn't directly applicable to the mobile device, but the question was whether a mobile device could be considered a multi-factor authenticator since it covers something you are and something you have in one. This was added to the https://github.com/biometricITC/cPP-biometrics/issues/401#issuecomment-1402115111[tracking issue].
+
+The group didn't see any issues regarding the minimum FMR values, though it was discussed if this was expected for all modalities (it was stated that this was now considered the base minimum). It was also noted that the PAD success rate of prevention at 90% seemed to match well with current expectations, though it would want to be reviewed to ensure alignment.
+
+When getting into how the biometric authentication works though, a few issues were raised. The first one is that after a set number of failed attempts there is a requirement to impose a 30 second delay for all further authentication attempts. This seemed very prescriptive that ever following attempt have a 30 second delay, but many products use increasing delays over time, and usually over groups of attempts (as opposed to every single attempt). So in many cases the second delay wouldn't happen until after another block of attempts for example after 5, then again after 10), and the length of time may increase by some amount (geometric, or similar). This as added to the https://github.com/biometricITC/cPP-biometrics/issues/401#issuecomment-1402144931[tracking issue].
+
+The second issue was then the total number of allowed biometric attempts and how that fits with the expected minimum FMR. While part of a multi-factor authentication, the number of 50 attempts, if on a low-end sensor, seems like a very large number of attempts. This was added to the https://github.com/biometricITC/cPP-biometrics/issues/401#issuecomment-1402145728[tracking issue].
+
+This then led to a question about the expectations for PAD (since having PAD allowed even more attempts to be made before blocking biometric access). The only point stated earlier was that PAD needed to be 90% successful in blocking attempts, but not how this was determined or the type of evidence that may need to be shown about it. This was added to the https://github.com/biometricITC/cPP-biometrics/issues/401#issuecomment-1402154234[tracking issue].
+
+There is a requirement about verifying the integrity of the system, and Brian thought that maybe this could be added by extending the FPT_TST_EXT.2 SFR in the PP_MD to explicitly include the biometric system components (at least the software).
+
+The last question was one about how the relationship between the non-PAD and PAD protected biometric systems was determined. It wasn't clear if a 1:2 ratio was correct (seemed that this was an upper bound, but may still be too high). This was added to the https://github.com/biometricITC/cPP-biometrics/issues/401#issuecomment-1402155909[tracking issue].
+
+Lastly the group reviewed quickly section 10.4 (page 72, line 2373) on usability considerations. Nothing here seemed to have any direct impact on what we would cover.
+
+It was agreed that the comments should be tracked individually so Brian will create separate issues for them as well as a project so the comments can be worked on individually for submission to NIST.
+
+The next call will the PAD v2 updates, and any questions that come up in the work on the comments. The comments will be discussed fully in 2 calls.
+
+The call ended at 10:49am EST.
