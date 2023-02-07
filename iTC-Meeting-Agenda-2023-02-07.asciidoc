@@ -1,7 +1,6 @@
 * https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
 * Discussion of current status
 ** No updates
-* Discussion of NIST SP 800-63 draft
 * PADv2 discussion
 ** Expectations
 ** Modalities
