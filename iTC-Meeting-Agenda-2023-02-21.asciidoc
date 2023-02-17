@@ -1,0 +1,5 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates
+* Discussion of NIST SP 800-63 draft
+** Review https://github.com/orgs/biometricITC/projects/4[NIST 800-63-4 comments]
