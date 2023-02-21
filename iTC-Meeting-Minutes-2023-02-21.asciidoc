@@ -1,0 +1,36 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-02-21
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* Jim Arnold
+* Quang Huy Nguyen
+* Naruki Kai
+* Scott Chapman
+* Greg Ott
+* Justyna Dobrzanska
+* Clare Parran
+
+== Record of Decisions
+* None
+
+== Action Items
+* Brian will fill out the NIST comment form with the current comments
+* Naruki will research https://github.com/biometricITC/cPP-biometrics/issues/406[Issue #406] and provide an updated comment
+
+== Minutes
+The call started with a review of the task list. There were no updates at this time.
+
+The call then moved on to discussing the https://github.com/orgs/biometricITC/projects/4/views/2[NIST SP 800-63-4 comments]. Each of the current comments was reviewed and discussed with the final suggestion updated (if there was a change from what was already written). https://github.com/biometricITC/cPP-biometrics/issues/407[Issue #407] will get a minor update based on the comment in https://github.com/biometricITC/cPP-biometrics/issues/405[Issue #405] (similar format, not same comment).
+
+All comments listed as In Progress will be placed into the NIST comment sheet and sent around for review.
+
+The next call will start with a review of https://github.com/biometricITC/cPP-biometrics/issues/406[Issue #406] at which point it will be added to the comment sheet before being sent to NIST.
+
+The next call will again focus on PADv2 discussions and a review of the FIDO specification. Brian will reach out to FIDO to work on arranging a presentation from them (hopefully during March).
+
+The call ended at 10:58am EST.
