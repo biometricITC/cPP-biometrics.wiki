@@ -5,8 +5,8 @@ This is a rough list of the tasks needed to publish the PP-Modules
   - [ ] Ability for vendor to choose PAD v1 or v2 (or mandate v2)
   - [ ] Modalities that need (have) v2
 - [ ] Review of other docs/standards
-  - [ ] NIST electronics IDs
-    - [ ] [NIST 800-63-4 Draft](https://csrc.nist.gov/publications/detail/sp/800-63/4/draft) (focus on Part B)
+  - [X] NIST electronics IDs
+    - [X] [NIST 800-63-4 Draft](https://csrc.nist.gov/publications/detail/sp/800-63/4/draft) (focus on Part B)
   - [ ] FIDO
     - [ ] [FIDO Biometrics v3.0](http://fidoalliance.org/specs/biometric/requirements/Biometrics-Requirements-v3.0-fd-20230111.html)
   - [ ] BSI PPs
