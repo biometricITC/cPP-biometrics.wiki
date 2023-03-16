@@ -1,0 +1,5 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates
+* Presentation of FIDO Alliance Biometrics specification (Stephanie Schuckers, Clarkson University)
+** http://fidoalliance.org/specs/biometric/requirements/Biometrics-Requirements-v3.0-fd-20230111.html[FIDO spec]
