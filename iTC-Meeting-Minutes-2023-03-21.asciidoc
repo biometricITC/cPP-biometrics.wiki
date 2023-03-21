@@ -1,0 +1,34 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-03-21
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Ott
+* Clare Parran
+* Quang Huy Nguyen
+* Greg Fiumara
+* Jim Arnold
+* Scott Chapman
+* Naruki Kai
+
+* Stephanie Schuckers (presenting FIDO information)
+
+
+== Record of Decisions
+* None
+
+== Action Items
+* none
+
+== Minutes
+The call started with a review of the task list. There were no updates at this time.
+
+Stephanie Schuckers then presented an overview of the https://ccusersforum.onlyoffice.com/Products/Files/DocEditor.aspx?fileid=8351954&action=view[FIDO Alliance Biometric Testing and Certification program] (link is in CCUF OnlyOffice, contact Brian if you are unable to access the file).
+
+
+
+The call ended at 10:53am EDT.
