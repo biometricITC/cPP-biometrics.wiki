@@ -41,6 +41,8 @@ There were some questions about how FIDO determined the attack potential for the
 
 Stephanie stated that at this time FIDO does not have any toolbox recipes that could be followed for lab testing but relies on the labs to present their test plans to the secretariat for approval. The goal is to ensure commonality there until such toolbox recipes can be written. This is a potential place of collaboration between the iTC and FIDO.
 
+There was a question about how FIDO confirms that the labs it uses can do the testing since most of the normal CC labs tend to not have much experience with biometrics testing. She stated that there is a program for adding labs (which can be found on the https://fidoalliance.org/certification/biometric-component-certification/fido-accredited-biometric-laboratories/[Accredited Biometrics Labs] page). This shows the requirements a lab must meet before it can perform testing for FIDO.
+
 Brian stated then that the iTC is working on a PADv2 which would be kept private since it would encompass more difficult attacks than what can be found readily on the internet (and not requiring much skill). This is another potential area of collaboration as we work to define the recipes and requirements around them.
 
 Stephanie also said she would be interested in participating as we work on PADv2 as a researcher (depending on timing and availability).
