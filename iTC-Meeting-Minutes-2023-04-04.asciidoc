@@ -1,0 +1,49 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-04-04
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Ott
+* Doug Kalmus
+* Quang Huy Nguyen
+* Clare Parran
+* Scott Chapman
+* Naruki Kai
+
+== Record of Decisions
+* None
+
+== Action Items
+* none
+
+== Minutes
+The call started with a review of the task list. There were no updates at this time.
+
+The discussion then focused on https://github.com/biometricITC/cPP-biometrics/issues/412[Comments from Naruki]. The question was how to compare the goals of the BIO-iTC to FIDO for PAD. There is currently a difference in how the requirements are laid out leading to possible conflicting results (maybe). 
+
+The overall goals were then written into the comment for the Issue, along with the goals for each PAD level. The question then related to FIDO was how their approach, which isn't fully written down, could be matched to what the BIO-iTC has written which is more prescriptive. Brian stated that he thought that the FIDO group would like to work with the BIO-iTC and possibly even use the toolboxes for their own evaluations, but at this point they do not have anything written like that and so it is up to the secretariat to determine what is acceptable with the lab.
+
+As the nature of the FIDO testing was discussed, it was brought up about how the lab-created tests for FIDO are along the lines of the ATE_IND.1 testing. This raised the question about what happens if the lab creates a new PAI species that the device cannot detect (and hence fails to block its use). Brian thought this hadn't been fully thought out, but definitely seemed like it would need to be. It was thought that this would be more likely at a PADv2 level than PADv1 given the nature of the better PAIs. 
+
+The following questions were then discussed about this topic:
+
+* What happens if the lab can create a new PAI that cannot be blocked by the device?
+** It was thought that this would likely be a PAI that would have a higher AP than that being used, and hence out of scope, but this wasn't guaranteed. This would need to be discussed as it is expected that in this scenario the lab/scheme would ask the BIO-iTC for assistance in determining the AP and how to handle the result in the testing.
+** One possible answer is that ATE_IND.1 testing is not the same as the PAD testing itself, so a failure there can be noted but as the PAI is not in the specified toolbox, is not an explicit part of the evaluation and would need to be added later, so the initial device could pass.
+* How would this new PAI be added to the toolbox since this may be considered lab IP?
+** Brian stated that the expectation had always been that the labs would need to contribute their new PAI (ones that were really new or which had a high likelihood of causing failures in devices) to the BIO-iTC so they could be added to the appropriate toolbox. If this doesn't work well in practice, it isn't clear what can be done (scheme support may be needed).
+* How have other iTCs resolved issues raised during evaluations?
+** Brian pointed out that the IT is supposed to be collaborative and contains competing vendors. They are not supposed to be allowed to be used to block competitors from completing evaluations (ND has long performed with competing interests showing it can be done). 
+** Brian stated that normally the IT would not render a judgement on a specific evaluation but on some sort of interpretation related to the evaluation. For example should the PAI that is causing the device to fail be considered as within the AP scope? This way the IT provides a ruling, but it isn't tied to a specific evaluation (and hopefully does not require specific information that may be confidential), and applies to all evaluations.
+
+It was agreed that this topic would need to be reviewed as the PADv2 scope is being set since it may require some changes to handle the situation.
+
+There was also a discussion about how to work with FIDO. Brian said that FIDO normally establishes some sort of liaison agreement with the external group (he wasn't sure how this would work with the BIO-iTC since it doesn't have a formal legal structure), but that several members in FIDO are also on the call, and so it would likely be possible to work something out. It would require some mapping documents on each side to establish how the evaluations could be accepted in either direction, but this would be better handled after PADv2 has been created.
+
+The next call will focus on the BSI biometric PP.
+
+The call ended at 10:53am EDT.
