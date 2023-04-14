@@ -2,4 +2,4 @@
 * Discussion of current status
 ** No updates
 * Discussion of BSI Biometric PP
-** (For reference) https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Zertifizierung/Reporte/ReportePP/pp0118b_pdf.html[BSI Biometrics PP]
+** (For reference) https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Zertifizierung/Reporte/ReportePP/pp0118b_pdf.html[BSI Biometrics PP0118b]
