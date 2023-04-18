@@ -1,0 +1,53 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-04-18
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Ott
+* Greg Fiumara
+* Jim Arnold
+* Clare Parran
+
+== Record of Decisions
+* None
+
+== Action Items
+* none
+
+== Minutes
+The call started with a review of the task list. There were no updates at this time.
+
+The discussion then focused on https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Zertifizierung/Reporte/ReportePP/pp0118b_pdf.html[BSI Protection Profile PP0118b]. 
+
+Brian led a review of the PP overall. A summary of PP:
+
+* BSI had originally desired the PP-Module to not have AVA_VAN included in the evaluation. This PP does that by creating a base-PP with EAL2 minus AVA_VAN.2 requirements that provides a shell for the biometrics components which are all included in different functional packages. This makes the PP a "functional" certification and not a "security" certification. These had been discussed several years ago, and BSI clearly followed through.
+* There are 4 functional packages that can be used:
+** Biometric verification (just the verification of the users)
+** PAD
+** Enrolment protection (ensuring proper enrolment)
+** I&A for administrators to the system
+
+The biometric system is expected to be similar to the one defined in the PPM, though it is possible that it could be distributed as opposed to a single component. The system generally is designed as more of a complete system as opposed to an embedded one as is common in a mobile device. This leads to some additional requirements beyond what is expected in the PPM.
+
+The base-PP includes a mandatory audit function with some detailed output information. This had been discussed for the non-mobile use case, but was felt to be unnecessary for mobile. The PP also requires FDP_RIP.2, which had initially been included but was removed and instead the base-PP (i.e. MDF) would be required (by modifying the appropriate requirements) to cover biometrics data. As there is an expectation of management, there are also requirements to manage the biometric system, such as the score thresholds for the matching algorithm. 
+
+Looking at the Use Cases, the PPM does not support a PAD-only system, but can support the other three provided by the PP. Brian noted that we may want to look at adding a dependency for FIA_MBE_EXT.3 to FIA_MBV_EXT.3 since it would seem that to provide the protected enrolment that PAD on enrolment would be required. This could be considered for a v2 update.
+
+For the biometric verification requirements, there is a big difference in determining quality. The PPM has an explicit quality requirement while the PP has a requirement to have a low failure to enrol rate (FTER). This led to a discussion about considering if this would be an acceptable back-door method to getting to quality. It was agreed that under certain circumstances this could work, indirectly, but that overall this seems to be a less useful requirement (though looking at this as being functional tests, this is probably their best case).
+
+The PAD claims are a little more broad than the one in the PPM. There isn't a measure (i.e. the IAPAR or SAR) required, only that the PAIs be listed and then the actions that may be taken are listed. Brian pointed out that the 1.2 and 1.3 SFRs may be useful to consider for a v2 as having the actions of the system enumerated when an attack is detected (vs not detected) could be useful. In most cases it is probably no difference than normal, but it could be possible to have a system under attack act differently to block further biometric attempts than one that is not seen as under attack (but which is still not succeeding to pass a user).
+
+The I&A for the admin is not really useful for the iTC as there is no expectation of a larger device which would have its own separate authentication from which to manage the biometrics system. Brian said this could be a functional package to the PPM that could enable management where needed. As there is a separate management interface the PP also covers FIA_UAU/FIA_UID about what actions can be taken before authentication.
+
+The last section of checking samples during enrolment is written differently than the PPM SFR, but the end result is pretty similar.
+
+It was felt that this PP wouldn't help much for the PADv2 updates, but could be useful to consider for PPMv2 down the road.
+
+The next call will focus on the BSI Technical Guidelines for biometrics after a short continuation of the PP (to see if there are any additional comments).
+
+The call ended at 10:47am EDT.
