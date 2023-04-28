@@ -1,0 +1,5 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates
+* Discussion of BSI Biometric Guidelines
+** (For reference) https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TR03166/BSI-TR-03166.html[Technical Guideline for Biometric Authentication]
