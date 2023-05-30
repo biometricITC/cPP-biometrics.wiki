@@ -9,7 +9,7 @@ This is a rough list of the tasks needed to publish the PP-Modules
     - [X] [NIST 800-63-4 Draft](https://csrc.nist.gov/publications/detail/sp/800-63/4/draft) (focus on Part B)
   - [ ] FIDO
     - [ ] [FIDO Biometrics v3.0](http://fidoalliance.org/specs/biometric/requirements/Biometrics-Requirements-v3.0-fd-20230111.html)
-  - [ ] BSI PPs
+  - [X] BSI PPs
     - [X] [Common Criteria Protection Profile PP0118b](https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Zertifizierung/Reporte/ReportePP/pp0118b_pdf.html)
     - [X] [Technical Guideline for Biometric Authentication](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TR03166/BSI-TR-03166.html)
   - [ ] ISO
