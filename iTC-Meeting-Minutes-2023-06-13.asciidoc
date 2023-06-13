@@ -1,0 +1,48 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-06-13
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Doug Kalmus
+* Greg Ott
+* Quang Huy Nguyen
+* Scott Chapman
+* Lyrial Chism
+* Ahmad Dahari Jarno
+* James Matey
+* Naruki Kai
+* Jason Cuddyer
+
+
+== Record of Decisions
+* None
+
+== Action Items
+* Naruki will try to work on a draft of the project overview document before the next call
+
+== Minutes
+The call started with a review of the task list. 
+
+There are no general updates at this time.
+
+Brian provided background for everyone on where we were in the plans so everyone was current before starting the discussions.
+
+A few new people attended the call today from IARPA and NIST (they provided brief introductions to everyone), having been invited to participate in the PADv2 project.
+
+Brian created https://github.com/biometricITC/cPP-biometrics/issues/413[Issue #413] to track the discussion today about what we are thinking about for the project overview document. 
+
+The agreed modalities are fingerprint and face, first off, while eye/iris may come later. James pointed out that eye should be clear since there are at least 3 eye characteristics that may be used, and iris is only one of them. Brian noted that this could be considered later (since it would require a bit of changing to implement).
+
+It was noted that the NIST/IARPA Odin project could have a lot of input into this. There will need to be some discussions about what can be shared (and how), but the broad information will still be useful.
+
+The next point was then about the Attack Potential. Brian asked if this should be beyond Enhanced-Basic or not. It was pointed out that this is something that will likely need a bit of thought about and can be answered later. IT was also pointed out that attacks that may be out of scope now could come into scope "quickly". Brian noted that we should look to implement a regular process (with the groups participating in the PADv2 project) to review and update the toolboxes at least yearly, maybe every 6 months, to make sure they are up to date with the latest attack potential calculations.
+
+After discussing the attack potential and the IARPA sharing agreement (which is not yet available), it was noted that the overview should note that these requirements should support various government certifications.
+
+Lastly, it was asked to the government representatives as to whether or not using a private GitHub repo would be acceptable depending on what information was provided. It was stated that GitHub can be acceptable, but it depends on the controls and exactly what the tests are. Brian pointed out that the information here is supposed to be shared at a minimum with the members of the iTC and any labs that will be doing evaluations. Vendors may only gain access if they are members of the iTC. It should be noted that the smart card vendors have some similar requirements for their vulnerability issues in CC evaluations, and are limited to only labs and members of the vulnerability committee. A similar arrangement could be made here, though the exact bounds of the checks would have to be defined.
+
+The call ended at 11:00am EDT.
