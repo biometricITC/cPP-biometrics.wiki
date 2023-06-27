@@ -1,0 +1,54 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-06-27 (Brian had forgotten to add the Bixelab presentation into the agenda as this had been agreed to last month)
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Jim Arnold
+* Greg Ott
+* Quang Huy Nguyen
+* Ted Dunstone
+* Somya Singh
+* Naruki Kai
+* Scott Chapman
+
+
+* Ahmad Dahari Jarno
+* James Matey
+* Naruki Kai
+* Jason Cuddyer
+
+
+== Record of Decisions
+* None
+
+== Action Items
+* Naruki will try to work on a draft of the project overview document before the next call
+
+== Minutes
+The call started with BixeLab presenting their work (note that I had forgotten to put this into the agenda). They are interested in providing assistance to updating the requirements.
+
+The call then performed a quick review of the task list. 
+
+There are no general updates at this time.
+
+The call then moved on to review the https://github.com/biometricITC/cPP-biometrics/blob/PADv2-plan/PADv2/project%20plan.adoc[PADv2 Development Plan] provided by Naruki. Brian provided a quick summary of the background section of the document. The main point he emphasized was the use of eIDAS v2 levels (low, substantial and high) and how those map to the Common Criteria levels (enhanced-basic, medium and high). The current PAD is basic, and so using the eIDAS v2 levels, the current requirements are not sufficient.
+
+Brian pointed out that it isn't clear if we should stick with low or try to meet substantial (which could require making a PADv2 and PADv3), and is something to investigate. He also pointed out that he wasn't sure at this point if substantial required the biometric on its own to meet medium since the docs seemed to point to it being a two factor system, and it may be that the combination needs to meet medium. This will have to be investigated further.
+
+Brian then focused on the proposal section and said he wanted to see a little more explicit statements about what we were asking for help on. At a minimum this would include explicitly stating that new PAD scripts would need to be developed. 
+
+Greg O. asked if we could write a comparison table between the FIDO, Android and eIDAS requirements. Brian stated that this is probably something to ask for help explicitly as opposed to doing it ourselves (in part due to timing, but also for expertise in making the comparison).
+
+Naruki said he wants to share this to several organizations and so would like approval on the document. Brian proposed to collect comments/edits by the next call (July 11), and then to make final edits from that call by the end of the week to have it able to be sent out. 
+
+Ted (from BixeLab) pointed out that one thing to consider based on their experience was that some systems that pass the higher PAD tests well sometimes fail on the lower PAD, and so any testing regime should require higher levels to be inclusive of lower ones to ensure this doesn't happen.
+
+Brian asked Ted about suggestions related to consistent testing across labs given that FIDO testing is done based on spoofs chosen by the lab/scheme. Ted said there are likely some ways to get closer to consistent testing while not precluding variations, and is something we can look at.
+
+Brian then asked everyone to review and post comments or suggestions for the document prior to the next call.
+
+The call ended at 10:54am EDT.
