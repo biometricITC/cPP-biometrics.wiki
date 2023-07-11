@@ -3,7 +3,7 @@ This is a rough list of the tasks needed to publish the PP-Modules
 - [ ] PAD v2
   - [ ] Scope of PAD v2 (Attack Potential, etc)
   - [ ] Ability for vendor to choose PAD v1 or v2 (or mandate v2)
-  - [ ] Modalities that need (have) v2
+  - [X] Modalities that need (have) v2
 - [ ] Review of other docs/standards
   - [X] NIST electronics IDs
     - [X] [NIST 800-63-4 Draft](https://csrc.nist.gov/publications/detail/sp/800-63/4/draft) (focus on Part B)
