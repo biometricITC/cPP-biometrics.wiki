@@ -1,0 +1,40 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-07-25
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Greg Ott
+* Naruki Kai
+* Jim Arnold
+* Quang Huy Nguyen
+* Clare Parran
+* Scott Chapman
+* Jon Rolf
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a quick review of the task list. Brian stated he would update the task list after this call as the initial planning for the PADv2 starts.
+
+The call then moved on to a discussion of https://github.com/biometricITC/cPP-biometrics/issues/413[PADv2 planning]. Brian used this ticket to capture the main points of the discussion.
+
+Brian stated he had created the private repo where they would start work. He expected this would be split into multiple repos once completed for each modality, but at this point a single repo was a good place to start. 
+
+The group then discussed the main points of what would need to be done to utilize the PADv2, not in the actual creation of it. So this focused on how it would be integrated into the SFRs, control over access to the toolboxes, and the updates that would need to be made to the documents.
+
+Brian will put these into an order in the task list based on the expectations for working on them.
+
+The next call will start with a discussion about how access will be controlled (allowed). This will generate an administration document that will be used to govern access.
+
+The next topics will then focus on how the SFRs should change as well as other changes such as to use cases or vulnerability assessment descriptions to the docs. Brian also mentioned that it may be necessary to consider CC:2022 changes here, but that isn't clear yet, and he didn't want this to become a major stumbling block to the changes.
+
+The call ended at 10:36am EDT.
