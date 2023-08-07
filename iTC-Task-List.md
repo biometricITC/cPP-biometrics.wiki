@@ -1,9 +1,24 @@
 This is a rough list of the tasks needed to publish the PP-Modules
 
 - [ ] PAD v2
-  - [ ] Scope of PAD v2 (Attack Potential, etc)
-  - [ ] Ability for vendor to choose PAD v1 or v2 (or mandate v2)
   - [X] Modalities that need (have) v2
+  - [ ] Governance for PADv2
+    - [ ] Repo Access Control
+    - [ ] Requirements for new access (who can gain access, approval process)
+  - [ ] SFR updates
+    - [ ] Integration requirements
+    - [ ] Selection of PADv2, requirement of PADv1?
+      - [ ] Specify only for PADv2 modalities?
+    - [ ] SD updates?
+    - [ ] New version number (1.2, 2.0)?
+  - [ ] Toolbox Overview Update
+    - [ ] New document for v2?
+  - [ ] PADv2 Creation
+    - [ ] Kick-off with SMEs
+    - [ ] Timeline for creation
+    - [ ] Toolbox review
+    - [ ] Scope of PAD v2 (Attack Potential, etc)
+    - [ ] Publication
 - [ ] Review of other docs/standards
   - [X] NIST electronics IDs
     - [X] [NIST 800-63-4 Draft](https://csrc.nist.gov/publications/detail/sp/800-63/4/draft) (focus on Part B)
