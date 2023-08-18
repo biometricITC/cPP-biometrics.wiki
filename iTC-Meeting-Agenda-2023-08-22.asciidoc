@@ -1,0 +1,9 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates
+* Discussion of PADv2
+** Proposed changes to PP-Module
+** Changes to existing PAD
+** SD changes
+** SPD changes?
+* Does PADv2 qualify as the old https://github.com/biometricITC/cPP-biometrics/blob/master/Use%20Case%20Descriptions/MobileUseCaseV2.md[Use Case 2]?
