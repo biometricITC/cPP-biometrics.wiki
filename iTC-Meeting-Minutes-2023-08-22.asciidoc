@@ -1,0 +1,37 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-08-22
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Scott Chapman
+* Naruki Kai
+* Clare Parran
+* Jim Arnold
+
+
+== Record of Decisions
+* None
+
+== Action Items
+* Create admin document
+
+== Minutes
+The call started with a quick review of the task list. There were no updates at this time.
+
+Brian stated that he had not started on the admin doc yet, but that Naruki had provided a link to the smart card docs that have a similar program.
+
+Brian then asked if there were thoughts about whether PADv2 would possibly satisfy Use Case 2 as defined. Naruki said this likely would require discussions with other parties. Brian stated that this could end up requiring the iTC to create a PP as the "formal" definition we have from a long time ago requires EAL2, but that isn't listed in the PP-Module. Brian also stated that if we did want to consider this route, that CC:2022 updates may allow it to be done more readily as there is methodology for multi-level evaluations so that the MDF eval could be done at the level required by that PP while also allowing the biometrics to be done at a higher level. Brian stated this is something to be considered later though, but wanted to bring it up.
+
+The call then moved to a discussion about how the SFRs should change to integrate the PADv2 requirements. These proposed changes are captured in https://github.com/biometricITC/cPP-biometrics/issues/416#issue-1861608050[Comment 1 for Issue 416]. There is some value to the 4th option as it puts in a new SFR that forces an explicit choice about PAD support and then brings in dependent requirements from there.
+
+Brian then asked about forcing the use of PADv1 for face and fingerprint and whether how this could be done. The suggested change would be something along the lines of https://github.com/biometricITC/cPP-biometrics/issues/416#issuecomment-1688351788[this suggestion] so the choice is explicitly stated that when choosing those modalities it requires bringing in the PAD requirements, and that would allow only a selection of PADv1 and PADv2.
+
+The question about this though was whether this should be part of the integration change or done later. Brian stated that if this was done immediately it would still likely be 18 months from now before it would be mandatory for an MDF evaluation, and that this was dependent on the creation of the toolbox in about the next 6-9 months (then public review, publication and the NIAP timeframe for sunset). It wasn't clear if this would be enough time or not, but Brian was concerned that if the push to mandate PADv1 was dependent on a second update to the PP-Module, that it would likely be more like 2.5-3 years from now before this was mandated, just because it wouldn't be good to keep revving the document frequently.
+
+It was then proposed to present both of these options in the ICCC talk and see what this generated from participants and make a decision from that feedback.
+
+The call ended at 10:53am EDT.
