@@ -1,0 +1,31 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-09-19
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Ott
+* Jim Arnold
+* Ahmad Dahari Jarno
+* Clare Parran
+* Naruki Kai
+
+== Record of Decisions
+* None
+
+== Action Items
+* Review admin document
+
+== Minutes
+The call started with a quick review of the task list. There were no updates at this time.
+
+The call then moved to the first pull request created for the Fingerprint toolbox. An issue had been raised that some links were now dead, so https://github.com/biometricITC/Fingerprint-Toolbox/pull/83[FB PR #83] updated the document to the proper (current) links). https://github.com/biometricITC/Fingerprint-Toolbox/pull/84[FB PR #84] was on a clarification that an attack did not need to use a water filter as a tool for the creation of molds. Both these pull requests were accepted and merged. Brian then created a pull request to merge these changes into the main branch to create v4 of the fingerprint toolbox. 
+
+The call them moved on to the https://github.com/biometricITC/Administration[Administration repo]. Brian requested approval to update the https://github.com/biometricITC/Administration/pull/43[IT membership] as this should have been merged a long time ago to update the deputy chair.
+
+The last topic was then a review of the https://github.com/biometricITC/Administration/pull/44[PAD Level 2 admin doc]. Brian noted that this was taken from the IT membership document as a starting point. Brian summarized the points of the discussion in the pull request.
+
+The call ended at 10:27am EDT.
