@@ -26,6 +26,8 @@ The call then moved to the first pull request created for the Fingerprint toolbo
 
 The call them moved on to the https://github.com/biometricITC/Administration[Administration repo]. Brian requested approval to update the https://github.com/biometricITC/Administration/pull/43[IT membership] as this should have been merged a long time ago to update the deputy chair.
 
+Brian proposed that the PADv2 should instead be called PAD Level 2, since it is not a new "version" but a higher level (like an EAL).
+
 The last topic was then a review of the https://github.com/biometricITC/Administration/pull/44[PAD Level 2 admin doc]. Brian noted that this was taken from the IT membership document as a starting point. Brian summarized the points of the discussion in the pull request.
 
 The call ended at 10:27am EDT.
