@@ -1,0 +1,7 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates
+* Review of incoming IT request
+** https://github.com/biometricITC/cPP-biometrics/issues/417
+* Discussion of PADv2
+** Discuss Admin document updates
