@@ -1,6 +1,9 @@
 * https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
 * Discussion of current status
 ** No updates
+* ISO Liaison
+** We have time to comment on the upcoming ISO requirements for biometrics testing through the CCUF liaison agreement with ISO
+** https://ccusersforum.onlyoffice.co/Products/Projects/TMDocs.aspx?prjID=534176#3460605
 * Review of incoming IT request
 ** https://github.com/biometricITC/cPP-biometrics/issues/417
 * Discussion of PADv2
