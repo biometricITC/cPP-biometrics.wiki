@@ -1,0 +1,37 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-09-19
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Quang Huy Nguyen
+* Ahmad Dahari Jarno
+* Clare Parran
+* Naruki Kai
+* Greg Ott
+
+== Record of Decisions
+* None
+
+== Action Items
+* Naruki will reach out to Bixelabs & Brian will reach out to FIDO about the cooperative vs non-cooperative testing
+
+== Minutes
+The call started with a quick review of the task list. There were no updates at this time.
+
+Brian mentioned that ISO has shared drafts of their new biometrics update for us to comment on. Naruki also stated that we can schedule a meeting to talk to that group as well. This will be taken up more on the next call.
+
+The next topic was then the https://github.com/biometricITC/cPP-biometrics/issues/417[PAD testing question] that was raised.
+
+Greg stated that if the attacks produce such good results, maybe they should be considered appropriate so decisions can be made. Brian pointed out that if you can get a cooperative sample, why wouldn't you just have the person unlock the device for you directly, since it would seem unlikely you would need to attack the device in that case.
+
+Greg then asked if we had spoken to FIDO (as they don't seem to use this type of test at this point), to see why. Brian stated he had not had time to do so, but would now. Greg asked about iBeta, though no one has specific contacts there. Brian asked Naruki about contacting Bixelabs since they were interested in participating (he agreed). 
+
+Greg asked about the timelines, and Brian stated that it isn't too much time, but enough for us to gather some additional information.
+
+There was a last quick check on whether there were any comments on the admin doc for the PAD updates, and there weren't any at this point.
+
+The call ended at 10:25am EDT.
