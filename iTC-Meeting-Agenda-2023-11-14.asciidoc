@@ -1,0 +1,8 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates
+* Review of incoming IT request
+** https://github.com/biometricITC/Fingerprint-Toolbox/pull/87[TD BIO0004 publication]
+** https://github.com/biometricITC/biometricITC.github.io/pull/1[TD BIO0004 posted on website]
+* Discussion of PADv2
+** Discuss Plans (catch back up)
