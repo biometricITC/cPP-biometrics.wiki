@@ -1,0 +1,36 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-11-14
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* Douglas Kalmus
+* Naruki Kai
+* Quang Huy Nguyen
+* Greg Ott
+* Clare Parran
+
+== Record of Decisions
+* None
+
+== Action Items
+* Everyone will review and provide feedback on https://github.com/biometricITC/cPP-biometrics/blob/PADv2-plan/PADv2/Comments%20on%20ERBP.adoc[Comments on ERBP] by Monday November 20
+* Brian will create some new labels and a Project for future PP-Module updates (i.e. v2)
+
+== Minutes
+The call started with a quick review of the task list. There were no updates at this time.
+
+Brian provided a quick update on the presentation at the ICCC. He stated that a few people did provide their comments about how to add in PAD levels, so there was some information that could be used. Otherwise there were not a lot of comments.
+
+Brian then reviewed the proposed TD0004 updates for the publication of the updated toolbox and to the website. These were both approved and merged on the call. The https://github.com/biometricITC/Fingerprint-Toolbox/releases/tag/v5[updated toolbox package] was published.
+
+The discussion then moved to a discussion about working with some European groups on harmonizing the biometrics requirements. Naruki provided a https://github.com/biometricITC/cPP-biometrics/blob/PADv2-plan/PADv2/Comments%20on%20ERBP.adoc[document] and asked for comments on this by next week when he will send it. The goal is to work together on these EU-focused requirements to ensure a common testing regime for vendors.
+
+There was some discussion about a recent lab article about attacks on mobile devices and how this would apply to us. Brian suggested creating an issue about it so we can discuss it and everyone knows the info. He said this type of change could target future updates, and that we should consider, along with the PAD changes, if any other changes are necessary in the next iteration (plus CC:2022). He stated he would create some labels and a project where we can start putting these Issues and track them accordingly.
+
+The next call will start discussing the PAD project again.
+
+The call ended at 10:32am EST.
