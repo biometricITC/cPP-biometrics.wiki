@@ -1,0 +1,8 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** No updates
+* Discussion of PAD-L2
+** Discuss Plans
+*** Review https://github.com/biometricITC/cPP-biometrics/blob/PADv2-plan/PADv2/project%20plan.adoc[Project Plan]
+*** Partners (labs, universities, etc)
+*** Other points needed
