@@ -1,0 +1,39 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-11-28
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* Jim Arnold
+* Greg Ott
+* Naruki Kai
+* Quang Huy Nguyen
+* Clare Parran
+
+== Record of Decisions
+* None
+
+== Action Items
+* Brian will create an invitation for the PAD-L2 project before the next call to be shared and reviewed
+
+== Minutes
+The call started with a quick review of the task list. There were no updates at this time.
+
+The focus of the call was to discuss how to start the PAD-L2 project starting from the https://github.com/biometricITC/cPP-biometrics/blob/PADv2-plan/PADv2/project%20plan.adoc[PADv2 development plan].
+
+The following key points in the discussion were:
+
+* The invitation will set out a 6 month expected project timeline to come up with the "draft" of the PAD-L2
+* The focus will be on the creation of the recipes for the PAI, secondary will be review of the Attack Potential table update
+* The Attack Potential table update will be handled largely by the iTC
+* Huy will reach out to CLR Labs and see if they would be interested in partcipating
+* Huy and Brian will reach out to contacts in Spain about participating
+* FIDO will be explicitly contacted (in addition to just Stephanie at Clarkson)
+* Mapping assurance levels will be part of the Attack Potential phase
+
+The next call will focus on the invitation letter.
+
+The call ended at 10:41am EST.
