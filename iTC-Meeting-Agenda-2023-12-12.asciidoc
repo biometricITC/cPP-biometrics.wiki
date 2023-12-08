@@ -1,0 +1,5 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+** Update related to NIAP and TDs
+* Introduction from CLR Labs
+* Discussion of PAD-L2
