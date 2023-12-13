@@ -1,0 +1,36 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2023-12-12
+
+Call started at 10:03am EST
+
+== Attendees
+
+* Brian Wood
+* Jim Arnold
+* Naruki Kai
+* CLR Labs (Stefane & Kevin)
+* Quang Huy Nguyen
+* Greg Ott
+* Clare Parran
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a quick review of the task list. There were no updates at this time.
+
+Brian then stated that he had spoken with NIAP about the TD issued for the change to the toolbox. It was pointed out that we explicitly state that we don't issue TDs for the toolboxes, and so it wasn't needed. Brian said he would publish an update to the website to pull the TD officially.
+
+The call then turned to a presentation by CLR Labs introducing them to the iTC. 
+
+After the presentation, there was a discussion about the PAD-L2 project and how to proceed. Stefane noted that the differences between NIAP and EU styles will need to be bridged in terms of how the PAD-L2 would be written. Brian agreed that this would be something to work through, but felt that we could do so, in part because as biometrics are not the same as digital, that this is what would be needed. Another point was that a number of things in a recipe may be the IP of the lab, which could restrict participation. Brian stated that we would need to come up with recipes that were specific enough to get across what needs to be done, but general enough so as to leave the specific IP of the lab out. This would be tough, but again, is something that would be needed to bring in more SMEs to participate.
+
+Stefane said that CLR would be willing to participate in the project (though with the understanding that they may not always agree, which Brian said is completely expected).
+
+The next scheduled call will be canceled, so the next meeting will be on January 9, 2024. 
+
+The call ended at 10:59am EST.
