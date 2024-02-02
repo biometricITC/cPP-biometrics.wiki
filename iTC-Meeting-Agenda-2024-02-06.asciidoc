@@ -1,0 +1,4 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion of current status
+* Discussion of PAD-L2
+* Comments on ERBT draft and proposal from BIO-iTC
