@@ -1,0 +1,33 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-02-20
+
+Call started at 10:03am EST
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Jim Arnold
+* Huy Nguyen
+* Clare Parran
+* Greg Ott
+* Belen
+* Naruki Kai
+
+== Record of Decisions
+* PADv2 project kick off set for March 
+
+== Action Items
+* None
+
+== Minutes
+The call started with a quick review of the task list. There were no updates at this time.
+
+The call then turned to next steps on the PADv2 project. The proposal is to schedule a kick-off meeting with the SMEs on March 19 as that should be enough time to hopefully make sure everyone can participate. The SME calls would then be scheduled every 4 weeks, with the intervening calls being used for the other components of the project that can be done in parallel (repo access, SFRs, etc). This was generally agreed to, and Brian will work on scheduling the call time with the SMEs.
+
+Clare asked if we needed a vote to perform the kick-off. Brian stated that since we had agreed to do the work, it seemed more like this was just the formality of trying to get it started rather than a specific decision. This would be the time for the SMEs to bring up any questions/concerns and see about figuring out how we would work together on this.
+
+As a last question Huy raised a report that came out today of research into using sound from the mobile phone to build a 3D model of the fingerprint that could be used to create a good PAI. It isn't clear if this is applicable at this time, but it is something that we should be tracking. Brian created a new Issue label for https://github.com/biometricITC/cPP-biometrics/issues?q=is%3Aopen+is%3Aissue+label%3AAttacks[Attacks] to be used to report and track these. Brian asked Huy to report this as an issue there.
+
+The call ended at 10:20am EST.
