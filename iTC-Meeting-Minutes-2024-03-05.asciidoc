@@ -1,0 +1,32 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-03-05
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Jim Arnold
+* Clare Parran
+* Greg Ott
+* Naruki Kai
+* Huy Nguyen
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a quick review of the task list. There were no updates at this time.
+
+The call then turned to next steps on the PADv2 project. The plans from this call were recorded in https://github.com/biometricITC/cPP-biometrics/issues/413#issuecomment-1979032987[Issue #413]. The questions to be discussed on the PAD-L2 kick-off call specifically would discuss the timeline, attack potential calculations and fingerprint collection (for the creation of the PAI).
+
+Brian said that he will add some updates to https://github.com/biometricITC/Administration/pull/44[PAD-L2 Repo] to talk about participation and explicit access to the repo being limited to 2 reps per organization. He will update the pull request and request approval before the next call.
+
+Brian will also confirm with the SMEs on attending the next call.
+
+The call ended at 10:26am EST.
