@@ -1,0 +1,41 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-03-19
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Jim Arnold
+* Greg Ott
+* Naruki Kai
+* Kevin Carta
+* Stephanie Schuckers
+* Stefane Mouille
+
+== Record of Decisions
+* None
+
+== Action Items
+* Brian will send another invite for the SMEs to join the next call to complete the planning discussions
+
+== Minutes
+The call started with a quick review of the task list. There were no updates at this time. This was mainly a summary for the SMEs attending the call. 
+
+The call then turned to a discussion of the https://github.com/biometricITC/cPP-biometrics/issues/413[PAD-L2 project] and how it should be scoped.
+
+Brian started with an overview of what the iTC was looking for, in terms of PAD attacks that would meet Enhanced-Basic. One question was whether that should be 10-13 points or 10-19 points based on the different Attack Potential tables. This will be discussed further later on as ISO is also looking at this question. This was later followed by a discussion regarding whether this AP is sufficient for some of the new government requirements regarding things like mobile Drivers License. Brian pointed out that an https://github.com/biometricITC/cPP-biometrics/blob/master/Use%20Case%20Descriptions/MobileUseCaseV2.md[original use case] considered this but had not yet been pursued. This could be investigated as part of this update, to incorporate more changes than just what is needed to add more PAD levels.
+
+It was agreed that the goal of this would be some sort of alignment between EU requirements, FIDO, Android, ISO, etc, such that the PAD testing could support any of those in some manner, even if they aren't directly matched. Brian stated that while everything has been targeted to usage with the PP-Module, the PAD recipes do not need to be used exclusively with that, such that FIDO could rely on the work here for their own work, even though they do not perform CC evaluations. 
+
+Stefan asked what type of testing is going to be covered here, statistical or deterministic. Stephanie stated it is more deterministic, but with a check on what the statistical values should be, so in the end it is hybrid, based on the balance of the time/cost parameters. Brian agreed with this. 
+
+Brian asked about a timeframe for being able to complete a draft. The question that was raised about this was the scope of the type of testing. Stefane pointed out that you could test a limited set of PAIs with a large number of users, and this would probably be sufficient for the L2, but a better test may be to have fewer users but more PAI types. This would likely be closer to an L3 since it tests a broader range of possible attacks (such as different materials) rather than relying on matching from different users. This broader testing is likely to be more applicable for the government requirements for sensitive documents. Brian stated that this seems like a useful approach, and that starting with the L2 with fewer PAI types to get an L2 soon and then expand that to an L3 set would be a good idea, and let the iTC build up a range of testing so devices with different targets can test to their highest capabilities. He mentioned the levels in Android biometric testing as an example.
+
+Brian pointed out that the L3 may require more changes into the PP-Module as it seems that an explicit AVA_VAN may be required to deal with some of the issues that may come from the higher AP of the L3 testing. He didn't think that this would be easily integrated into the existing module (it may mean it has to become a stand-alone PP for L3). This is something that can be discussed later, but would be a useful direction.
+
+As the call was ending, Brian stated that he would request if the SMEs would be able to join on the next call as well to try and finish the productive discussions on the plans before starting the every 4 week call schedule.
+
+The call ended at 11:06am EST.
