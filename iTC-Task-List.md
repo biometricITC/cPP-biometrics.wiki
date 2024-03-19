@@ -2,9 +2,9 @@ This is a rough list of the tasks needed to publish the PP-Modules
 
 - [ ] PAD v2
   - [X] Modalities that need (have) v2
-  - [ ] Governance for PADv2
-    - [ ] Repo Access Control
-    - [ ] Requirements for new access (who can gain access, approval process)
+  - [X] Governance for PADv2
+    - [X] Repo Access Control
+    - [X] Requirements for new access (who can gain access, approval process)
   - [ ] SFR updates
     - [ ] Integration requirements
     - [ ] Selection of PADv2, requirement of PADv1?
@@ -14,7 +14,7 @@ This is a rough list of the tasks needed to publish the PP-Modules
   - [ ] Toolbox Overview Update
     - [ ] New document for v2?
   - [ ] PADv2 Creation
-    - [ ] Kick-off with SMEs
+    - [X] Kick-off with SMEs
     - [ ] Timeline for creation
     - [ ] Toolbox review
     - [ ] Scope of PAD v2 (Attack Potential, etc)
