@@ -1,0 +1,2 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Continuing discussions around PAD-L2 Kick-off
