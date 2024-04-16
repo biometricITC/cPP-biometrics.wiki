@@ -1,0 +1,46 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-04-16
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Greg Ott
+* Jim Arnold
+* Keving Carta
+* Naruki Kai
+* Quang Huy Nguyen
+* Ahmad Dahari Jarno
+* Stephanie Schuckers
+* Clare Parran
+
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a quick review of the task list (no updates).
+
+Brian started with asking about the timeline for being able to have a PAD-L2 set of recipes complete, with a PAD-L3 possibly started in parallel but on a longer timeline. It was agreed that a PAD-L3 would be useful for government requirements, while PAD-L2 is likely to be sufficient for commercial requirements. 
+
+Keven stated that the levels should consider primarily how the sample is acquired (say latent, stolen from database or direct mold for fingerprints), the type of tools needed and then the number of days used for the testing. These would all increase with the PAD level. He also stated that while statistical testing is likely sufficient for L1/L2, the L3 should use deterministic testing. It was agreed that this would probably work at this time.
+
+There was some discussion about how exactly the L3 testing would work, with a general point being that all PAI types from the other levels would be tested and then with some broad guidance the lab would perform testing with a combination of ATE_IND/AVA_VAN to attack the system within the constraints of the AP scores.
+
+Some rough ideas on possible testing time was 5 days for L1 and 15 for L2, a number for L3 wasn't clear at this point.
+
+Brian thought that this would largely fit into the AP tables (discussed later). (As a note, in my head I am thinking about this almost like a matrix table showing some of these items and how we think they fall into the AP calculations roughly, such that we can maybe provide some visual guidance to picking the right attacks.)
+
+It was thought that the method used by FIDO at Level B (which would equate to PAD-L2) should work well. This would provide a set of possible PAI types and while a few specific ones would be required, a selection of the rest would be chosen by the lab without input from the vendor and added to the testing. So if there were 10 total types, maybe 4 mandatory and then 2-3 of the remaining 6 would be selected.
+
+It was agreed to use the ISO work on the Attack Potential. Kevin said he would provide some feedback to that process for Naruki, but didn't expect major changes. The levels targeting roughly to the CC AP levels was fine, though there could be some variation based on how the recipes come out.
+
+It was agreed that a target date of November (for the ICCC) to have a set of PAD-L2 recipes should be feasible and that it would make a good target timeframe. Brian said he would work on putting together a rough outline of this and send out an explicit call timing (using the same meeting info) for the every 4 weeks cycle for having a PAD check-in. The rest of the iTC would work on the integration parts and the related updates.
+
+The call ended at 10:53am EDT.
