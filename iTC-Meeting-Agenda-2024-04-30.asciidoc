@@ -1,0 +1,3 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* AVA_VAN and higher PAD levels
+* PAD-L2 SFR integration discussion
