@@ -1,0 +1,31 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-04-30
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Jim Arnold
+* Greg Ott
+* Quang Huy Nguyen
+* Naruki Kai
+* Clare Parran
+
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a quick review of the task list (the PAD-L2 timeline was updated).
+
+The first topic of the call was a discussion about AVA_VAN and how this should be taken into account regarding the higher PAD levels. Since the new PAD levels have a higher AP, it would seem that this requires an explicit AVA_VAN adjustment. Brian said there may be several ways to handle this, including trying to create a wrapping PP that could include the AVA_VAN so it isn't needed in the PP-Module. Naruki pointed out that CC:2022 multi-assurance could also resolve the problem. He would review what is going on with smart cards and provide an update on the next non-PAD call.
+
+The next topic was then focused on the https://github.com/biometricITC/cPP-biometrics/issues/416#issuecomment-2085767629[PAD-L2 integration] and the discussion conclusion was captured in that comment. Brian will work on providing a suggested edit before the next non-PAD call.
+
+The call ended at 10:42am EDT.
