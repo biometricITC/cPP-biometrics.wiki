@@ -15,7 +15,7 @@ This is a rough list of the tasks needed to publish the PP-Modules
     - [ ] New document for v2?
   - [ ] PADv2 Creation
     - [X] Kick-off with SMEs
-    - [ ] Timeline for creation
+    - [X] Timeline for creation (targeting being ready for ICCC)
     - [ ] Toolbox review
     - [ ] Scope of PAD v2 (Attack Potential, etc)
     - [ ] Publication
