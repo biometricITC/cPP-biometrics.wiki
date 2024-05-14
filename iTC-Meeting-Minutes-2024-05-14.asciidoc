@@ -1,0 +1,33 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-05-14
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Ted Dunstone
+* Jim Arnold
+* Naruki Kai
+* Somya Singh
+* Clare Parran
+
+== Record of Decisions
+* None
+
+== Action Items
+* SMEs to provide proposed recipe examples (only need one each) for review in the PAD-L2 repo
+
+== Minutes
+The call started with a quick review of the task list.
+
+As Biometix joined the call to participate in the PAD-L2 project, Brian provided an overview of the current status of the PAD-L2 project based on the discussions with the SMEs from the previous 2 calls. 
+
+This then led to a discussion on the specific details that would be included in the recipe. It was agreed that the point about the recipes should be high level enough that it is clear what is expected, with enough guidance to ensure that any lab results should be able to be considered equivalent with the work done by another lab on the same recipe. One question was whether there were any environmental considerations in the testing recipes. Brian stated that there weren't any explicit requirements though they would be taken into account for the AP table, so they can definitely be considered in the scenarios.
+
+Ted said that it would be a good idea to have some sort of fidelity test that the lab could perform to ensure that they are able to pass/fail with a known system at the PAD-L2 testing. Exactly what this should be wasn't clear yet, but the idea is that there would be a specific test that the lab would use to show they are able to produce the expected results for a type of test using the trial test. This seemed to be a good idea to explore.
+
+The overall request at the end of the call was for the SMEs to provide example recipes in the https://github.com/biometricITC/PAD-L2[PAD-L2] repo for the next call so the group could discuss the level of detail and use this to work from for further updates (and how the toolboxes will be integrated). Naruki also wanted to see this as information for ISO in determining new AP levels.
+
+The call ended at 10:42am EDT.
