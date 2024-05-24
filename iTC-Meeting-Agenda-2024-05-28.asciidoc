@@ -1,0 +1,3 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Review of https://github.com/biometricITC/cPP-biometrics/pull/419[PAD-L2 integration] proposal
+* Discussion about ISO response
