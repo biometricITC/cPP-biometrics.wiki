@@ -1,0 +1,29 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-05-28
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Naruki Kai
+* Clare Parran
+* Quang Huy Nguyen
+* Jim Arnold
+
+== Record of Decisions
+* None
+
+== Action Items
+* Everyone is to provide comments on the ISO proposal for attack potential
+
+== Minutes
+The call started with a quick review of the task list. Nothing has changed here. Brian noted that it may be good to release a 1.2 that doesn't do anything about the multi-assurance (that he things NIAP would accept regardless) and then work on a 2.0 that does the CC:2022 update and includes multi-assurance. The timing of the release of the 2.0 could be in parallel or later than the 1.2 update.
+
+The next topic was then a review of the https://github.com/biometricITC/cPP-biometrics/pull/419[PR #419] pull request for adding the PAD-L2 requirements. The outcome of the discussion is captured in the https://github.com/biometricITC/cPP-biometrics/pull/419#issuecomment-2135371828[comment]. Brian will work on making an update based on the discussion and have it ready before the next regular call.
+
+The last topic was a review of the proposal from Naruki to send to ISO about the attack potential tables. Comments are needed by next week as the next draft document will be out in about a month.
+
+The call ended at 10:38am EDT.
