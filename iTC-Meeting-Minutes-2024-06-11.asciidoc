@@ -1,0 +1,29 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-06-11
+
+Call started at 10:04am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Greg Ott
+* Jim Arnold
+* Naruki Kai
+* Kevin Carta
+* Stephanie Schuckers
+
+
+== Record of Decisions
+* None
+
+== Action Items
+* Everyone is to provide comments on the ISO proposal for attack potential
+
+== Minutes
+The call started with a quick review of the task list. Nothing has changed here. 
+
+The call then moved on to a discussion of the proposed recipes for PAD-L2. The discussion is captured in the pull request.
+
+The call ended at 10:57am EDT.
