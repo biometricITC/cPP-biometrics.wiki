@@ -6,7 +6,7 @@ This is a rough list of the tasks needed to publish the PP-Modules
     - [X] Repo Access Control
     - [X] Requirements for new access (who can gain access, approval process)
   - [ ] SFR updates
-    - [ ] Integration requirements
+    - [X] Integration requirements
     - [ ] Selection of PAD-L2, requirement of PAD-L1?
       - [ ] Specify only for PAD-L2 modalities?
     - [ ] SD updates?
