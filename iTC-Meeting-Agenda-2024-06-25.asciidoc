@@ -1,0 +1,4 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Review of https://github.com/biometricITC/cPP-biometrics/pull/419[PAD-L2 integration] proposal
+* Consider Attack Potential updates for fingerprint prior to PAD-L2 publication
+** Consider to update PAD-L1 to removing cooperative collection of print for use in PAD-L1 tests based on current discussions around PAD-L2
