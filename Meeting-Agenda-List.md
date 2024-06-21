@@ -1,5 +1,6 @@
 ## This is the repository of links to the meeting agendas
 
+* [June 25, 2024](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-06-25)
 * [June 11, 2024](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-06-11)
 * [May 28, 2024](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-05-28)
 * [May 14, 2024](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-05-14)
