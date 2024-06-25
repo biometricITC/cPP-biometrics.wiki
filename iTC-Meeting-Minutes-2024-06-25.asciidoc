@@ -1,0 +1,41 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-06-25
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Jim Arnold
+* Quang Huy Nguyen
+* Naruki Kai
+* Greg Ott
+
+== Record of Decisions
+* None
+
+== Action Items
+* Everyone is to provide comments on the ISO proposal for attack potential
+
+== Minutes
+The call started with a quick review of the task list. Brian noted that he had checked off the PAD-L2 timeline item, but otherwise had not made any changes.
+
+The next topic was a review of https://github.com/biometricITC/cPP-biometrics/pull/419[FIA_PAD_EXT] changes. The latest changes were accepted, and the remaining updates that need to be made were captured in this https://github.com/biometricITC/cPP-biometrics/pull/419#issuecomment-2189074530[comment]. 
+
+The call then moved on to discuss the proposed changes to the ISO working group document. The proposed changed were agreed to and accepted.
+
+The last topic was then a discussion about how the PAD-L1 testing should be changed based on the current discussions related to PAD-L2. Brian stated that with the proposed PAD-L2 all using latent prints that are lifted in some manner as opposed to cooperatively provided using a scanner, that our existing PAD-L1 should be changed similarly. It was discussed as to whether this was appropriate, as it was thought that if a sensor could detect the good fake from a scanner then it would be able to detect anything from a latent print. Brian stated that while this was true, the current market does not test that way as it is a cooperative capture and that latent captures are what are used. This led to a question about the consistency of being able to lift such a print. It was agreed that there should be some general expectations about how to lift one such that they should be of high quality (or as high as any pulled print cane be), and that some direction should be provided for this.
+
+The general agreement was that between instructions on the internet and time that this would be applicable at the Basic AP we are using, and that the scanner could move to higher levels (as cooperative testing was proposed to be part of PAD-L3).
+
+Curved testing was also discussed during this time and it was felt that maybe the overall instructions for the fingerprint testing should include using a film-style (thin) PAI wrapped around a finger (or similar round object) to be presented. This would provide some level of curved presentation without actually having a curved sample.
+
+Lastly 3D printing was discussed. Brian pointed out that this was added in the new proposed tests from CLR, including both the possibility of a printed mold or even a cast.
+
+Brian said everyone should review the proposed recipes and that he would provide an update to the FIA_PAD_EXT.1 pull request. Everyone should think about what to change in the fingerprint toolbox to separate it to PAD-L1.
+
+The next call will be on July 23.
+
+The call ended at 10:51am EDT.
