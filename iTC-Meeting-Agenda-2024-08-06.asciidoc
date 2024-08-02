@@ -1,0 +1,3 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Review of PAD-L2 Fingerprint proposed update
+* Discussion of PAD-L2 Face
