@@ -1,0 +1,39 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-08-06
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Stephanie Shuckers
+* Jim Arnold
+* Naruki Kai
+* Greg Ott
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a quick review of the task list (no updates).
+
+Brian noted that he had created several new repositories to hold the higher level attacks and then moved the initial proposed attack tables into the new one for the PAD-L2 fingerprint.
+
+The first topic was a review of the PAD-L2 fingerprint toolbox submission. Brian reviewed the files that were added to fill out the toolbox (the overview, inventory, etc). Brian copied these from the L1 toolbox and then began modifying them. He specifically was removing duplicates of the PAD-L1 text since the L2 builds on the L1, and minimizing duplication would make maintenance easier going forward.
+
+Several comments were added to the pull request for adjustments that needed to be made. Brian also stated the overview was not completed yet and will make further updates on that.
+
+One of the proposed cast materials for the L2 was glue, and it was agreed that this would be moved to L1 instead so it would always be included since it is a common cast material. To minimize the number of new species to be tested, the lab would be allowed to pick either silicone or glue to use with the conductive paint, picking the best material (the one the lab is having the best success without paint). For L2 though, both would need to be used.
+
+It was agreed that the attacks would be renumbered so the they list the modality and PAD level in the title so it is clear what test is being done. 
+
+Naruki added references for the PAD-L2 which were merged into the main pull request.
+
+The call then turned to the update for L1-fingerprint and the changes there. The main issue here is the need to add the latent print instructions and materials. This will be worked on so the update can be published. In this update, the curved species will be removed (they will be placed into the L3 toolbox for holding).
+
+The call ended at 10:56am EDT.
