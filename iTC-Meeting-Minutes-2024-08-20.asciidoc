@@ -1,0 +1,30 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-08-20
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Jim Arnold
+* Naruki Kai
+* Greg Ott
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a quick review of the task list. Brian added a line item for the PAD-L1 fingerprint update (but no sub-bullets).
+
+The call then moved to a review of https://github.com/biometricITC/Fingerprint-Toolbox/pull/92[PAD L1 FP updates]. The files changed were reviewed individually in the pull request. Several notes were made about changes to be incorporated into the edit. Brian said he would make these changes and ask for re-review. 
+
+Based on availability for everyone, the planned timeline for releasing the PAD-L1 changes for the fingerprint are going to be at or soon after the next call in 2 weeks (so mid-September). It was agreed that this version should not wait for the PAD-L2 release, but that the Toolbox Overview that will discuss PAD levels should be updated ASAP.
+
+Naruki also uploaded the ISO draft to the CCUF site for review. He has requested everyone review and provide feedback to him for inclusion with his own updates.
+
+The call ended at 10:55am EDT.
