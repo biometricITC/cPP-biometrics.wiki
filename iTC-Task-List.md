@@ -8,7 +8,7 @@ This is a rough list of the tasks needed to publish the PP-Modules
   - [ ] SFR updates
     - [X] Integration requirements
     - [ ] Selection of PAD-L2, requirement of PAD-L1?
-      - [ ] Specify only for PAD-L2 modalities?
+      - [X] Specify only for PAD-L2 modalities?
     - [ ] SD updates?
     - [X] New version number (1.2, 2.0)?
   - [ ] Toolbox Overview Update
