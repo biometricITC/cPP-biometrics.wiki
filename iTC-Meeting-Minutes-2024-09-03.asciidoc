@@ -1,0 +1,32 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-09-03
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Jim Arnold
+* Naruki Kai
+* Greg Ott
+* Kevin Carta
+* Stephanie Schuckers
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a quick review of the task list (no updates). Brian will look at checking off some boxes after the call.
+
+The Level 2 fingerprint toolbox proposal was then reviewed. There were a few areas of discussion related to what should be used from the L1 toolbox and some questions about the ability to reuse PAI and molds for future tests. It was agreed that Brian would make these updates and then merge the initial test plans. They would not be published into a release until another round of review was completed.
+
+The discussion then moved to the planning for the face L2 toolbox. It was agreed that the starting point would be the current toolbox with a focus on how to split out the PAI with a better understanding of the attack potential. Generally it was thought that 3D techniques would be the main focus of the new L2, though it was pointed out that specific video interactions (i.e. responding to prompts in front of the camera) could also be an L2 test. A key point though was that the L2 testing for the face should be focused on the extremes of the supported capabilities, i.e. very bright light or very little, not the ideal circumstances, since that is not what an attacker would target.
+
+The SMEs will try to provide some review before the next call, though it was unclear if they would have time during this 4 week period, but it should be possible to start.
+
+The call ended at 11:02am EDT.
