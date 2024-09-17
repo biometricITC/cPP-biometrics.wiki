@@ -1,0 +1,35 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-09-17
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Douglas Kalmus
+* Jim Arnold
+* Greg Ott
+* Naruki Kai
+* Huy Nguyen
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a quick review of the task list (no updates).
+
+The call then moved to review https://github.com/biometricITC/Fingerprint-Toolbox/pull/92[Fingerprint PAD-L1 updates]. The changes were outlined. The discussion then turned to when to publish this update. It was asked if this was needed soon, and Brian replied that he is looking to use it in an upcoming evaluation. It was agreed that further updates could be made if issues were found. Brian pointed out that the BIT can take incoming requests and issue fixes as needed, so it is possible that we can fix anything that is raised after publication. It was agreed that it would be good to get feedback from actual use.
+
+The pull request was merged and a new one to publish the update was made.
+
+Brian then reviewed the Toolbox overview update. It was decided that the overview needed to add a pointer to the L2/3 toolbox overviews for a discussion about AVA_VAN. This also meant that the L2 Fingerprint toolbox needs to have this added as it isn't in the BIOSD which is limited to AVA_VAN.1. Brian made a specific request to consider the attack potential table and its relations to the levels that are being considered for each of the new PAD toolboxes. 
+
+The final topic was a discussion about the Face toolbox and creating the additional levels for that. The proposal from Naruki was reviewed and generally agreed to. Brian then looked at the current toolbox listing and it was agreed that the printed mask that is bent around a face should be considered a 2D attack, not a 3D attack. He also said that consideration of the attack potential for how the L2 attacks are determined needs to be laid out. Currently there is not a lot of difference between the L1 and L2 attacks, though the differences do make sense. This will be a topic for the next PAD call (in 2 weeks).
+
+Brian will also work on laying out templates for the new levels to work from based on the current face toolbox.
+
+The call ended at 10:52am EDT.
