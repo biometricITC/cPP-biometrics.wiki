@@ -1,0 +1,6 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Review of PAD-L2 Fingerprint proposed update
+* PAD Face plan
+** Discussion of proposed breakdown for Face toolbox
+** Review of current Face toolbox
+** Timeline for adjustment
