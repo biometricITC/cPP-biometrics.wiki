@@ -1,0 +1,32 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-10-01
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Greg Ott
+* Quang Huy Nguyen
+* Naruki Kai
+
+== Record of Decisions
+* None
+
+== Action Items
+* None
+
+== Minutes
+The call started with a quick review of the task list (no updates). Brian will look at checking off some boxes after the call.
+
+The Level 2 fingerprint toolbox proposal was then reviewed. This has been approved, but there is still a need for an AVA_VAN discussion. There was an agreement about what was needed in the overview and after that is approved the toolbox can be published.
+
+The next topic was to review the L1 fingerprint. This just needed final approval from the editors and then could be published (this was done after the call was over).
+
+The next topic was a review of the https://github.com/biometricITC/cPP-toolboxes/pull/66[AVA_VAN update] to the toolbox overview. It was agreed that the overview should be adjusted to add a new section for the AVA_VAN.2+ instead of having it as one sentence in the document. This would make it stand out more. 
+
+The final topic was a review of the Face toolbox proposal. It was agreed that the proposed breakdown was a good start. The main question was where to split between L2 and L3 as some of the lower-end 3D methods may fit into the expected AP for L2. This will be the starting point for the next SME call.
+
+The call ended at 10:51am EDT.
