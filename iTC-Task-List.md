@@ -19,7 +19,7 @@ This is a rough list of the tasks needed to publish the PP-Modules
     - [ ] Toolbox review
     - [ ] Scope of PAD-L2 (Attack Potential, etc)
     - [ ] Publication
-- [ ] PAD-L1 Fingerprint Update
+- [X] PAD-L1 Fingerprint Update
 - [ ] Review of other docs/standards
   - [X] NIST electronics IDs
     - [X] [NIST 800-63-4 Draft](https://csrc.nist.gov/publications/detail/sp/800-63/4/draft) (focus on Part B)
