@@ -11,8 +11,8 @@ This is a rough list of the tasks needed to publish the PP-Modules
       - [X] Specify only for PAD-L2 modalities?
     - [ ] SD updates?
     - [X] New version number (1.2, 2.0)?
-  - [ ] Toolbox Overview Update
-    - [ ] New document for L2?
+  - [X] Toolbox Overview Update
+    - [X] New document for L2?
   - [ ] PAD-L2 Creation
     - [X] Kick-off with SMEs
     - [X] Timeline for creation (targeting being ready for ICCC)
