@@ -1,0 +1,36 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-10-15
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Jim Arnold
+* Douglas Kalmus
+* Quang Huy Nguyen
+* Naruki Kai
+* Greg Ott
+
+== Record of Decisions
+* L2-Fingerprint toolbox will be published
+
+== Action Items
+* Brian will resolve the merge conflicts in the Toolbox Overview to prepare it for publication
+
+== Minutes
+The call started with a quick review of the task list (minor updates). Brian will look at splitting the face and fingerprint toolboxes out into a more detailed list before the next call.
+
+Brian pointed out that the Fingerprint toolbox was published after the last call (he needs to update the website to point to v6 instead of v5 though).
+
+The next topic was then a review of the Toolbox overview update. The update from Naruki was accepted and the pull request was merged on the call. Brian will resolve the merge conflict so the pull request can be published as v1.2 with the October 15 date.
+
+As part of the discussion on the PAD-L2 for fingerprint, it was agreed to publish the first release of the toolbox for use.
+
+Brian then asked that while we are waiting for the new version of the PP-Module if anyone things we need to do something to call out the ability to use PAD-L2 toolboxes. It was agreed that this was probably not necessary since we should have the updated PP-Module in the spring and the vendors most likely to use it already know about it now and can ask for clarification if needed.
+
+The last topic was a quick review on the face toolbox update. Brian pointed out he had copied in the current face toolbox into a new repository and only made name edits to have something to start from. The next call with the SMEs will focus on this topic.
+
+The call ended at 10:25am EDT.
