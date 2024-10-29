@@ -1,0 +1,31 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-10-29
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Jennifer Stathakis
+* Jim Arnold
+* Quang Huy Nguyen
+* Somya Singh
+* Douglas Kalmus
+* Naruki Kai
+* Greg Fiumara
+
+* Greg Ott
+
+== Record of Decisions
+* 
+
+== Action Items
+* 
+
+== Minutes
+The call started with a quick review of the task list (no changes).
+
+The call discussed the plans for the Face PAD-L2 update. There should be some proposed outlines (not written into tests) for the next call from at least one SME that can be used to for proceeding with the L2 update. Brian asked that everyone consider the boundaries between L1/L2 and L2/L3 as this seems to be the main places where there are questions and provide some comments in GitHub to discuss this for the next call.
+
+The call ended at 10:27am EDT.
