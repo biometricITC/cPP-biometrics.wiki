@@ -1,0 +1,4 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Review https://github.com/biometricITC/cPP-biometrics/issues/422[IT Request]
+* Review of https://github.com/biometricITC/cPP-biometrics/pull/421[PAD L2+ integration]
+* Discuss CC:2022 update
