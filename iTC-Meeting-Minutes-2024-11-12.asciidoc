@@ -1,0 +1,38 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-11-12
+
+Call started at 10:03am EST
+
+== Attendees
+
+* Brian Wood
+* Quang Huy Nguyen
+* Naruki Kai
+* Douglas Kalmus
+* Jennifer Stathakis
+
+== Record of Decisions
+* BIO0005 was approved for publication
+
+== Action Items
+* Brian will publish the BIO0005 TD after the call
+
+== Minutes
+The call started with a quick review of the task list. There were no updates (several are needed).
+
+The next topic was a review of the https://github.com/biometricITC/cPP-biometrics/issues/422[IT Request] from NIAP. A pull request had been created for this as well as the publication updates for the actual TD. These were reviewed and approved for publication after the call had ended.
+
+The next topic was a discussion about the FIA_PAD_EXT requirement. The main focus was on https://github.com/biometricITC/cPP-biometrics/pull/421[PAD L2+] and how to best list the options for PAD. The selection of choices was specified in https://github.com/biometricITC/cPP-biometrics/pull/421/files#r1838317105[this comment] as to how the selections should be written. Following this the application note should also be modified to note that the actual available PAD toolboxes are listed on the BIO-iTC website as to what is an isn't available.
+
+The changes for this will also mean that the FIA_MBx_EXT.3 SFRs need to move from optional to selection-based.
+
+The next topic was a proposal by CEN/TC 224/WG 18 to work with the BIO-iTC related to the PAD toolboxes. Naruki has been interfacing with this group through ISO. The plan is to invite them to the December 10 call (Brian will add this to the agenda).
+
+The last topic of discussion was focused on CC:2022 updates. It was pointed out that this may need to switch to CC:2025, but as the publication (and then follow-on release by the CCDB) of the update isn't yet clear, this may mean doing the work and then holding it based on what seems to be happening. Brian provided several issues to start reviewing the CC:2022. His initial opinion is that this will not be difficult as the changes largely do not impact the requirements and SD for the PP-Module.
+
+A secondary area will be having to look at how to handle multi-assurance PPs to support the PAD testing. So far it seems that this is by creating a PP-Module with duplicate requirements (could just be assurance) targeting the specific areas. Smart card (Eurosmart) is working on this now, but it isn't yet published, so the exact format for this isn't known, and could be held off until later.
+
+Related to the CC:2022 updates is the push to be able to support the ETSI TS 103 732 series. Brian is going to work on this within ETSI, as they are going to be working on CC:2022 updates to the document, so having that support generally ready would be helpful. Brian pointed out that one area to work on would be handling AVA_VAN.2 as the PP is EAL2, so the updates to the PP-Module are probably pretty minor, but the SD will need more work to deal with consistency and the different AVA_VAN levels.
+
+The call ended at 11:02am EST.
