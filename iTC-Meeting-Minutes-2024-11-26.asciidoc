@@ -1,0 +1,38 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-11-26
+
+Call started at 10:03am EST
+
+== Attendees
+
+* Brian Wood
+* James Arnold
+* Greg Ott
+* Naruki Kai
+* Quang Huy Nguyen
+* Jennifer Stathakis
+* Kevin Carta
+
+== Record of Decisions
+* The v1.2 with the new PAD SFR will be published for public review
+
+== Action Items
+* Brian will generate the v1.2 Proposed Draft and publish it (and notify NIAP)
+
+== Minutes
+The call started with a quick review of the task list. There were no updates (several are needed).
+
+As Kevin joined the call a little later, the first discussion was on https://github.com/biometricITC/cPP-biometrics/pull/419[FIA_PAD_EXT SFR]. It was agreed that based on the updates made from the discussions on the last call, that this was ready to be published for public review. The pull request was merged into the develop branch. Brian will publish the version for public review after the call.
+
+The call then moved to a discussion of the face toolbox updates.
+
+The discussion about the face testing focused on how much more complicated the testing is for face than fingerprint. As environmental conditions are now important as part of the testing, it is necessary to consider both the environment and the spoof in the testing protocol at each level. For example, normal testing for face may assume good lighting at a certain level, no shadows and a blank background, but in real world use, lower lighting and a moving background could mean a fake passes.
+
+Kevin provided several examples of spoofs for the face (various printed masks, silicone, and some discussions about a more recent one of cheap hoods with pictures printed on them). Based on this, the testing was expected to focus somewhat more on real-world scenarios, such as "normal" lighting instead of "ideal" lighting for enrolment, and then have a range of lighting scenarios when testing.
+
+For scheduling, the next PAD SME call will be January 7, and then run every 4 weeks from there. Kevin will try to have some proposed attacks for that meeting.
+
+Lastly there was a discussion about the upcoming ISO work on biometrics testing, and a request to review the proposed collaboration with WG18.
+
+The call ended at 10:52am EST.
