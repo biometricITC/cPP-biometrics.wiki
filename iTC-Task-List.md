@@ -1,25 +1,45 @@
 This is a rough list of the tasks needed to publish the PP-Modules
 
-- [ ] PAD-L2
+- [ ] PAD-L2+
   - [X] Modalities that need (have) L2
   - [X] Governance for PAD-L2
     - [X] Repo Access Control
     - [X] Requirements for new access (who can gain access, approval process)
-  - [ ] SFR updates
+  - [X] SFR updates
     - [X] Integration requirements
-    - [ ] Selection of PAD-L2, requirement of PAD-L1?
+    - [X] Selection of PAD-L2, requirement of PAD-L1?
       - [X] Specify only for PAD-L2 modalities?
-    - [ ] SD updates?
+    - [X] SD updates?
     - [X] New version number (1.2, 2.0)?
   - [X] Toolbox Overview Update
     - [X] New document for L2?
-  - [ ] PAD-L2 Creation
+  - [ ] PAD-L2 Creation Overall
     - [X] Kick-off with SMEs
     - [X] Timeline for creation (targeting being ready for ICCC)
+    - [X] Toolbox review
+    - [X] Scope of PAD-L2 (Attack Potential, etc)
+    - [ ] Publication
+  - [ ] PAD-L2 Face
+    - [X] Kick-off with SMEs
+    - [X] Timeline for creation (targeting early Q2 2025)
     - [ ] Toolbox review
-    - [ ] Scope of PAD-L2 (Attack Potential, etc)
+    - [ ] Publication
+  - [ ] PAD-L3 Fingerprint
+    - [ ] Kick-off with SMEs
+    - [ ] Timeline for creation
+    - [ ] Toolbox review
+    - [ ] Publication
+  - [ ] PAD-L3 Face
+    - [ ] Kick-off with SMEs
+    - [ ] Timeline for creation
+    - [ ] Toolbox review
     - [ ] Publication
 - [X] PAD-L1 Fingerprint Update
+- [ ] PAD-L1 Face Update
+- [ ] CC:2022 Update
+  - [ ] Draft
+  - [ ] Version decision (1.2, 2.0)
+  - [ ] Publication
 - [ ] Review of other docs/standards
   - [X] NIST electronics IDs
     - [X] [NIST 800-63-4 Draft](https://csrc.nist.gov/publications/detail/sp/800-63/4/draft) (focus on Part B)
