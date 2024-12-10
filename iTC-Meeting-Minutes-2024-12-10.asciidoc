@@ -1,0 +1,37 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-12-10
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* Greg Ott
+* Quang Huy Nguyen
+* Naruki Kai
+* Douglas Kalmus
+* James Arnold
+* Raul Sanchez Reillo
+* Kevin Carta
+
+== Record of Decisions
+* 
+
+== Action Items
+* 
+
+== Minutes
+The call started with a quick review of the task list. Brian has made several updates to track our current projects.
+
+The call then moved on to discuss the collaboration with CEN/TC 224/WG 18 for biometric testing. While the first three documents, related to scheme and overarching testing goals/requirements are largely complete and undergoing approvals, the face requirements are not expected to be ready for approval vote until the end of 2025. The documents are already pointing to some of the information from the BIO-iTC toolboxes. To this end, it would be beneficial to make the PAD-L3 for Face a priority after the completion of the L2 toolboxes. 
+
+This work in the WG will eventually be used for eIDAS 2 as well, but that standard seems to be about 4 years away (based on the working group that should start early next year), so in the meantime that work will be left to the individual countries. Hopefully they will coordinate some.
+
+We are in agreement that we should continue to review and provide feedback on the biometric testing requirements to work to align the different groups as much as possible to minimize confusion in the testing requirements. The first step is likely to focus on ensuring a common definition of the attack potential tables across all the standards/docs. 
+
+The last topic on the call was a brief review of the https://github.com/biometricITC/cPP-biometrics/pull/428[CC:2022 update] Brian created. This would be the next version and incorporate the current docs under review for final publication as v2.0. 
+
+The next scheduled call will be canceled, so the next call will be in January.
+
+The call ended at 10:49am EST.
