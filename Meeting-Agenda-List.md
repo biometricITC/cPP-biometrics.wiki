@@ -1,5 +1,6 @@
 ## This is the repository of links to the meeting agendas
 
+* [January 7, 2025](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-01-07)
 * [December 10, 2024](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-12-10)
 * [November 26, 2024](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-11-26)
 * [November 12, 2024](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2024-11-12)
