@@ -1,4 +1,4 @@
-## This is the repository of links to the meeting agendas for 2021 meetings
+## This is the repository of links to the meeting agendas for 2021
 
 * [December 14, 2021](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2021-12-14)
 * [November 30, 2021](https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2021-11-30)
