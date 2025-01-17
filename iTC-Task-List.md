@@ -34,11 +34,20 @@ This is a rough list of the tasks needed to publish the PP-Modules
     - [ ] Timeline for creation
     - [ ] Toolbox review
     - [ ] Publication
+  - [ ] AVA_VAN Update
+    - [ ] AVA_VAN L2
+      - [ ] Specify version
+      - [ ] Draft update
+      - [ ] Publication
+    - [ ] AVA_VAN L3
+      - [ ] Specify version
+      - [ ] Draft update
+      - [ ] Publication
 - [X] PAD-L1 Fingerprint Update
 - [ ] PAD-L1 Face Update
 - [ ] CC:2022 Update
-  - [ ] Draft
-  - [ ] Version decision (1.2, 2.0)
+  - [X] Draft
+  - [X] Version decision (1.2, 2.0)
   - [ ] Publication
 - [ ] Review of other docs/standards
   - [X] NIST electronics IDs
