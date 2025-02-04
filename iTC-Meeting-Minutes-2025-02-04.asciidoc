@@ -1,0 +1,33 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-02-04
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* James Arnold
+* Douglas Kalmus
+* Naruki Kai
+* Greg Fiumara
+* Greg Ott
+* Stephanie Schuckers
+* Kevin Carta
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call started with a quick review of the task list. Brian checked off the Face PAD-L1 publication during the call.
+
+The call then moved to a discussion of the Face PAD-L2 toolbox update. Several changes were made live to the toolbox but the current draft is not yet ready.
+
+There were several questions about the attack potential calculations and how those fit into the overall Enhanced-Basic AP requirements for L2.
+
+The final topic was a note that there will be a meeting of the SC 27 biometric working group in DC on March 10 about injection attacks.
+
+The call ended at 11:16am EST.
