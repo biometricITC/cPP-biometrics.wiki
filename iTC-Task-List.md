@@ -44,7 +44,7 @@ This is a rough list of the tasks needed to publish the PP-Modules
       - [ ] Draft update
       - [ ] Publication
 - [X] PAD-L1 Fingerprint Update
-- [ ] PAD-L1 Face Update
+- [X] PAD-L1 Face Update
 - [ ] CC:2022 Update
   - [X] Draft
   - [X] Version decision (1.2, 2.0)
