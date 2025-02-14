@@ -1,0 +1,3 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* PAD-L2 AVA_VAN discussion
+** Both what should the AP values be and what we need to write for this
