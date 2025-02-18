@@ -1,0 +1,30 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-02-18
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Greg Ott
+* Quang Huy Hguyen
+* James Arnold
+* Naruki Kai
+* Douglas Kalmus
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call started with a quick review of the task list. There weren't any updates. Brian said there had not been any comments on the CC:2022 update for the PP-Module yet, and didn't expect any, so the module update should be published in March.
+
+The call then started with the AVA_VAN topic. The scoring for the attack potential and how this should relate to AVA_VAN levels as well as eIDAS2 was discussed.
+
+The current plan is to review how the generalized scoring should work (for example how the inventory tools relate to the AP table) and then work on examples about how these should be used.
+
+The call ended at 11:04am EST.
