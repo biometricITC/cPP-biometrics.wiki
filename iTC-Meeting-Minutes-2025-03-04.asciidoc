@@ -1,0 +1,30 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-03-04
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* James Arnold
+* Douglas Kalmus
+* Quang Huy Hguyen
+* Naruki Kai
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call started with a quick review of the task list. There weren't any updates. Brian asked Naruki to review the https://github.com/biometricITC/cPP-biometrics/pull/430[v2.0 pull request] so that could be published.
+
+The call then started with the AVA_VAN topic. 
+
+The way the attack potential table and the factors were discussed and how to be able to map the attacks to them. Brian expressed concern that the numbers for the factors do not seem to be well suited to how the overall table is set, but is not sure how to rectify this existing table and value set.
+
+As Naruki is gong to present a proposal at the ISO meeting next week, we will try to work on a few different examples about how to map the factors and values using the current BIOSD table as well as fitting things into the stock CC (found in the CEM) table to compare which one seems to make more sense.
+
+The call ended at 11:00am EST.
