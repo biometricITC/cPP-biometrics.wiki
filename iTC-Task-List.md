@@ -45,10 +45,10 @@ This is a rough list of the tasks needed to publish the PP-Modules
       - [ ] Publication
 - [X] PAD-L1 Fingerprint Update
 - [X] PAD-L1 Face Update
-- [ ] CC:2022 Update
+- [X] CC:2022 Update
   - [X] Draft
   - [X] Version decision (1.2, 2.0)
-  - [ ] Publication
+  - [X] Publication
 - [ ] Review of other docs/standards
   - [X] NIST electronics IDs
     - [X] [NIST 800-63-4 Draft](https://csrc.nist.gov/publications/detail/sp/800-63/4/draft) (focus on Part B)
