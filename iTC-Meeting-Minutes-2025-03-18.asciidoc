@@ -1,0 +1,30 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-03-18
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* James Arnold
+* Greg Fiumara
+* Douglas Kalmus
+* Naruki Kai
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call started with a quick review of the task list. The only update was that the v2.0 had been published.
+
+The call then started with the AVA_VAN topic and the discussion of attack potentials.
+
+Naruki provided a quick update on the ISO meetings, mentioning that Kevin is working on an Attack Potential table for the injection attacks. We will need to look at this table and make sure that the two efforts mesh together into a single usable table for all attacks. 
+
+We then talked about the values for the parts of the attack and reviewed some proposals related to the PAD-L2 attacks.
+
+The call ended at 10:45am EDT.
