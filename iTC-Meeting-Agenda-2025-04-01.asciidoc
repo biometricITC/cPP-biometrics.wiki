@@ -1,0 +1,5 @@
+== PAD call
+
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* PAD-L2 Face review
+** Discussion of Attack Potential table values and AVA_VAN levels
