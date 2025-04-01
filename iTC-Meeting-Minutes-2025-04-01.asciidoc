@@ -1,0 +1,33 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-04-01
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* James Arnold
+* Greg Fiumara
+* Quang Huy Nguyen
+* Naruki Kai
+* Douglas Kalmus
+
+== Record of Decisions
+* none
+
+== Action Items
+* Naruki will create a discussion showing how the Face L1 attacks map to the proposed table
+* Douglas will create a discussion showing how the Fingerprint L1 attacks map to the proposed table
+* Brian will create a discussion showing how the Fingerprint L2 attacks map to the proposed table
+
+== Minutes
+The call started with a quick review of the task list. There were no updates.
+
+The call then started with the AVA_VAN topic and the discussion of attack potentials.
+
+The focus was on the differences between the current attack table in the SD and the proposed update from the person working on the injection attacks in ISO. The goal is to have one table (as the justifications for two are difficult) that covers all types of attacks. The differences in the tables were discussed and how they would impact our current and planned attacks. One main concern is that the new proposed table moves all the attacks higher than are currently in use in the existing table, so the current face/fingerprint attacks will be reviewed to see how they are impacted by using the proposed table.
+
+The next call is canceled, April 28 will be the date of the next call.
+
+The call ended at 11:00am EDT.
