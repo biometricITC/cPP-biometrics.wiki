@@ -1,0 +1,33 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-04-29
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Greg Ott
+* Naruki Kai
+* Douglas Kalmus
+* Stephanie Schuckers
+
+== Record of Decisions
+* none
+
+== Action Items
+* Naruki will create a discussion showing how the Face L1 attacks map to the proposed table
+* Douglas will create a discussion showing how the Fingerprint L1 attacks map to the proposed table
+* Brian will create a discussion showing how the Fingerprint L2 attacks map to the proposed table
+
+== Minutes
+The call started with a quick review of the task list. There were no updates.
+
+The call continued with the discussion about the the attack potential tables.  It was asked as to whether we need to be concerned about whether our tables would be accepted. Brian pointed out that the proposed table is being worked on in ISO as is the one in the BIOSD today. Brian also pointed out that with sufficient justification any tables we produce should be accepted, the question is ensuring any description is sufficient. 
+
+At the end of the call, it was agreed that at this point, the plan will be to move forward with the proposed table from Kevin's work on the injection attacks. These values seem fine at the moment, but some additional discussions will likely lead to some questions about changing them, which we will handle if that happens.
+
+The plan is to work on editing the SD to have this new table as well as changes based on the NIAP comments and then try to wrap that into a v2.1. The toolboxes would be updated at the same time. Brian will see if they can coordinate getting this done in time for the MDF update.
+
+The call ended at 10:57am EDT.
