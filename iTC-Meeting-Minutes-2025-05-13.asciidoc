@@ -1,0 +1,37 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-05-13
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Quang Huy Nguyen
+* Naruki Kai
+* Douglas Kalmus
+* Greg Ott
+
+== Record of Decisions
+* none
+
+== Action Items
+* None
+
+== Minutes
+The call started with a quick review of the task list. There were no updates.
+
+The next topic started with the issues from NIAP Issues. The first one is about https://github.com/biometricITC/cPP-biometrics/issues/431[BIO0003 not having been applied] to the new version. Brian created a pull request which was merged on the call into the working branch. The second Issue was one where some characters are not displayed properly in the PDF. Brian has asked for pages so he can try to track this down to specific fonts, and then will look to see if there is something that can be done, but it will depend on information from NIAP or a lot of time from Brian to read the docs specifically.
+
+The next Issue was then https://github.com/biometricITC/cPP-biometrics/issues/435[BMD in EA] where the BMD was listed as possibly being optional. Based on the text, this was proposed to be written as TSS or BMD since the content was mandatory, the optional part was whether it would be in the TSS directly or could be in the BMD since it is potentially sensitive. 
+
+After this was https://github.com/biometricITC/cPP-biometrics/issues/434[AGD in EA] where there are several instances where AGD requirements seem to be optional. This is correct in one instance as an oversight, the others should be listed differently. Brian will propose a pull request to change these to a consistent manner for review.
+
+The last Issue was https://github.com/biometricITC/cPP-biometrics/issues/432[FIA_MBV_EXT.2/FIA_MBE_EXT.2 requirement split]. It was discussed on the call that this is more of a mis-interpretation of the requirement because of how it is written as a selection with several stacked open assignments, but is basically the ISO group SFR for this requirement. The thinking is that this is to be rejected, though Naruki will take a look at the current ISO docs to see if anything has changed there. Brian added later (while writing these notes) that maybe presenting as a bullet list of options would clarify the issue without changing the requirement.
+
+There was then a discussion about the implications of timelines from NIAP about when the MDF would be updated and whether these changes should be published before then or just to wait. Brian thought it may be best to wait and publish this as 2.1, like the original 1.1 which linked with MDF 3.3 when it was published. He would coordinate with NIAP on the timing to figure that out.
+
+The last topic was a discussion about the updates that will need to be made to the AVA_VAN section of the cPP and mostly the SD as it related to higher AP for PAD testing. This still isn't completely clear if it need to be a PP-Module or if it can be a functional package (which is easier), to support it. This will have to be worked on though in the near future.
+
+The call ended at 10:50am EDT.
