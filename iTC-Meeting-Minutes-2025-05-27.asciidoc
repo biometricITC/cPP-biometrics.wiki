@@ -1,0 +1,35 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-05-27
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* James Arnold
+* Naruki Kai
+* Douglas Kalmus
+* Quang Huy Nguyen
+
+== Record of Decisions
+* none
+
+== Action Items
+* None
+
+== Minutes
+The call started with a quick review of the task list. There were no updates.
+
+The call continued with the discussion about the the attack potential tables. It was agreed that the new ISO tables would be used, and that those should be ready hopefully this summer based on the work from Kevin. The real issue as Brian sees it is that we need to update the BIOSD for the multi-assurance requirements for PAD, and that this needs to be done regardless of the final table. This needs to be the next target for review. His thinking is that this can be at least partially handled by having some text that explains why to separate the base-PP AVA_VAN from the PAD AVA_VAN. 
+
+The real question is how this will work as far as the documents go, and it seems like this may require at least Functional Packages, and could even require stacked PP-Modules (with one module going on top of the existing PP-Module). Packages are probably easier since this is focused solely on the AVA_VAN and not any other SFRs, and would just include the appropriate AVA_VAN component.
+
+There will be an ISO meeting in July where hopefully the tables may be approved.
+
+The call then went to review the pull requests that were submitted related to the NIAP comments. These were discussed but not merged at this point. Brian will reach out to NIAP to see about https://github.com/biometricITC/cPP-biometrics/pull/439[FIA_MBE_EXT.2] changes as being acceptable for the comment.
+
+For the next call the plan will be to focus on the AVA_VAN descriptions.
+
+The call ended at 10:38am EDT.
