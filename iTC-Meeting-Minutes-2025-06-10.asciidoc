@@ -1,0 +1,30 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-06-10
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Ott
+* Quang Huy Nguyen
+* James Arnold
+* Douglas Kalmus
+* Naruki Kai
+
+== Record of Decisions
+* none
+
+== Action Items
+* For the next call, review the draft ISO 25456 document and post questions to be submitted
+* For the first July call, review and update the SD based on the draft ISO 25456 AVA_VAN tables
+
+== Minutes
+The call started with a quick review of the task list. There were no updates.
+
+We reviewed the discussion about the AVA_VAN updates. There are questions about how the injection attacks will work, and how the one table would interplay when used by both PAD and IAD. It was requested that we review the draft and provide questions to be submitted to ISO for the next call. 
+
+Brian also pointed out that we need to get started on updating the SD. ISO will not release this document until sometime next year, so we will need to work from a draft anyway. The goal is to have the SD at least in public review with the updated table along with the attacks for L1 and L2 all ready by the ICCC, and hopefully L3 for Face in process.
+
+The call ended at 10:29am EDT.
