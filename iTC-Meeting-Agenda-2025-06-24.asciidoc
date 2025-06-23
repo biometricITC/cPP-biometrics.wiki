@@ -1,0 +1,3 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discuss comments for ISO 25456
+* Discussion about PAD-L2 and AP table updates
