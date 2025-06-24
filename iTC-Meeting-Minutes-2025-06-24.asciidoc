@@ -1,0 +1,31 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-06-24
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Ott
+* Naruki Kai
+* Kevin Carta
+* Douglas Kalmus
+* Greg Fiumara
+* James Arnold
+
+== Record of Decisions
+* none
+
+== Action Items
+* Naruki and Brian will work on comments to be submitted to ISO
+* Brian will merge in the current pull requests into the working branch that have been approved
+
+== Minutes
+The call started with a quick review of the task list. There were no updates.
+
+The call focused on discussing the Attack Potential table updates the have been prepared for injection attack detection document. We talked about several possible questions. The questions were discussed with Kevin, and all will be submitted as late suggestions to the ISO WG for consideration in the next working draft.
+
+There was also further discussion about the Substantial and High requirements from the EU and how they will play out for AVA_VAN levels. The general consensus seems that this would be AVA_VAN.2 for Substantial and AVA_VAN.3+ for High. It was recommended that this be added as another comment for the ISO WG to consider as an annex discussing the interplay between the various standards.
+
+The call ended at 10:57am EDT.
