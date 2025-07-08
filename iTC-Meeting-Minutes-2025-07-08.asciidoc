@@ -1,0 +1,29 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-07-08
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Ott
+* Naruki Kai
+* Douglas Kalmus
+
+== Record of Decisions
+* none
+
+== Action Items
+* Brian will update the BIOSD pull request based on comments from the call
+
+== Minutes
+The call started with a quick review of the task list. There were no updates.
+
+The call reviewed the https://github.com/biometricITC/cPP-biometrics/pull/440[proposed changes to the BIOSD] for the AP tables. Several updates were discussed in the comments for the pull request.
+
+Brian proposed to add the lines for the ISO comments to the draft as well, and when the ISO document finally gets published the tables would be updated to match, but in the meantime, we will proceed with this.
+
+The goal will be to review these changes on the next call and then publish the draft for review. The next major topic will be to turn back to the Face PAD-L2 toolboxes based on the updated AP table.
+
+The call ended at 10:47am EDT.
