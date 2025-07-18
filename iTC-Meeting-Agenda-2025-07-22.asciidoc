@@ -1,0 +1,3 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Review of the latest https://github.com/biometricITC/cPP-biometrics/pull/440[BIOSD AP Table changes]
+* Discussion of the L2 Face toolbox
