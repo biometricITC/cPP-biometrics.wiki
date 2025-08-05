@@ -1,0 +1,35 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-08-05
+
+Call started at 10:01am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Greg Ott
+* Huy Nguyen
+* Naruki Kai
+* James Arnold
+* Douglas Kalmus
+
+== Record of Decisions
+* none
+
+== Action Items
+* None
+
+== Minutes
+The call skipped the review of the task list as there were no updates.
+
+The call started with a review of https://github.com/biometricITC/cPP-biometrics/pull/441[Update on Brian's proposal]. There were a few minor edits that were agreed that needed to be made, these were captured as comments on the PR and will be made by Brian. 
+
+Next the call moved on to a discussion about the multi-assurance for the AVA_VAN related to both PAD and the possible use with the ETSI TS 103 732 series as that means the base-PP would be EAL2 and hence AVA_VAN.2. The discussion focused on some background about what we would need to do. The general conclusions are:
+
+* the PP-Modules will be incorporated as Annex A and Annex B inside the PP-Module itself instead as separate documents
+* Future PP-Configurations will be left as asciidoc files as examples because we don't own the base-PP
+* The FIA_PAD_EXT.1 requirement will be used as the key for the Annexes in that the requirement will be edited so that in the base it will just be PAD-L1, and each Annex will raise that higher
+* The updates in the BIOSD are likely to be minimal to handle the higher AVA_VAN for PAD, though some AVA_VAN.2 for the TS 103 732 will need to be considered.
+
+The call ended at 10:56am EDT.
