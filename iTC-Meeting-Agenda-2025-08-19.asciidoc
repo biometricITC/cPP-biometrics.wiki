@@ -1,0 +1,4 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Plan for updating PAD based on current table update
+* Discussion about how to handle multi-assurance
+** CC:2022 Part 1 section 11.3.3 about Multi-assurance PP-Configuration
