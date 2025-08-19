@@ -1,0 +1,29 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-08-19
+
+Call started at 10:04am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Naruki Kai
+* Greg Ott
+
+== Record of Decisions
+* none
+
+== Action Items
+* None
+
+== Minutes
+The call quickly reviewed the task list as there were no updates.
+
+The call then turned to a discussion about the new Attack Potential table and whether the numbers for the elapsed time are really OK as they are quite a bit larger than the ones we have originally. This was discussed and felt that while probably OK, some extra explicit review would be appreciated. Brian said he would ask the SMEs to specifically comment on it other than Kevin, who put the table together originally.
+
+The discussion followed on how to update the current attacks based on the new table as some of the values changed. The most important one for fingerprints is that all the attacks should move from non-cooperative to without notice as they are all using latent prints, and those are without notice. Similarly, it was agreed, at least at the moment, to use the 12 hour elapsed time for attack exploitation for all attacks on all levels. This may be adjusted later but will be the initial starting point. Similarly, for PAD-L1 fingerprint, the time for creating molds and casts will be shortened to one week, split between the two as the attacker decides instead of being split as 2 full weeks for each. This reflects the differences in elapsed times.
+
+After this discussion reviewed the multi-assurance proposal again, and this didn't generate any new comments.
+
+The call ended at 10:58am EDT.
