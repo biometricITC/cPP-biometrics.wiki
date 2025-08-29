@@ -1,0 +1,3 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Attack Potential Annex to ISO discussion
+* Face PAD-L2 discussion
