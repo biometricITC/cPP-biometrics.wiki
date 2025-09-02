@@ -1,0 +1,37 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-09-02
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Naruki Kai
+* Ted Dunstone
+* James Arnold
+* Douglas Kalmus
+* Somya Singh
+* Greg Ott
+
+== Record of Decisions
+* none
+
+== Action Items
+* Start working on PAD-L2 for Face based on comments from call
+
+== Minutes
+The call quickly reviewed the task list as there were no updates, but Brian will make some as there have been a few things that have been accomplished.
+
+The first discussion area was a review of the proposed ISO annex. This was discussed with only a few comments on what would be submitted itself. 
+
+There was a discussion about the comments that had been provided before the call. The main one of these was about Access to the Biometric and how to calculate that. It was largely agreed that fingerprints probably are either some sort of Easy (Without Notice or Opportunistic) or they are Difficult (cooperative) and there isn't much in the way of Moderate that is likely, and in most scenarios for that likely would require multiple people in some sort of social engineering attack to get the scans. Use of available biometrics such as those released in hacks are Easy, but then require targeting a specific person, so may be difficult in other ways, but this is not easily considered. This should be added to the documentation, maybe in the fingerprint overview so it is clear why those are being selected for use in the AP tables.
+
+The next topic was a discussion about exactly what Window of Opportunity (Access to TOE) means in terms of systems where there are limited attempts allowed. It was agreed that this should be added into the description for the PP-Module as a description about how to handle this. The general opinion was that a small number should count as difficult, whereas a high number (or unlimited) would count as Easy, and that some limiting would be Moderate. The question is what the proper number should be to set those limits. It was suggested to review the FIDO requirements and match that. Brian also pointed out that this is going to be product specific and could trip attacks to the next level. In that case it needs to be clear what should be tested and why, even if on a specific device the test may be out of scope due to the AP for the targeted device.
+
+It was also noted that some mechanisms, like face unlocking ones, may not actually have "attempt" counters per se, but may instead have attempt "times" where-in the system will continue to look for a face for a period of time once the process has started. A failure to acquire a successful face within that time period may lead to a lockout time similar to a failed attempt counter, but may be configured differently. This should be added to considerations for the ratings.
+
+Brian said he would try to have proposed updates to the PAD-L2 Face before the next call.
+
+The call ended at 11:01am EDT.
