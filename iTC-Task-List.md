@@ -37,11 +37,11 @@ This is a rough list of the tasks needed to publish the PP-Modules
   - [ ] AVA_VAN Update
     - [X] AVA_VAN L2
       - [X] Specify version
-      - [ ] Draft update
+      - [X] Draft update
       - [ ] Publication
     - [X] AVA_VAN L3
       - [X] Specify version
-      - [ ] Draft update
+      - [X] Draft update
       - [ ] Publication
 - [X] PAD-L1 Fingerprint Update
 - [X] PAD-L1 Face Update
@@ -59,4 +59,5 @@ This is a rough list of the tasks needed to publish the PP-Modules
     - [X] [Technical Guideline for Biometric Authentication](https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TR03166/BSI-TR-03166.html)
   - [ ] ISO
 - [ ] ETSI CMD PP as Base PP
+  - [X] Draft
 - [ ] CMFA
