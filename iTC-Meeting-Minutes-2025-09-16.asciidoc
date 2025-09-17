@@ -1,0 +1,33 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-09-16
+
+Call started at 10:03am EDT
+
+== Attendees
+
+* Brian Wood
+* Naruki Kai
+* James Arnold
+* Douglas Kalmus
+* Greg Ott
+* Huy Nguyen
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call quickly reviewed the task list. There were a few changes that have been updated.
+
+The first topic was a few of the access request from Samsung to see the PAD-L2+ toolboxes. This was approved.
+
+The call then moved to a review of https://github.com/biometricITC/cPP-biometrics/pull/443[AVA_VAN Updates]. The changes including the addition of a new threat to specifically incorporate PAD testing as the existing threat is about zero-effort imposters. The changes were discussed on the call at a high level and will be reviewed by the members before the next call.
+
+The next topic was a discussion on the https://github.com/biometricITC/cPP-biometrics/pull/442[TS 103 732-1 Integration] pull request. This still needs to have the BIOSD updated to complete this pull request. There was a question about how the SEE would be satisfied by the TS 103 732-1 PP. Brian said that this was something that still had to be worked out a little in the update to that document. The real expected change he said would be to incorporate the SEE as one of the options in the FPT_PHP.3, so it was clear how the data was protected. This would come in an update to that document soon so it could be reflected here.
+
+The last topic was an update on some methods that have been proposed to be used for the toolboxes. These will be reviewed as to how to update the fingerprint toolboxes, though the timing and some concerns about how much these may raise the bar above the current PAD-L1 which could preclude passing the existing levels when there are still not too many devices undergoing this testing yet.
+
+The call ended at 11:01am EDT.
