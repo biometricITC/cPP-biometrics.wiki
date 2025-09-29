@@ -1,0 +1,2 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Face PAD-L2 discussion (check attacks 5 & 6)
