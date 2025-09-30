@@ -1,0 +1,31 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-09-30
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Naruki Kai
+* James Arnold
+* Douglas Kalmus
+* Greg Ott
+* Greg Firmara
+* Huy Nguyen
+* Ted Dunstone
+
+== Record of Decisions
+* none
+
+== Action Items
+* Brian will update the L2-Face Toolbox based on the call
+
+== Minutes
+The call quickly reviewed the task list. There were no changes.
+
+The first topic was a discussion around the PAD-L2 Face Toolbox updates Brian had posted. The outcome of the discussion will be used to create a draft for review prior to the ICCC. The discussions will also lead to changes in PAD-L1 where environmental changes will be moved to L1 and some of the separate normal and high differences will just collapse into a single level using parameters to ensure a high level of quality on the PAI while minimizing the overall increase in the number of tests that need to be done.
+
+The next call will likely be adjusted since it coincides with the CCDB and ICCC/CCUF travel (and a major biometric conference). Details of a changed time TBD.
+
+The call ended at 11:01am EDT.
