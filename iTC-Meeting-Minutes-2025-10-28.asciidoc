@@ -1,0 +1,34 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-10-28
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Naruki Kai
+* James Arnold
+* Douglas Kalmus
+* Huy Nguyen
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call quickly reviewed the task list. There were no changes.
+
+As no SMEs were on the call, we didn't talk about the PAD testing. There are still ongoing inquiries to review internally the tests. 
+
+The next topic was a review of https://github.com/biometricITC/cPP-biometrics/pull/443[AVA_VAN Updates]. On review of the last changes made for the justification on why some of the AVA_VAN dependencies are not included, it was agreed to add more text as captured in the last comment for the PR.
+
+The last topic was a discussion on https://github.com/biometricITC/cPP-biometrics/pull/442[TS 103 732 Integration]. This discussed how it would be integrated and how the TS 103 732 is used as the basis for MDSCert, but the spec is from ETSI and can be used as a standard for claiming compliance to EU regulations.
+
+At the end, the emphasis was to review the AVA_VAN as the higher priority because that is needed to support the higher PAD levels, and then the TS 103 732 changes.
+
+It was proposed to try to complete the PAD updates through PAD-L2 for face and fingerprint by spring 2026.
+
+The call ended at 10:42am EDT.
