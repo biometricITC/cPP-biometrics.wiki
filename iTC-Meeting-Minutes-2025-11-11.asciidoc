@@ -1,0 +1,28 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-11-11
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* Naruki Kai
+* Douglas Kalmus
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call quickly reviewed the task list. There were no changes.
+
+The first topic wsa a review of the last commit to https://github.com/biometricITC/cPP-biometrics/pull/443[AVA_VAN Updates] that is meant to better justify not needing the additional design documentation for the higher AVA_VAN claims. This still needs to be reviewed by the larger group.
+
+Next Naruki presented some of the ISO work they are looking at the scope the updated attack potential table. This wasn't the table yet, but a straw man proposal to use in looking at the values and how they would work. This has been published to ISO and we will be waiting for further feedback on our table.
+
+There was a short discussion about the timing of our publications. NIAP is probably going to release PP_MDF_V4.0 in Q1, though the timing is not yet clear. The discussion was whether to release a "simple" v2.0 that just integrates to the new PP or to push forward with the v2.1 that includes the FIA_PAD_EXT.1 SFR and the updated PAD levels. Brian said this will really come down to timing, and either path could be done. He would prefer a single 2.1 update, but until the timing from NIAP is clear, it isn't easy to say.
+
+The call ended at 10:25am EST.
