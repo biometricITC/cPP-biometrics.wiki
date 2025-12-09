@@ -1,0 +1,34 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2025-12-09
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* Greg Ott
+* Naruki Kai
+* Douglas Kalmus
+* Jim Arnold
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call quickly reviewed the task list. There were no changes.
+
+The first topic was the https://github.com/biometricITC/Fingerprint-Toolbox/issues/98[Fingerprint toolbox question] on conductive tests for capacitive sensors using non-conductive materials. The agreement was that there is a way to do this, but the current toolbox doesn't support it. It will be included in the next update, but will require some research about how to do it. It seems that it would have to be an additive as opposed to painted on, only because the materials in question are not rigid on their own and likely to lose quality from painting.
+
+The next topic was the https://github.com/biometricITC/Face-Toolbox/issues/27[Camera requirements unclear] question. Greg O. pointed out that the SNR 18% was the spec we are looking for. Brian edited the current in process pull request for the L1 Face update to incorporate the clarification specified here.
+
+The call then turned to the https://github.com/biometricITC/Face-Toolbox/pull/29[L1 Face update] that will match the upcoming L2 toolbox. The comments and the changes were discussed. A few updates were determined and are in the comments in the pull request.
+
+The last topic was a review of the L2 Face toolbox. There was not much time for this. One note was that standard artefacts will probably be moved into the L1 set of inventory, to be used at the discretion of the lab to increase potential faces in use. It was agreed though that if the only failures are based on artefacts that the evaluation should not be able to be considered a failure.
+
+The next call is January 20, 2026.
+
+The call ended at 11:07am EST.
