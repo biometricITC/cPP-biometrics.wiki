@@ -1,0 +1,3 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* https://github.com/biometricITC/Face-Toolbox/pull/29[Face toolbox update]
+* Face PAD-L2 discussion
