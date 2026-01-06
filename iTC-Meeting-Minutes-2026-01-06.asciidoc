@@ -1,0 +1,34 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-01-06
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* Jim Arnold
+* Huy Nguyen
+* Naruki Kai
+* Douglas Kalmus
+
+* Greg Ott
+
+== Record of Decisions
+* none
+
+== Action Items
+* Brian will publish the current draft of the PP-Module for public review
+
+== Minutes
+The call quickly reviewed the task list. There were no changes.
+
+The first item for review was https://github.com/biometricITC/Face-Toolbox/pull/29[Face toolbox update]. This update was merged into the working branch as accepted. As with all the toolboxes, it still needs to have he AP tables updated based on the current values and requirements specified.
+
+The next item reviewed was the PAD-L2 Face discussion. The current pull request for the attacks was merged at this time for easier work as it now populates the main branch with mostly up to date content. The AP tables still need updating.
+
+The call then turned to some next steps. A key one is reviewing the AP table and whether there are any newer changes coming from ISO at this point or not, followed by updating all the toolboxes. It was agreed this would be the next path.
+
+In support of this and in preparation of the PP_MDF_V4.0 release at some point in the next several months, the AVA_VAN PP-Module pull request was merged into the working branch so it could be reviewed. Brian will generate a version for public review. The plan is to do 2 shorter 30-day review periods in preparation of the publication of 2.1.
+
+The call ended at 10:31am EST.
