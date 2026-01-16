@@ -1,0 +1,4 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Review of AP Table
+* Face PAD-L2 discussion
+** Consideration of targeted number of identities for L2 (10 at L1, 4 at L3 planned, maybe 6/7 for L2?)
