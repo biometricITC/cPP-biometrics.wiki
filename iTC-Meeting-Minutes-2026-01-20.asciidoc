@@ -1,0 +1,37 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-01-20
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* Jim Arnold
+* Greg Ott
+* Naruki Kai
+* Huy Nguyen
+* Douglas Kalmus
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call quickly reviewed the task list. There were no changes.
+
+The primary topic was a review of the AP Table. After a rundown review of the changes from the original table, discussions turned to the ISO and CEN proposed updates. The CEN updates may be released soon while the ISO ones are further off. The final agreement unclear. There weren't any proposed changes to the current table, though access to the CEN table may be available to the group relatively soon, and possible changes could be made based on that document. This will be discussed once it is seen.
+
+Brian pointed out again that as these documents in the ISO and CEN change, we will make updates and adopt what will hopefully be a unified version, so any specific decision at this point is more a direction for us to release with due to our own timing.
+
+One question raised was how BSI has 3 levels similar to eIDAS, but they are one step lower. The high for BSI is substantial for LoA. This is at least in part a market reality, since at least for mobile devices products don't meet the higher eIDAS levels, and are borderline on the Basic level. Brian stated that the current iTC tables are more aligned with BSI than eIDAS, but that also it may be that no mobile device can obtain High on its own. It isn't clear if High is needed to use the ID, but it is certain necessary for enrolling it, and so this may impact how things are deployed over time.
+
+Brian stated that he will ask for volunteers to go through all the toolboxes to update them once we have the table agreed to, even if it means future changes given the timeline we have for trying to release this version.
+
+The next topic was a discussion about additional mask types for face testing. It was agreed that this would be set as something the lab could use, but not be required to use. This will be updated in the attacks.
+
+The last topic was a discussion about having L2 testing to have 6 or 7 subjects, a mid-step between the 10 at L1 and the 4 at L3. Brian will work on updating this in the toolbox overview (or anywhere else this appears to be relevant to specify).
+
+The call ended at 10:54am EST.
