@@ -1,0 +1,4 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* https://github.com/biometricITC/cPP-biometrics/pull/446[Errata Update]
+* https://github.com/biometricITC/cPP-biometrics/pull/444[PP-Config update]
+* Ongoing AP Table discussion
