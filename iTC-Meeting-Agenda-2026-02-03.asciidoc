@@ -2,3 +2,4 @@
 * https://github.com/biometricITC/cPP-biometrics/pull/446[Errata Update]
 * https://github.com/biometricITC/cPP-biometrics/pull/444[PP-Config update]
 * Ongoing AP Table discussion
+* Plan for updating L1-Face to match L2-Face
