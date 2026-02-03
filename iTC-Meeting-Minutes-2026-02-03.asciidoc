@@ -1,0 +1,38 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-02-03
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Jim Arnold
+* Greg Ott
+* Naruki Kai
+* Huy Nguyen
+* Douglas Kalmus
+
+== Record of Decisions
+* none
+
+== Action Items
+* Everyone will review the https://github.com/biometricITC/cPP-biometrics/blob/working/Supporting%20Documents/BS_SD.adoc#attackpotentialcalc[AP Table - working branch] before the next call and submit issues related to its values
+
+== Minutes
+The call quickly reviewed the task list. There were no changes.
+
+The first topic was a review of the CC:2022 https://github.com/biometricITC/cPP-biometrics/pull/446[Errata Update] which had been published in October. The change was accepted for merging.
+
+The next topic was a review of the https://github.com/biometricITC/cPP-biometrics/pull/444[PP-Config updates]. These aren't critical and will need to wait until the PP-Module (and the PP_MDF) are published, but are for future guidance to anyone trying to integrate the higher level modules into their configuration. Brian mentioned that he used the PP0123b PP-Configuration as a template for the Multi-Assurance document.
+
+The call then moved on to a quick review of the https://github.com/biometricITC/Face-Toolbox/pull/26[Face Toolbox Readme update] which fixed broken links in the README. This was merged to fix the links.
+
+The next topic was a review of the AP Table. The implications of the changes were discussed and how they would impact the various toolboxes. 
+
+Brian pointed out, using fingerprint and face at L1 how the changes may impact what is currently set in the documents, and how the current times, applied to the newer table, could send the existing attacks over the allowed values, given that the attacks are still felt to be Basic. An example is that currently 2 weeks are allowed for the identification phase for a biometric attack, which is 2 points, but under the new table, this would be 3 points for 1 week, or 6 points for 3 weeks, and the higher number would push the attack outside of basic. This will require some refactoring of the values and the expected amount of time needed to accomplish these attacks.
+
+The plan is to use the next 2 weeks for everyone to review the AP Table, and then take the next 2 weeks to make changes to the toolbox attacks leading to a lot of questions to resolve, but to handle them as one in March.
+
+The call ended at 10:52am EST.
