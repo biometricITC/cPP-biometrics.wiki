@@ -1,0 +1,3 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Ongoing AP Table discussion (check PAD-L2 repository)
+* Plan for updating all the toolbox AP tables
