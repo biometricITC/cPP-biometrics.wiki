@@ -1,0 +1,39 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-03-03
+
+Call started at 10:01am EST
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Greg Ott
+* Huy Nguyen
+* Naruki Kai
+* Douglas Kalmus
+* Jim Arnold
+
+== Record of Decisions
+* none
+
+== Action Items
+* Brian will send an email to Kevin about the AP table discussion with a request to talk to Huy next week in Brussels directly about it.
+* Brian will create an ISO update to be presented by Naruki next week
+
+== Minutes
+The call quickly reviewed the task list. There were no changes.
+
+There was a brief discussion about the ISO WG update on the iTC status. Brian will create a summary of the planned roadmap.
+
+Brian pointed out that this week NIAP has opened up the PP_MDF draft for comments and so they will try to be done in the next month or so. This provides a time
+
+The discussion moved to the AP table discussion based on https://github.com/biometricITC/cPP-biometrics/pull/449. 
+
+This focused on the differences between the existing AP table in the SD and the one used for the smart cards. There are major differences in terms of how the different levels are scoped (they start with 15 points instead of 9 for the lowest level and then tightly pack 4-5 points each for the higher levels instead of 10). The implications though mean that we can't easily take anything from that table without reconsidering how the whole thing fits together. We will reach out to Kevin to see what his opinion is before moving forward. The big concern here is in ensuring that we don't go off in a different direction than the planned ISO changes which are being driven by the injection attack document.
+
+There was some discussion on the toolbox updates, mostly around considering the attacks on the eye. Deeper discussion was tabled due to the potential for more wide ranging AP table changes.
+
+This could mean that when the PP_MDF_V4.0 is published, it still points to v2.0 instead of v2.1.
+
+The call ended at 10:55am EST.
