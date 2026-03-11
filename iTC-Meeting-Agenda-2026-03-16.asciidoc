@@ -1,4 +1,5 @@
 * https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
 * Review of the https://github.com/biometricITC/cPP-biometrics/pull/451[Direct Rationale] pull request
+* Discuss the inclusion of https://github.com/biometricITC/Fingerprint-Toolbox/issues/98[Non-Newtonian fluid casts with nanotips]
 * Continuing review of AP tables in toolboxes
 * Any comments received by call from publication to Mobility TC
