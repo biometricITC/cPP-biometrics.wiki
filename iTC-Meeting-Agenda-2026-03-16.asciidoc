@@ -1,0 +1,4 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Review of the https://github.com/biometricITC/cPP-biometrics/pull/451[Direct Rationale] pull request
+* Continuing review of AP tables in toolboxes
+* Any comments received by call from publication to Mobility TC
