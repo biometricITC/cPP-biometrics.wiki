@@ -1,0 +1,36 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-03-17
+
+Call started at 10:01am EST
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Greg Ott
+* Jim Arnold
+* Douglas Kalmus
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call quickly reviewed the task list. There were no changes, but v2.1 should close several open tasks.
+
+The first topic was a review of the https://github.com/biometricITC/cPP-biometrics/issues/450[Direct Rationale] update and it's pull request. The main point here is that we need to do the change to support PP_MDF, but we also need to be aware of the TS 103 732 requirements. Brian proposes adding the security objectives and associated mappings back into the TS 103 732 mapping section of the document so they could be reviewed when the PP-Module Base is not Direct Rationale. 
+
+The next topic was a review of the https://github.com/biometricITC/Fingerprint-Toolbox/issues/98[Conductive Silly Putty] proposed add. The conclusion on the call was to remove the conductive tests from the verification list instead of adding another painting test, especially one on a surface that only gets one use anyway. The thinking was that the conductive paint tests on glue and silicone are sufficient at this time.
+
+Next was a review of the question about https://github.com/biometricITC/cPP-biometrics/issues/452[Easy vs Enhanced Easy]. It was agreed that the proposed text from Naruki was good and should be included in the v2.1 update.
+
+Next was a discussion about the L2 Face tests. Brian proposed changes in the pull request, these were discussed and largely agreed with on the call, though the exact details of implementing them were left to Naruki to work out. In general, these tests were all expected to get to 10 through expertise and exploitation time, and possibly with the addition of points for the access to the biometric (to enhanced easy).
+
+The vein toolbox had a quick review. Greg O. pointed out that the camera should be updated to match the Face Toolbox specs and remove dSLR. He also had some questions about the descriptions, and since the toolbox hasn't been updated in so long, it's possible some things should be changed there.
+
+Brian asked everyone to continue reviewing the tables and he updates so we could try to be done close to the MDF timeframe with is now being worked on by NIAP.
+
+The call ended at 11:01am EST.
