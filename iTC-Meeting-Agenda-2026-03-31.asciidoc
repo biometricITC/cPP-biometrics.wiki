@@ -1,0 +1,4 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Review of the https://github.com/biometricITC/cPP-biometrics/pull/451[Direct Rationale] pull request
+* Review of the https://github.com/biometricITC/cPP-biometrics/pull/444[PP-Configs] pull request
+* Review of AP toolboxes, with the goal of approving changes on as many as possible (especially face and fingerprint)
