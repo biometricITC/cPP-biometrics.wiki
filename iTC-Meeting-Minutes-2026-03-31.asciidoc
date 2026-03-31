@@ -1,0 +1,42 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-03-31
+
+Call started at 10:01am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Jim Arnold
+* Douglas Kalmus
+* Naruki Kai
+
+== Record of Decisions
+* none
+
+== Action Items
+* Naruki will look at the face toolboxes and update the references
+
+== Minutes
+The call quickly reviewed the task list. There were no changes, but v2.1 should close several open tasks.
+
+The first topic was a review of the https://github.com/biometricITC/cPP-biometrics/issues/450[Direct Rationale] update and it's https://github.com/biometricITC/cPP-biometrics/pull/451[pull request]. There were some minor changes Naruki suggested for references to the CC documents that were merged in and a change to the definition for https://github.com/biometricITC/cPP-biometrics/pull/465[Opportunistic Easy]. Now that these have been merged, the PP-Module is considered ready for publication and Brian will work with NIAP on coordinating the publication of the PP_MDF so the versions and dates for the two documents can be properly noted for use.
+
+The next topic was a review of https://github.com/biometricITC/cPP-biometrics/pull/444[PP-Config examples]. Changes from Naruki about the CC document references were also merged here then this pull request was also merged.
+
+The call then moved on to review the PAD toolboxes.
+
+The first toolbox was the L1-Face. The updates here looked good though there were some minor typos found that Brian will update after the call, then the pull request will be merged into the Working branch.
+
+The next toolbox was the L2-Face. These updates also looked good though there was a request to add a definition to the overview to better explain one point. When this is incorporated the initial publication of the L2-Face toolbox should be ready.
+
+Vein was next. This was also accepted with some minor typos. Brian will fix these after the call and then merge the update so Vein will be ready for publication.
+
+The L1 and L2 Fingerprint toolboxes were both merged without further comment as both had been previously approved.
+
+The Eye toolbox is being updated to match with the rest of them and merge in the changes from Douglas. This should be done by tomorrow for full review.
+
+Brian will reach out to NIAP to coordinate on the publication of the v2.1 PP-Module and toolboxes with the PP_MDF_V4.0.
+
+The call ended at 10:53am EDT.
