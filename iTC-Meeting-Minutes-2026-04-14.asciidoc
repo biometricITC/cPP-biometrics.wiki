@@ -1,0 +1,40 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-04-14
+
+Call started at 10:01am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Huy Nguyen
+* Naruki Kai
+* Jim Arnold
+* Greg Ott
+* Douglas Kalmus
+
+== Record of Decisions
+* none
+
+== Action Items
+* Naruki will look at the face toolboxes and update the references
+
+== Minutes
+The call quickly reviewed the task list. There were no changes, but v2.1 should close several open tasks. Once these are closed, we will turn to L3 Face, and when available, the TS 103 732 update.
+
+The first topic was a quick review of the https://github.com/biometricITC/cPP-biometrics/pull/466[Dates PR], which had been merged before the call.
+
+Next we reviewed the toolboxes. 
+
+The vein toolbox PR for the date fix was approved and merged. The toolbox is now ready for publication as v4
+
+The eye toolbox review caught a few errors, Brian will fix them for review. The eye toolbox is close to ready as v4
+
+The fingerprint toolboxes are both ready for publication, Brian will create the pull request for L1, which will become v7, and prepare the package for L2 v2, and then create a new branch for future work.
+
+The L1 face toolbox is ready for publication, Brian will create the pull request which will become v6. The L2 toolbox still has some updates that will be done by the next call.
+
+The last discussion was on agreement to move to Face L3 after publication of the v2.1 in time with NIAP on the PP_MDF_V4.0. The TS 103 732 updates will go into a v2.2, and Brian will work with NIAP on whether they will accept that one or not since it will only include changes for the TS 103 732 integration. 
+
+The call ended at 10:30am EDT.
