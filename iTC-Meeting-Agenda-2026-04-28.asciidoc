@@ -1,0 +1,5 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Review of AP toolboxes, with the goal of approving any final changes and approve pull requests for final publication of the toolbox updates
+  * Face (PR approval)
+  * L2 Face (PR approval if any last changes)
+  * Eye (PR approval followed by approval for PR into main after the call)
