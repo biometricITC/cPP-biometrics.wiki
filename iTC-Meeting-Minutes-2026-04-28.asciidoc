@@ -1,0 +1,36 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-04-28
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Huy Nguyen
+* Naruki Kai
+* Douglas Kalmus
+
+== Record of Decisions
+* none
+
+== Action Items
+* Brian will work on creating release packages for all the toolboxes
+
+== Minutes
+The call quickly reviewed the task list. There were a few changes marking PAD-L2 stuff as completed, and that once v2.1 was published, all the PAD-L2 stuff would be marked as done.
+
+Brian then noted that we should mark the existing toolboxes as for v1.1 and the new ones as for v2.1 given the AP table changes included in them making them incompatible. The reason for this is that the PP_MDF_V3.3 will still be allowed for maybe 6 more months, and so this is different than our normal expectation of "use the latest" toolbox as they would be in conflict if we do so.
+
+Next we reviewed the toolboxes. 
+
+The first was the Eye toolbox. The pull request was approved on the call and merged.
+
+The Face toolbox was then reviewed, with changes suggested by Naruki reviewed and merged. A merge into Main was also merged.
+
+The Face PAD-L2 was also reviewed and merged as well.
+
+The toolboxes are now all approved and published to the Main repos. Brian will generate Release packages for them before the next call.
+
+The call ended at 10:32am EDT.
