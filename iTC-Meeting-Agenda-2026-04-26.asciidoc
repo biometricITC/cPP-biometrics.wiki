@@ -1,0 +1,3 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discussion on next steps regarding TS 103 732-1
+* Minor update on MDF (seems to be progressing with more issues being closed)
