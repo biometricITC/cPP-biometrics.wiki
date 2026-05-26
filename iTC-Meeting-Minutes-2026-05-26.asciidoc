@@ -1,0 +1,34 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-05-26
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Huy Nguyen
+* Naruki Kai
+* Douglas Kalmus
+* James Arnold
+* Greg Ott
+
+== Record of Decisions
+* none
+
+== Action Items
+* Naruki will send out call information for the ISO task force
+* Brian will create a pull request to finish the PP_MDF_V4.0 integration (not dates)
+
+== Minutes
+The call quickly reviewed the task list. There were a few changes marking PAD-L2 stuff as completed, and that once v2.1 was published, all the PAD-L2 stuff would be marked as done. The next tasks will be focused on starting the PAD-L3 toolbox work.
+
+The next topic was then a discussion about the NIAP PP_MDF_V4.0 update. Brian explained he is trying to coordinate the release with NIAP so dates can match between the two documents. They are targeting June for publication and seem to be closing in on it. Brian noted that a few minor changes in the PP_MDF integration section need to be made and that he will create a pull request for them and get it submitted ASAP.
+
+The next topic then was a discussion about the ISO task force call scheduled for the same time as this meeting in 2 weeks. The iTC call was canceled for that meeting. Naruki will share the call information so the iTC can join. There was some discussion about the BSI approach, which seems to include setting up their own scheme under their review, and this doesn't seem to be generating much interest from vendors at this point.
+
+Lastly Brian said that ETSI should have the TS 103 732 series published in June (hopefully), and so Brian will work on updating the pull request for this given most of the integration points seem to be stable at this point.
+
+The call ended with a request to reach out to any of the biometric SMEs to see if they can join us in July to kick off the PAD-L3. Brian wondered if we could get Bixel to join if we adjust some of the call times, and will work on this possibility.
+
+The call ended at 10:29am EDT.
