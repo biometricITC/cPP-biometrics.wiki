@@ -60,4 +60,5 @@ This is a rough list of the tasks needed to publish the PP-Modules
   - [ ] ISO
 - [ ] ETSI CMD PP as Base PP
   - [X] Draft
+  - [ ] PP-Configuration Draft
 - [ ] CMFA
