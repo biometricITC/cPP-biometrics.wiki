@@ -1,0 +1,6 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Review of https://github.com/biometricITC/cPP-biometrics/pull/442[TS 103 732-1 Integration]
+** TS 103 732-1 is in publication review, dates are set at this point
+** General agreement on accepting this as allowed with. Final approval later this summer
+* No word yet on NIAP publication, but have heard likely late August now
+* Discuss PAD-L3 planning
