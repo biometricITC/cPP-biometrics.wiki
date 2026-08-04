@@ -1,0 +1,34 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-08-04
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Fiumara
+* Huy Nguyen
+* Naruki Kai
+* James Arnold
+
+== Record of Decisions
+* none
+
+== Action Items
+* Brian will make updates to the TS 103 732 pull request based on the call
+
+== Minutes
+The call quickly reviewed the task list. Brian added a new task under the ETSI TS 103 732 work, but otherwise is waiting until NIAP finally publishes PP_MDF_V4.0 to complete the publication of the PAD-L2 and AVA_VAN updates.
+
+Brian said that the latest from NIAP appears to be targeting August to publish the update.
+
+The call then started with the https://github.com/biometricITC/cPP-biometrics/issues/467[IT REQUEST from NIAP]. This was summarized and then the associated https://github.com/biometricITC/cPP-biometrics/pull/468[PR #468] was reviewed to resolve the raised issues. It was agreed that the initial app note self reference was incorrect. The changes were discussed and accepted. Brian noted that he left the app note to only the base CC SFR instead of the specific iterations in the PP_MDF because when TS 103 732 is used as the base, that the references are slightly different. He didn't want to have the app note need distinguishing changes in the SFR, so these are handled in more details in the compatibility section. He also added FIA_UAU.6/LOCKED as a reference for the use of the biometric since this is even stated in the app note for that SFR. These changes were also ported into https://github.com/biometricITC/cPP-biometrics/pull/442[TS 103 732-1 integration].
+
+The call then moved to a review of the https://github.com/biometricITC/cPP-biometrics/pull/442[TS 103 732-1 integration]. The discussion here ended up focusing on the Security Objectives. The changes from 2.0 to 2.1 were used as the basis, but in the end, it seems that the O.ENROL and O.PROTECTION objectives should still be included. This was https://github.com/biometricITC/cPP-biometrics/pull/442#issuecomment-5180706913[noted] and Brian will make the update.
+
+The TS 103 732-1 release will still remain as a v2.2 publication so NIAP can have a clean v2.1 for use now, and we can then discuss v2.2 later with them over time. This will be somewhat annoying as it means there will be 2 active versions until NIAP accepts the update as v2.1 can't be sunset on the normal schedule in this case since they are likely to come out within weeks of each other.
+
+The last point of discussion was on PAD-L3. We will attempt to reach out to the SMEs again to try to get involvement. In the meantime, Brian's proposal is to start working on the framework of what PAD-L3 would look like, not the specific attacks to be added, but how the testing should be defined, the high level expectations, time to complete, etc. 
+
+The call ended at 10:53am EDT.
