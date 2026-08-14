@@ -1,0 +1,4 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+** TS 103 732-1 is in publication review
+* Discuss PAD-L3 planning
+** Possible rotating call times to try to accommodate AU lab participation
