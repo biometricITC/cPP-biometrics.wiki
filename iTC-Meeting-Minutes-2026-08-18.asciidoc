@@ -1,0 +1,33 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-08-18
+
+Call started at 10:02am EDT
+
+== Attendees
+
+* Brian Wood
+* Greg Ott
+* Douglas Kalmus
+* Naruki Kai
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call quickly reviewed the task list. There weren't any updates
+
+NIAP hasn't communicated any new information about MDF publication, so still hoping August, but this seems to be a stretch at the moment given current resourcing. The ETSI documents are similarly working their way through the publication system.
+
+The call then turned to the discussion of PAD-L3. Brian stated he had reached out to Ted Dunstone but hadn't heard back yet. He did offer to adjust call times to rotate so they could participate during normal hours for them. 
+
+Brian laid out a plan for working on the PAD-L3 by starting at the Toolbox Overview. The point would be to expound a little more publicly on the logic and theory behind the AVA_VAN.2 and AVA_VAN.3 testing methodologies. This would take the two paragraphs currently talking about AVA_VAN.2 and higher and provide more high level context of the thinking behind smaller numbers of actual samples, but deeper testing. 
+
+The next phase would be to populate the two L3 toolboxes and update the overviews there based on the toolbox overview update.
+
+The goal for completing the major work on the 3 overview documents would be around the end of 2026. This was generally agreed to.
+
+The call ended at 10:23am EDT.
