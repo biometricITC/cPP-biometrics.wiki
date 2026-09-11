@@ -1,0 +1,3 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Discuss PAD-L3 planning
+** Open pull requests across Toolboxes
