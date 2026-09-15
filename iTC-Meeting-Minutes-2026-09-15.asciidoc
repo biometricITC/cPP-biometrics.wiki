@@ -1,0 +1,39 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-09-15
+
+Call started at 10:01am EDT
+
+== Attendees
+
+* Brian Wood
+* James Arnold
+* Greg Fiumara
+* Douglas Kalmus
+* Naruki Kai
+* Quang Huy Nguyen
+
+== Record of Decisions
+* none
+
+== Action Items
+* Brian - Reconcile Subject Counts: Investigate and document the discrepancy regarding the number of subjects required for each PAD level to ensure alignment with existing standards.
+
+== Minutes
+The call quickly reviewed the task list. There weren't any updates
+
+NIAP hasn't communicated any new information about MDF publication, but after a different meeting, Brian said there was a low chance of it coming out in September, but it looks likely to be October.
+
+The call then moved to look at the https://github.com/biometricITC/cPP-toolboxes/pull/74[Initial update] pull request for the Toolbox.
+
+* Brian proposed an updated PAD L3 toolbox overview to clarify evaluation logic.
+* Replaced 'wiggle room' with 'greater latitude' and removed 'strictly' from scope descriptions to ensure consistency.
+* Proposed structure frames PAD levels as cumulative supersets where depth and rigor increase with threat level.
+* Transitioned terminology for level 3 testing from 'exploratory' to 'high evaluator scrutiny'.
+* Confirmed focus on moving from broad sampling at level 1 to bespoke attack optimization at level 3.
+
+Douglas noted that there is a discrepancy between the proposed 10/7/4 subject structure and existing standards specifying 3 subjects in section 8.2. Brian will investigate this to be commented on for the next call.
+
+The next call is scheduled for October 13, after the ICCC 2026. This may be moved to accommodate the schedule of a new member, which will be determined before then.
+
+The call ended at 10:50am EDT.
