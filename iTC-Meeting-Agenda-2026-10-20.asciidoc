@@ -1,0 +1,9 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Open pull requests (in general)
+* https://github.com/biometricITC/cPP-toolboxes/pull/74#pullrequestreview-5545021734[Toolbox question about AVA_VAN.3]
+* Toolbox update discussion
+** History on the number of samples
+*** The list of 3 was in the original Toolbox Overview, and has not been changed since (GitHub Blame shows this was part of the initial draft and has no changes to that section since that initial upload)
+*** At some point, expectations for number of samples became higher (10), likely related to reviews of FIDO testing requirements
+*** Changes didn't end up filtering into the Toolbox Overview
+*** Discussions with Kevin Carte had led to the 10/7/4 sample focus 
