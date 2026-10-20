@@ -1,0 +1,32 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-10-20
+
+Call started at 10:04am EDT
+
+== Attendees
+
+* Brian Wood
+* James Arnold
+* Douglas Kalmus
+* Quang Huy Nguyen
+* Naruki Kai
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call quickly reviewed the task list. There weren't any updates
+
+NIAP hasn't communicated any new information about MDF publication.
+
+The call then took a quick look at https://github.com/biometricITC/cPP-biometrics/pull/469[typo] update as Brian found a typo. He requested someone approve the pull request for merging.
+
+The next topic was about https://github.com/biometricITC/cPP-toolboxes/pull/74#pullrequestreview-5545021734[Toolbox question about AVA_VAN.3]. Brian Wood addressed a question raised by Naruki Kai regarding PAD Level 3 and whether all standard dependencies are necessary, which prompted the discovery of the functional typo. Brian Wood explained that their initial justification assumed zero or limited knowledge attacks focused on presentation bypass rather than underlying system design, meaning certain design documentation and source code requirements were excluded. Quang Huy Nguyen noted that while aligning with AVA_VAN 3 introduces component dependencies like domain separation and secure storage, defining an ADV security architecture requires a template for vendors to describe it. Brian Wood proposed a compromise where PAD AVA_VAN dependencies would be set one level behind standard dependencies, meaning AVA_VAN 3 PAD testing would require AVA_VAN 2 equivalents (such as ADV_ARC.1, ADV_FSP.2, and ADV_TDS.1) rather than a complete waiver of documentation. Naruki Kai stated that they discussed this with BSI and agreed that vendors and evaluators should make case-by-case agreements on minimum required information. Naruki Kai offered to draft a proposal by the next meeting to present to BSI for continued discussion, to which Brian Wood agreed. Quang Huy Nguyen agreed that security architecture and DPD make sense, but functional specifications and TDS are not relevant to PAD.
+
+The last topic was a discussion about the number of subjects that should be required. Brian Wood reviewed the issue of the toolbox overview and the required number of test subjects, noting via GitHub blame that the requirement of three subjects was established six years ago and never updated. Brian Wood explained that discussions over time have floated different sample sizes, such as 10 subjects from FIDO testing or four subjects for high-level Level 3 testing, creating a large discrepancy. Jim Arnold suggested specifying sample sizes on a per-toolbox or modality basis, noting that fingerprints involve more species and attacks while faces involve fewer. Brian Wood agreed and proposed setting a minimum baseline of four test subjects in the general overview while explicitly defining modality-specific subject counts within individual toolboxes. Naruki Kai noted that BSI is also creating toolbox guidance and wants to discuss the sample size approach with BSI first before making a final decision. Brian Wood concluded that work will continue in parallel, and if NIAP publishes the MDF soon, they will proceed with current documentation and issue updates independently as needed.
+
+The call ended at 10:43am EDT.
