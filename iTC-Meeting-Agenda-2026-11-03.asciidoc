@@ -1,0 +1,4 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Open pull requests (in general)
+* https://github.com/biometricITC/cPP-toolboxes/pull/74#pullrequestreview-5545021734[Toolbox question about AVA_VAN.3]
+* ISO Update discussion
