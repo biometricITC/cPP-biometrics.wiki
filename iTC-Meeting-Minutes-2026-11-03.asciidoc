@@ -1,0 +1,52 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-11-03
+
+Call started at 10:03am EST
+
+== Attendees
+
+* Brian Wood
+* Jennifer Stathakis
+* Quang Huy Nguyen
+* Naruki Kai
+* Douglas Kalmus
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call quickly reviewed the task list. There weren't any updates
+
+NIAP has set November 22 as the publication date for the MDF, so a pull request has been created with that date to prepare for release.
+
+The call then took a quick look at https://github.com/biometricITC/cPP-biometrics/pull/469[typo] update as Brian found a typo. He requested someone approve the pull request for merging. He will work on setting the Working branch pull request up for the main approval so the update will be ready to publish.
+
+Next was a discussion about the PAD-L3:
+
+Naruki Kai Proposal for PAD Level 3 Vendor Evidence: Naruki Kai presented an initial proposal regarding what vendors should provide as explanation and evidence for Presentation Attack Detection level 3, prompting discussion on whether this constituted vendor-provided evidence or ITC-specified testing descriptions.
+
+AVA-VAN 3 Security Assurance Requirements Justification: Brian Wood reviewed the current security assurance requirements annex, noting that AVA-VAN 3 focuses only on specific requirements under the assumption of zero or limited knowledge black-box attacks, bypassing the need for detailed architecture and functional specifications.
+
+Vendor Test Information and Signal Quality Details: Brian Wood and Quang Huy Nguyen discussed what test information vendors should provide, suggesting that process details should encompass signal quality and source controls, while debating the inclusion of source code or full test results.
+
+Standardizing Test Information via ISO and BSI Documents: Naruki Kai and Brian Wood considered whether to define minimum information items in an ISO document or through a BSI document, with Brian Wood noting that ISO is better while BSI is faster.
+
+Evaluation Cost and Time Trade-offs: Quang Huy Nguyen and Brian Wood debated whether providing detailed internal test information helps evaluators focus their analysis, with Brian Wood explaining that sharing more details reduces evaluation time and cost, whereas withholding details results in longer, costlier black-box testing.
+
+Biometric Testing Fuzziness and Limitations: Brian Wood highlighted that biometric Presentation Attack Detection testing deals with messy biological data and fuzziness, making it difficult to mandate rigid detail requirements or guarantee identical outcomes across different evaluations.
+
+The call then finished on a discussion about the sample size. The proposed 10/7/4 against the current 3:
+
+Reviewing Subject Sample Sizes for PAD Level 3 Testing: Brian Wood raised the unresolved question regarding the number of subjects required for Presentation Attack Detection level 3 testing, noting a discrepancy between past assumptions of four subjects versus other discussions mentioning ten subjects.
+
+Historical Rationale for Sample Size Scaling: Jennifer Stathakis and Brian Wood discussed the historical scaling of sample sizes across evaluation levels (10, 7, and 4), where Stefan's experience suggested four was a good minimum to balance evaluation time and allow deeper focus on advanced testing.
+
+Minimum Subject Counts and Testing Flexibility: Jennifer Stathakis and Douglas Kalmus agreed that subject numbers should be treated as minimums, leading Brian Wood to propose tweaking the language to require at least four subjects while providing lab flexibility to add subjects during intermediate or maximum depth testing based on specific indicators.
+
+Proposal for Text Tweak and Toolbox Publication Timeline: Brian Wood addresses an ongoing issue with a specific section of the text concerning test subjects, proposing to modify the language so that tests require at least four subjects while clarifying that additional subjects can be added at higher levels based on testing. Brian Wood takes on the task of proposing this text tweak before the next call scheduled in two weeks. Furthermore, Brian Wood recommends that if agreement is reached on the text, they should publish an updated toolbox by November 22nd to properly reflect the higher advanced vehicle analysis (AVA) van. Quang Huy Nguyen indicates agreement with the plan, while Naruki Kai attempts to ask a question before Brian Wood concludes the meeting due to running over time, thanking everyone—especially Naruki Kai for staying up late—and adjourning the call.
+
+The call ended at 11:02am EST.
