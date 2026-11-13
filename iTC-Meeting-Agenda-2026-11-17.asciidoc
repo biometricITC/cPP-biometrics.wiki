@@ -1,0 +1,5 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* Open pull requests
+** https://github.com/biometricITC/cPP-toolboxes/pull/74#pullrequestreview-5545021734[Toolbox question about AVA_VAN.3]
+** https://github.com/biometricITC/cPP-biometrics/pull/471[New toolbox dates]
+** Can we agree on these Toolbox updates such that they can be published at the same time as the PP-Module (Nov 22)?
