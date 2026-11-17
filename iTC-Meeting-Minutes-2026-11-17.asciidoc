@@ -1,0 +1,36 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-11-17
+
+Call started at 10:03am EST
+
+== Attendees
+
+* Brian Wood
+* Jim Arnold
+* Quang Huy Nguyen
+* Naruki Kai
+* Douglas Kalmus
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call quickly reviewed the task list. There weren't any updates.
+
+The first topic was https://github.com/biometricITC/cPP-toolboxes/pull/74[Toolbox overview initial update]. The discussion here ended up that it was agreed that this was a good update and was acceptable to publish now with the v2.1 update. Brian will resolve the one merge conflict and create the pull request for the main branch for publication. He will also do the same for the PP/SD.
+
+During the discussion about the Toolbox Overview, there was a separate discussion about BSI requirements on their biometric levels. A key note is that they would mix AVA_VAN.1 & 2 as their BAL1, while AVA_VAN.3 would be BAL2, and higher levels following. They are assuming some level of grey-box testing in their time estimates. It was discussed what this means for the iTC. The consensus is that up to AVA_VAN.3 seems relevant for the iTC, but that higher levels would require more experts, plus at AVA_VAN.4 the testing is very dependent on expertise and difficult to define. AVA_VAN.3 still provides a low enough AP where the box can be readily drawn for scoping, but at least for the current targeted devices, AVA_VAN.4 only for the biometric system on a device that is evaluated, at best, against AVA_VAN.2, seems a big mismatch. So it was agreed that the iTC is interested up to AVA_VAN.3, but not in anything higher unless a large number of SMEs want to join and drive the conversation and definition.
+
+It was also discussed what it would mean to have some sort of recognition. Brian proposed not "mutual recognition" as defined by CCRA, but something more like "alignment" where each side has enough understanding of the requirements to be able to accept the results, with at least 80% reuse (and could over time work to eliminate that gap). He was clear though that the alignment goes both ways, that it isn't that BSI has all the power, the iTC could disagree with choices by BSI and provide guidance on accepting their results for CC evals just as they could for their own use.
+
+The next topic was a question about testing reuse in later evaluations. The question comes up because NIAP accepts prior testing results if the biometric system hasn't changed, which is common because changes are likely to require user re-enrollment (which is not something a vendor would want to force unless it was for a very good reason). So biometric systems tend to get certified at launch and then other than bug fixes which don't change the matching algorithms, are not changed. The issue for the iTC is what happens as toolboxes are updated. The guidance says to test on the latest toolbox, but doesn't say anything about reusing existing results.
+
+The decision, was that going forward, after the publication of this set of updates, that the iTC would provide guidance about when re-testing should occur. This would be informative, and would be issued with the toolbox update. The guidance could be that retesting is not necessary (say for editorial changes) or that a portion should be tested (say a new species or test sequence being added which would bring the testing results into alignment with the new toolbox). It would be up to the scheme to decide what to do, but this would provide a trail of recommendations. It was also agreed that the specific tested toolboxes should be published publicly, at a minimum in the public test summary, but recommended also in the ST as part of the biometrics definitions. These will be working on in parallel to the PAD-L3 work.
+
+The next call could be cancelled due to Brian having a conflict. This won't be known likely until the day before (or maybe the Friday before). 
+
+The call ended at 11:04am EST.
