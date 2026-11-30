@@ -1,0 +1,10 @@
+* https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Task-List[iTC Task List] review
+* v2.1 has been merged with December 4 date. All updated packages have been staged for publication and the website updates are ready to be published Friday
+* Open pull requests
+** https://github.com/biometricITC/cPP-biometrics/pull/442[TS 103 732-1 Integration]
+* PAD-L3 discussion
+** Plan
+*** Review BSI latest
+*** Review FIDO again (check latest, consider how their scope fits here)
+*** Face first - timeline?
+*** SMEs? - make another direct approach to BSI?
