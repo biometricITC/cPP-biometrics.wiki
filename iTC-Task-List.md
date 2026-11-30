@@ -1,6 +1,20 @@
 This is a rough list of the tasks needed to publish the PP-Modules
 
-- [ ] PAD-L2+
+- [ ] PAD-L3
+  - [ ] PAD-L3 Fingerprint
+    - [ ] Kick-off with SMEs
+    - [ ] Timeline for creation
+    - [ ] Toolbox review
+    - [ ] Publication
+  - [ ] PAD-L3 Face
+    - [ ] Kick-off with SMEs
+    - [ ] Timeline for creation
+    - [ ] Toolbox review
+    - [ ] Publication
+  - [ ] AVA_VAN.3 Update
+    - [ ] Methodology Update
+    - [ ] AP Calculations
+- [X] PAD-L2
   - [X] Modalities that need (have) L2
   - [X] Governance for PAD-L2
     - [X] Repo Access Control
@@ -13,36 +27,26 @@ This is a rough list of the tasks needed to publish the PP-Modules
     - [X] New version number (1.2, 2.0)?
   - [X] Toolbox Overview Update
     - [X] New document for L2?
-  - [ ] PAD-L2 Creation Overall
+  - [X] PAD-L2 Creation Overall
     - [X] Kick-off with SMEs
     - [X] Timeline for creation (targeting being ready for ICCC)
     - [X] Toolbox review
     - [X] Scope of PAD-L2 (Attack Potential, etc)
-    - [ ] Publication
-  - [ ] PAD-L2 Face
+    - [X] Publication
+  - [X] PAD-L2 Face
     - [X] Kick-off with SMEs
     - [X] Timeline for creation (targeting early Q2 2025)
     - [X] Toolbox review
-    - [ ] Publication
-  - [ ] PAD-L3 Fingerprint
-    - [ ] Kick-off with SMEs
-    - [ ] Timeline for creation
-    - [ ] Toolbox review
-    - [ ] Publication
-  - [ ] PAD-L3 Face
-    - [ ] Kick-off with SMEs
-    - [ ] Timeline for creation
-    - [ ] Toolbox review
-    - [ ] Publication
-  - [ ] AVA_VAN Update
+    - [X] Publication
+  - [X] AVA_VAN Update
     - [X] AVA_VAN L2
       - [X] Specify version
       - [X] Draft update
-      - [ ] Publication
+      - [X] Publication
     - [X] AVA_VAN L3
       - [X] Specify version
       - [X] Draft update
-      - [ ] Publication
+      - [X] Publication
 - [X] PAD-L1 Fingerprint Update
 - [X] PAD-L1 Face Update
 - [X] CC:2022 Update
