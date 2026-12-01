@@ -1,12 +1,12 @@
 This is a rough list of the tasks needed to publish the PP-Modules
 
 - [ ] PAD-L3
-  - [ ] PAD-L3 Fingerprint
+  - [ ] PAD-L3 Face
     - [ ] Kick-off with SMEs
     - [ ] Timeline for creation
     - [ ] Toolbox review
     - [ ] Publication
-  - [ ] PAD-L3 Face
+  - [ ] PAD-L3 Fingerprint
     - [ ] Kick-off with SMEs
     - [ ] Timeline for creation
     - [ ] Toolbox review
