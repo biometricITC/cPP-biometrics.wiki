@@ -1,0 +1,32 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-12-01
+
+Call started at 10:02am EST
+
+== Attendees
+
+* Brian Wood
+* Jim Arnold
+* Quang Huy Nguyen
+* Naruki Kai
+* Douglas Kalmus
+* Greg Ott
+* Jennifer Stathakis
+
+== Record of Decisions
+* none
+
+== Action Items
+* Everyone to review https://github.com/biometricITC/cPP-biometrics/pull/442[TS 103 732-1 Integration] for the next call
+
+== Minutes
+The call quickly reviewed the task list. Brian has closed out the PAD-L2 stuff and created a new separate section for PAD-L3 in the task list to track the next phase of work. This will be updated as tasks become clear in this work.
+
+Brian then provided an update about the v2.1 publication, that everything is prepped and ready to go. All releases are in draft and ready to be made available. The website updates are prepared as well and will be posted (probably over next weekend). 
+
+The call next moved on to an overview of https://github.com/biometricITC/cPP-biometrics/pull/442[TS 103 732-1 Integration]. Brian ran quickly through the updates. There are a few things that will have to be updated based on the latest Working branch (and now v2.1), but generally this should be ready for approval with the publication of the current 2.1 and the TS 103 732 series. He has asked everyone to review before the next call so ideally it could be published soon after.
+
+The last topic was a discussion on the PAD-L3 planning. Greg Ott agreed to reach out to Stephanie through their shared project network to determine if SME support is available. Jennifer Stathakis noted that NIST SMEs are time-loaded but could provide valuable use cases and attack scenarios if given discrete testing tasks rather than high-level framing questions. Naruki will reach out to BSI to see if they will be able to participate starting next year. At this point Brian is looking to get help on scoping, and tap into expertise for initial direction (try to create some tests and then map, or work on the overall framework and then see how tests fit in). Either way, face will be the primary target for a new toolbox.
+
+The call ended at 10:51am EST.
