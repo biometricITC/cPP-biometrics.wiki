@@ -14,6 +14,11 @@ This is a rough list of the tasks needed to publish the PP-Modules
   - [ ] AVA_VAN.3 Update
     - [ ] Methodology Update
     - [ ] AP Calculations
+- [ ] TS 103 732-1 Integration
+  - [ ] Pull Request review
+    - [ ] PP-Module
+    - [ ] Supporting Document
+    - [ ] PP-Configuration
 - [X] PAD-L2
   - [X] Modalities that need (have) L2
   - [X] Governance for PAD-L2
