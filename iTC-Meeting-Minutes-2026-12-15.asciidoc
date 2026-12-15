@@ -1,0 +1,36 @@
+== Agenda
+
+https://github.com/biometricITC/cPP-biometrics/wiki/iTC-Meeting-Agenda-2026-12-15
+
+Call started at 10:06am EST
+
+== Attendees
+
+* Brian Wood
+* Jim Arnold
+* Quang Huy Nguyen
+* Naruki Kai
+* Douglas Kalmus
+* Greg Ott
+* Jennifer Stathakis
+
+== Record of Decisions
+* none
+
+== Action Items
+* none
+
+== Minutes
+The call quickly reviewed the task list. Brian added a short set of bullets for TS 103 732 integration, but no other changes.
+
+The call next moved on to a review of https://github.com/biometricITC/cPP-biometrics/pull/442[TS 103 732-1 Integration]. The three documents were reviewed and discussed. There were no further issues raised, Brian requested approval to merge this into the working branch. The only thing that should be needed after that is a pull request for the date of publication.
+
+There was a discussion about transitioning from v2.1 to the v2.2. Brian stated that his plan is to leave v2.1 and v2.2 as current. When ETSI publishes the certified version of TS 103 732, Brian expects to publish the update to work with it as v2.3. At that time he will request to NIAP to update the signing letter and approval to v2.3 at which point both 2.1 and 2.2 could be sunset and a single merged PP-Module would be used. Until then, to minimize disruptions with NIAP, v2.1 would be left as the one for their integration.
+
+For the v2.2 publication Brian proposed something like January 22, which would be after the next call and should be well past NIAP publishing PP_MDF_V4.0. On a question about EUCC certification, Brian said his first concern, MDSCert, wouldn't care, as a private scheme, but that in the close term, his hope was that NIAP use would lead to CCRA approval, and that CCRA approval would mean EUCC acceptance, though when/how this would occur was not clear. In the longer term, there is a process for ETSI to approve external working groups and so allow publications of standards under their name (3GPP does this today). He said to look into that so that the standard could be published there, and make the PP-Module more likely to be accepted by EUCC, though a timeline for this is unclear.
+
+The last topic was a discussion on the PAD-L3 planning. There is some progress on getting experts to help out some, but will not be known better until next year. Brian said the plan will be to start with a review of ISO, FIDO, BSI and NIST updated docs and use that to help frame out the Level 3 requirements in more detail. NIST SMEs said to check ISO:30107:2022 as having a good specification.
+
+The next call will be on January 12, 2027.
+
+The call ended at 10:44am EST.
